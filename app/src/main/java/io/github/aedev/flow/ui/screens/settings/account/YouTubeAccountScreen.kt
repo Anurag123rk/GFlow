@@ -6,6 +6,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.Login
 import androidx.compose.material.icons.automirrored.outlined.Logout
 import androidx.compose.material.icons.outlined.AccountCircle
+import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.Subscriptions
@@ -80,6 +81,12 @@ internal fun YouTubeAccountScreen(
                     current.personalize,
                     viewModel::setPersonalize,
                     icon = Icons.Outlined.AccountCircle,
+                )
+                switch(
+                    YouTubeAccountIndex.syncHistory,
+                    current.syncHistory,
+                    viewModel::setSyncHistory,
+                    icon = Icons.Outlined.History,
                 )
                 nav(
                     YouTubeAccountIndex.syncSubscriptions,

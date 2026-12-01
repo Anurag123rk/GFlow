@@ -12,6 +12,7 @@ import dagger.hilt.android.HiltAndroidApp
 import io.github.aedev.flow.applock.AppLock
 import io.github.aedev.flow.data.account.YouTubeAccountManager
 import io.github.aedev.flow.data.account.YouTubeAccountSync
+import io.github.aedev.flow.data.account.YouTubeHistorySync
 import io.github.aedev.flow.data.contentfilter.aislist.AiListRepository
 import io.github.aedev.flow.data.local.PlayerPreferences
 import io.github.aedev.flow.data.local.SubscriptionRepository
@@ -99,6 +100,9 @@ class FlowApplication :
 
     @Inject
     lateinit var youTubeAccountSync: YouTubeAccountSync
+
+    @Inject
+    lateinit var youTubeHistorySync: YouTubeHistorySync
 
     @Inject
     internal lateinit var homeFeedLanguageReset: HomeFeedLanguageReset
@@ -249,6 +253,7 @@ class FlowApplication :
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             // The signed-in account goes on the client before the first identity-bound request.
             youTubeAccountManager.restore()
+            youTubeHistorySync.attach()
             try {
                 visitorIdentityStore.restore()?.let { restored ->
                     YouTube.visitorData = restored
@@ -262,6 +267,7 @@ class FlowApplication :
             launch {
                 delay(ACCOUNT_SYNC_DELAY_MS)
                 runCatching { youTubeAccountSync.syncSubscriptionsIfStale() }
+                runCatching { youTubeHistorySync.importHistoryIfStale() }
             }
         }
 

@@ -2652,6 +2652,31 @@ object YouTube {
             innerTube.accountBrowse(currentWebClient(), browseId, continuation).parsedJson().toAccountBrowsePage()
         }
 
+    /**
+     * Adds [videoId] to the signed-in account's YouTube watch history, the same way YouTube Music's web
+     * player does: a signed-in player request for its playback-stats link, then the stats ping itself,
+     * both carrying the session. It then shows in the official YouTube and YouTube Music apps.
+     */
+    suspend fun reportWatched(videoId: String): Result<Unit> =
+        runCatching {
+            check(cookie != null) { "Not signed in" }
+            // YouTube Music's web client is what the official web player uses; when it is refused (it can
+            // ask for attestation), the Android client's answer carries the same playback-stats link.
+            val tracking =
+                listOf(currentMusicClient(), YouTubeClient.ANDROID).firstNotNullOfOrNull { client ->
+                    player(videoId = videoId, client = client)
+                        .getOrNull()
+                        ?.takeIf { it.playabilityStatus.status == "OK" }
+                        ?.playbackTracking
+                        ?.videostatsPlaybackUrl
+                        ?.baseUrl
+                        ?.takeIf { it.isNotBlank() }
+                } ?: error("No playback tracking for $videoId")
+            val response = registerPlayback(playbackTracking = tracking).getOrThrow()
+            check(response.status.value in 200..299) { "Playback ping refused: ${response.status.value}" }
+        }
+
+    const val ACCOUNT_HISTORY = "FEhistory"
     const val ACCOUNT_HOME = "FEwhat_to_watch"
     const val ACCOUNT_CHANNELS = "FEchannels"
 

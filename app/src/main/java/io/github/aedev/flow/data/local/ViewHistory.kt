@@ -13,6 +13,7 @@ import io.github.aedev.flow.data.local.dao.WatchProgress
 import io.github.aedev.flow.data.local.dao.WatchProgressFingerprint
 import io.github.aedev.flow.data.local.entity.WatchHistoryEntity
 import io.github.aedev.flow.data.localmedia.LocalMediaIds
+import io.github.aedev.flow.data.model.Video
 import io.github.aedev.flow.data.profile.StoreScope
 import io.github.aedev.flow.utils.ThumbnailUrlResolver
 import kotlinx.coroutines.CoroutineScope
@@ -66,6 +67,9 @@ class ViewHistory private constructor(
     }
 
     companion object {
+        /** Playback past this point counts as watched for the YouTube account's history. */
+        const val ACCOUNT_REPORT_AFTER_MS = 10_000L
+        private const val ACCOUNT_IMPORT_SPACING_MS = 60_000L
         private const val TAG = "ViewHistory"
         private const val WATCH_HISTORY_TABLE = "watch_history"
 
@@ -139,6 +143,43 @@ class ViewHistory private constructor(
             ),
         )
         announce(videoId)
+        if (!isLocal && position >= ACCOUNT_REPORT_AFTER_MS) AccountHistoryHook.onWatched?.invoke(videoId)
+    }
+
+    /**
+     * Adds videos watched elsewhere on the signed-in YouTube account (another phone, a TV, the official
+     * app) to this history, newest first from [newestAt], a minute apart. Rows already here keep their
+     * progress and time; nothing is reported back to YouTube or taught to the engine. Returns how many
+     * were added.
+     */
+    suspend fun importFromAccount(
+        videos: List<Video>,
+        newestAt: Long = System.currentTimeMillis(),
+    ): Int {
+        if (PlayerPreferences(context).isWatchHistorySavingBlocked()) return 0
+        val added = HashSet<String>()
+        videos.forEachIndexed { index, video ->
+            if (video.id.isBlank() || LocalMediaIds.isLocal(video.id) || video.id in added) return@forEachIndexed
+            if (dao.getPosition(video.id) != null) return@forEachIndexed
+            dao.upsert(
+                WatchHistoryEntity(
+                    videoId = video.id,
+                    position = 0L,
+                    duration = video.duration * 1000L,
+                    timestamp = newestAt - index * ACCOUNT_IMPORT_SPACING_MS,
+                    title = video.title,
+                    thumbnailUrl = ThumbnailUrlResolver.normalizeVideoThumbnail(video.id, video.thumbnailUrl),
+                    channelName = video.channelName,
+                    channelId = video.channelId,
+                    isMusic = video.isMusic,
+                    isShort = video.isShort,
+                    isLocal = false,
+                ),
+            )
+            added += video.id
+        }
+        if (added.isNotEmpty()) historyChanges.tryEmit(HistoryChange.Rows(added))
+        return added.size
     }
 
     /**
@@ -457,4 +498,14 @@ data class VideoHistoryEntry(
 ) {
     val progressPercentage: Float
         get() = if (duration > 0) (position.toFloat() / duration.toFloat()) * 100f else 0f
+}
+
+/**
+ * Where a real playback is announced so the signed-in YouTube account's history can hear about it.
+ * Set once at startup; null while nothing listens. It sits outside the store because the store is
+ * created before dependency injection is.
+ */
+object AccountHistoryHook {
+    @Volatile
+    var onWatched: ((videoId: String) -> Unit)? = null
 }

@@ -28,6 +28,8 @@ data class YouTubeAccount(
     val channelHandle: String?,
     val thumbnailUrl: String?,
     val personalize: Boolean = true,
+    /** Watch history goes to the account's YouTube history and comes back from it. */
+    val syncHistory: Boolean = true,
 )
 
 /**
@@ -67,6 +69,7 @@ class YouTubeAccountStore
                     channelHandle = prefs.getString(KEY_HANDLE, null),
                     thumbnailUrl = prefs.getString(KEY_THUMBNAIL, null),
                     personalize = prefs.getBoolean(KEY_PERSONALIZE, true),
+                    syncHistory = prefs.getBoolean(KEY_SYNC_HISTORY, true),
                 )
             _account.value = account
             return account
@@ -82,6 +85,7 @@ class YouTubeAccountStore
                 .putString(KEY_HANDLE, account.channelHandle)
                 .putString(KEY_THUMBNAIL, account.thumbnailUrl)
                 .putBoolean(KEY_PERSONALIZE, account.personalize)
+                .putBoolean(KEY_SYNC_HISTORY, account.syncHistory)
                 .commit()
             _account.value = account
         }
@@ -89,6 +93,12 @@ class YouTubeAccountStore
         fun clear() {
             prefs.edit().clear().commit()
             _account.value = null
+        }
+
+        fun historySyncedAt(): Long = prefs.getLong(KEY_HISTORY_SYNCED_AT, 0L)
+
+        fun markHistorySynced(at: Long) {
+            prefs.edit().putLong(KEY_HISTORY_SYNCED_AT, at).apply()
         }
 
         fun subscriptionsSyncedAt(): Long = prefs.getLong(KEY_SUBS_SYNCED_AT, 0L)
@@ -144,5 +154,7 @@ class YouTubeAccountStore
             const val KEY_THUMBNAIL = "thumbnail"
             const val KEY_PERSONALIZE = "personalize"
             const val KEY_SUBS_SYNCED_AT = "subscriptions_synced_at"
+            const val KEY_SYNC_HISTORY = "sync_history"
+            const val KEY_HISTORY_SYNCED_AT = "history_synced_at"
         }
     }

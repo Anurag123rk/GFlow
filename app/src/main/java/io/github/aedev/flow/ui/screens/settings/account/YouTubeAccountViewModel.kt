@@ -8,6 +8,7 @@ import io.github.aedev.flow.R
 import io.github.aedev.flow.data.account.YouTubeAccount
 import io.github.aedev.flow.data.account.YouTubeAccountManager
 import io.github.aedev.flow.data.account.YouTubeAccountSync
+import io.github.aedev.flow.data.account.YouTubeHistorySync
 import io.github.aedev.flow.ui.screens.settings.SettingsViewModel
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
@@ -25,6 +26,7 @@ internal class YouTubeAccountViewModel
         @ApplicationContext private val context: Context,
         private val manager: YouTubeAccountManager,
         private val sync: YouTubeAccountSync,
+        private val historySync: YouTubeHistorySync,
     ) : SettingsViewModel() {
         val account: StateFlow<YouTubeAccount?> = manager.account
 
@@ -67,6 +69,13 @@ internal class YouTubeAccountViewModel
 
         private suspend fun runSubscriptionSync() {
             _syncing.value = true
+            historySync
+                .importHistory()
+                .onSuccess { added ->
+                    if (added > 0) {
+                        _messages.send(context.resources.getQuantityString(R.plurals.youtube_account_history_synced, added, added))
+                    }
+                }.onFailure { _messages.send(context.getString(R.string.youtube_account_history_failed)) }
             sync
                 .syncSubscriptions()
                 .onSuccess { result ->
@@ -92,6 +101,8 @@ internal class YouTubeAccountViewModel
         }
 
         fun setPersonalize(enabled: Boolean) = write { manager.setPersonalize(enabled) }
+
+        fun setSyncHistory(enabled: Boolean) = write { manager.setSyncHistory(enabled) }
 
         fun signOut() = write { manager.signOut() }
     }
