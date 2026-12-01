@@ -104,6 +104,9 @@ class InnerTube {
 
     var useLoginForBrowse: Boolean = false
 
+    /** Whether www.youtube.com requests (search, watch page, comments, channels) carry the signed-in session. */
+    var useLoginForWeb: Boolean = false
+
     internal var webClients = WebClients(fetchServiceWorker = ::getServiceWorker)
 
     private fun sanitizeLocale(value: YouTubeLocale): YouTubeLocale =
@@ -232,18 +235,20 @@ class InnerTube {
             append("X-Origin", origin)
             append("Referer", referer)
             visitorData?.let { append("X-Goog-Visitor-Id", it) }
-            if (setLogin && client.loginSupported) {
-                cookie?.let { cookie ->
-                    append("cookie", cookie)
-                    if ("SAPISID" !in cookieMap) return@let
-                    val currentTime = System.currentTimeMillis() / 1000
-                    val sapisidHash = sha1("$currentTime ${cookieMap["SAPISID"]} $origin")
-                    append("Authorization", "SAPISIDHASH ${currentTime}_$sapisidHash")
-                }
-            }
+            if (setLogin && client.loginSupported) appendLogin(origin)
         }
         userAgent(client.userAgent)
         parameter("prettyPrint", false)
+    }
+
+    /** The session cookie and its SAPISIDHASH for [origin], when signed in. */
+    private fun HeadersBuilder.appendLogin(origin: String) {
+        val cookie = cookie ?: return
+        append("cookie", cookie)
+        val sapisid = cookieMap["SAPISID"] ?: return
+        val currentTime = System.currentTimeMillis() / 1000
+        val sapisidHash = sha1("$currentTime $sapisid $origin")
+        append("Authorization", "SAPISIDHASH ${currentTime}_$sapisidHash")
     }
 
     suspend fun search(
@@ -346,6 +351,7 @@ class InnerTube {
                     append("X-Origin", YouTubeClient.ORIGIN_YOUTUBE)
                     append("Referer", YouTubeClient.REFERER_YOUTUBE)
                     requestVisitorData?.let { append("X-Goog-Visitor-Id", it) }
+                    if (useLoginForWeb && client.loginSupported) appendLogin(YouTubeClient.ORIGIN_YOUTUBE)
                 }
                 contentType(ContentType.Application.Json)
                 userAgent(client.userAgent)
@@ -701,6 +707,7 @@ class InnerTube {
     private fun HttpRequestBuilder.webYouTubeHeaders(
         client: YouTubeClient,
         visitor: String? = visitorData,
+        login: Boolean = useLoginForWeb,
     ) {
         headers {
             append("X-Goog-Api-Format-Version", "1")
@@ -709,6 +716,7 @@ class InnerTube {
             append("X-Origin", "https://www.youtube.com")
             append("Referer", "https://www.youtube.com/")
             visitor?.let { append("X-Goog-Visitor-Id", it) }
+            if (login && client.loginSupported) appendLogin(YouTubeClient.ORIGIN_YOUTUBE)
         }
         contentType(ContentType.Application.Json)
         userAgent(client.userAgent)
@@ -823,7 +831,7 @@ class InnerTube {
     ) = withRetry {
         val client = webClients.live(YouTubeClient.WEB)
         httpClient.post("https://www.youtube.com/youtubei/v1/next") {
-            webYouTubeHeaders(client, visitor = null)
+            webYouTubeHeaders(client, visitor = null, login = false)
             setBody(
                 NextBody(
                     context = client.toContext(locale, null, null),
@@ -912,7 +920,7 @@ class InnerTube {
     suspend fun visitorId(client: YouTubeClient) =
         withRetry {
             httpClient.post("https://www.youtube.com/youtubei/v1/visitor_id") {
-                webYouTubeHeaders(client, visitor = null)
+                webYouTubeHeaders(client, visitor = null, login = false)
                 setBody(VisitorIdBody(context = client.toContext(locale, null, null)))
             }
         }

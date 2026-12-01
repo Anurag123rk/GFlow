@@ -222,6 +222,11 @@ object YouTube {
         set(value) {
             innerTube.useLoginForBrowse = value
         }
+    var useLoginForWeb: Boolean
+        get() = innerTube.useLoginForWeb
+        set(value) {
+            innerTube.useLoginForWeb = value
+        }
 
     /** How many page-sized bodies may be read and parsed at once; [InnerTubeBodyGate.PERMITS] until set. */
     fun limitResponsesInFlight(permits: Int) = bodyGate.limit(permits)

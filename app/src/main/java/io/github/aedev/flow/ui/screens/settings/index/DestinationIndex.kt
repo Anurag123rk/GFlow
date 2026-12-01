@@ -21,6 +21,7 @@ internal object DestinationIndex {
             SettingsDestination.CHANNEL_AUTO_DOWNLOAD,
             SettingsDestination.NOTIFICATIONS,
             SettingsDestination.SECURITY,
+            SettingsDestination.YOUTUBE_ACCOUNT,
         )
 
     fun entry(destination: SettingsDestination): SettingEntry =
@@ -85,6 +86,7 @@ internal object DestinationIndex {
             SettingsDestination.TOPICS -> R.string.settings_topics_summary
             SettingsDestination.INTEGRATIONS -> R.string.settings_integrations_summary
             SettingsDestination.SCROBBLING -> R.string.scrobbling_summary
+            SettingsDestination.YOUTUBE_ACCOUNT -> R.string.youtube_account_summary
             SettingsDestination.BACKUP -> R.string.settings_backup_summary
             SettingsDestination.SYNC -> R.string.sync_devices_summary
             SettingsDestination.PROFILES -> R.string.profiles_summary
