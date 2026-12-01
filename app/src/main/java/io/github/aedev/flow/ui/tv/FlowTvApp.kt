@@ -54,6 +54,8 @@ fun FlowTvApp(
     isShort: Boolean = false,
     onDeeplinkConsumed: () -> Unit = {},
     startSettings: SettingsTarget? = null,
+    voiceSearch: String? = null,
+    onVoiceSearchConsumed: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val activity = context as ComponentActivity
@@ -123,6 +125,13 @@ fun FlowTvApp(
         GlobalPlayerState.setCurrentVideo(null)
     }
 
+    // A voice search lands on the shell's Search page, which only exists while nothing plays full screen.
+    LaunchedEffect(voiceSearch) {
+        if (voiceSearch == null) return@LaunchedEffect
+        musicExpanded = false
+        if (GlobalPlayerState.currentVideo.value != null) closePlayer()
+    }
+
     // A page asked for before the shell's NavHost has set its graph, as from a player a link opened.
     var pendingRoute by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(pendingRoute) {
@@ -189,6 +198,8 @@ fun FlowTvApp(
                                 activeMusicTrack = visibleMusicTrack,
                                 onExpandMusic = { musicExpanded = true },
                                 startSettings = startSettings,
+                                voiceSearch = voiceSearch,
+                                onVoiceSearchConsumed = onVoiceSearchConsumed,
                                 modifier =
                                     Modifier.onPreviewKeyEvent { event ->
                                         // Any key after coming back means the remote has moved on.

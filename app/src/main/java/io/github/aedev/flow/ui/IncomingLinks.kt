@@ -59,6 +59,18 @@ internal class IncomingLinks {
         _route.value = null
     }
 
+    /** Words a voice or search app asked GFlow to search for; each shell shows its own results page. */
+    private val _searchQuery = mutableStateOf<String?>(null)
+    val searchQuery: State<String?> = _searchQuery
+
+    fun openSearch(query: String) {
+        _searchQuery.value = query
+    }
+
+    fun consumeSearch() {
+        _searchQuery.value = null
+    }
+
     fun consumeDownload() {
         _downloadVideoId.value = null
     }

@@ -8,6 +8,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.core.content.IntentCompat
 import androidx.lifecycle.lifecycleScope
+import io.github.aedev.flow.data.repository.YouTubeRepository
 import io.github.aedev.flow.R
 import io.github.aedev.flow.applock.AppLock
 import io.github.aedev.flow.data.playlist.PlaylistImport
@@ -23,6 +24,7 @@ import io.github.aedev.flow.utils.PLAYLIST_FILE_MIME_TYPE
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 /** What MainActivity is started or re-delivered with: a link, a widget or notification route, a share or a playlist file. */
 internal class IncomingIntents(
@@ -76,6 +78,25 @@ internal class IncomingIntents(
         }
     }
 
+    /** "Play X on GFlow" starts the top result; "Search X on GFlow", or a play with no match, shows the results. */
+    private fun openVoiceRequest(request: VoiceRequest) {
+        if (!request.play) {
+            links.openSearch(request.query)
+            return
+        }
+        activity.lifecycleScope.launch {
+            val top =
+                withContext(Dispatchers.IO) {
+                    YouTubeRepository
+                        .getInstance()
+                        .searchVideos(request.query)
+                        .first
+                        .firstOrNull { !it.isShort && !it.isUpcoming && it.id.isNotBlank() }
+                }
+            if (top != null) links.openVideo(top.id) else links.openSearch(request.query)
+        }
+    }
+
     private fun importPlaylistFile(file: Uri) {
         activity.lifecycleScope.launch {
             val result = playlistTransfer.get().import(file, activity.getString(R.string.imported_playlist_default_name))
@@ -120,6 +141,12 @@ internal class IncomingIntents(
         if (widgetRoute != null) {
             intent.removeExtra(io.github.aedev.flow.widget.core.action.WidgetDeepLink.EXTRA_WIDGET_ROUTE)
             links.openRoute(widgetRoute)
+            return
+        }
+
+        val voice = VoiceRequests.of(intent)
+        if (voice != null) {
+            if (!isRestoringState) openVoiceRequest(voice)
             return
         }
 

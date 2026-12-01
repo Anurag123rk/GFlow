@@ -1,5 +1,6 @@
 package io.github.aedev.flow.ui.tv
 
+import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -35,26 +36,31 @@ import androidx.compose.ui.input.key.onKeyEvent
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.media3.common.util.UnstableApi
 import androidx.navigation.NavGraph
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
+import io.github.aedev.flow.data.local.SearchFilter
 import io.github.aedev.flow.data.model.Video
 import io.github.aedev.flow.data.music.model.MusicTrack
 import io.github.aedev.flow.player.queue.QueuePageSource
 import io.github.aedev.flow.ui.TabScrollEventBus
 import io.github.aedev.flow.ui.components.layout.FlowBottomInsets
 import io.github.aedev.flow.ui.components.layout.LocalFlowBottomInsets
+import io.github.aedev.flow.ui.components.layout.navigation.FlowTab
 import io.github.aedev.flow.ui.components.settings.SettingsTarget
 import io.github.aedev.flow.ui.components.shared.MediaMiniBarDefaults
 import io.github.aedev.flow.ui.screens.home.HomeViewModel
 import io.github.aedev.flow.ui.screens.music.MusicPlayerViewModel
 import io.github.aedev.flow.ui.screens.playon.LocalPlayOn
+import io.github.aedev.flow.ui.screens.search.SearchViewModel
 import io.github.aedev.flow.ui.tv.components.TvNavRail
 import io.github.aedev.flow.ui.tv.components.TvRailProfile
 import io.github.aedev.flow.ui.tv.components.railFocusDirection
@@ -86,6 +92,8 @@ fun TvShell(
     onDismissMusic: () -> Unit,
     modifier: Modifier = Modifier,
     startSettings: SettingsTarget? = null,
+    voiceSearch: String? = null,
+    onVoiceSearchConsumed: () -> Unit = {},
 ) {
     LaunchedEffect(startSettings) { startSettings?.let { navController.navigate(TvRoutes.settingsPage(it)) } }
     val dimens = LocalTvDimens.current
@@ -172,6 +180,16 @@ fun TvShell(
                 }
             }
         if (!popped) navigateToRoot(route)
+    }
+
+    // "Search X on GFlow" from the Assistant: run the search and show the Search page with its results.
+    val activity = LocalContext.current as ComponentActivity
+    val searchViewModel: SearchViewModel = hiltViewModel(activity)
+    LaunchedEffect(voiceSearch) {
+        val query = voiceSearch ?: return@LaunchedEffect
+        searchViewModel.submit(query, SearchFilter())
+        selectRoot(FlowTab.Search.route)
+        onVoiceSearchConsumed()
     }
 
     // Choosing a destination on the rail hands focus to the page, which closes the rail. It waits for the

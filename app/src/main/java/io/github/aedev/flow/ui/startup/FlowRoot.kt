@@ -29,6 +29,7 @@ import io.github.aedev.flow.applock.AppLock
 import io.github.aedev.flow.data.contentfilter.aislist.AiListRepository
 import io.github.aedev.flow.data.local.AppUiModePreferences
 import io.github.aedev.flow.data.local.PlayerPreferences
+import io.github.aedev.flow.data.local.SearchFilter
 import io.github.aedev.flow.data.local.WatchProgressStore
 import io.github.aedev.flow.data.recommendation.FlowNeuroEngine
 import io.github.aedev.flow.data.repository.DeArrowRepository
@@ -50,6 +51,7 @@ import io.github.aedev.flow.ui.components.shared.card.ProvideVideoCardState
 import io.github.aedev.flow.ui.screens.crash.CrashReportScreen
 import io.github.aedev.flow.ui.screens.playon.LocalPlayOn
 import io.github.aedev.flow.ui.screens.playon.PlayOnViewModel
+import io.github.aedev.flow.ui.screens.search.searchRoute
 import io.github.aedev.flow.ui.theme.FlowFontFamily
 import io.github.aedev.flow.ui.tv.FlowTvApp
 import io.github.aedev.flow.ui.tv.screens.TvProfileGate
@@ -159,6 +161,14 @@ internal fun FlowRoot(
                                 val openMusicPlayerRequest by links.musicPlayerRequest
                                 val pendingRoute by links.route
                                 val downloadVideoId by links.downloadVideoId
+                                val voiceSearch by links.searchQuery
+                                // On a phone a voice search is just the search page for its words.
+                                LaunchedEffect(voiceSearch, appUiRoot) {
+                                    val query = voiceSearch ?: return@LaunchedEffect
+                                    if (appUiRoot == AppUiRoot.TV) return@LaunchedEffect
+                                    links.openRoute(searchRoute(query, SearchFilter(), depth = 0))
+                                    links.consumeSearch()
+                                }
 
                                 ProvideChannelGroupLabels {
                                     // One "Play on" for every player and both shells.
@@ -170,6 +180,8 @@ internal fun FlowRoot(
                                                     deeplinkVideoId = deeplinkVideoId,
                                                     isShort = isDeeplinkShort,
                                                     onDeeplinkConsumed = links::consumeVideo,
+                                                    voiceSearch = voiceSearch,
+                                                    onVoiceSearchConsumed = links::consumeSearch,
                                                     startSettings = startSettings,
                                                 )
                                             }
