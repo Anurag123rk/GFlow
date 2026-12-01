@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="subscriptions_search_placeholder">Pretraži pretplate…</string>
     <string name="top_bar_subscriptions_title">Pretplate</string>
     <string name="view_all_button_label">Svi</string>
@@ -165,7 +165,7 @@
     <string name="new_update_available">Novo ažuriranje dostupno</string>
     <string name="update_available_template">%1$s je sada dostupno</string>
     <string name="release_notes">Bilješke o izdanju</string>
-    <string name="update_flow">Ažuriraj Flow</string>
+    <string name="update_flow">Ažuriraj GFlow</string>
     <string name="maybe_later">Možda kasnije</string>
     <string name="nav_home">Početna</string>
     <string name="nav_shorts">Shorts</string>
@@ -199,7 +199,7 @@
     <string name="chapters">Poglavlja</string>
     <string name="artist">Izvođač</string>
     <string name="playlist">Lista za reprodukciju</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="personalized_feed">Vaš personalizirani feed</string>
     <string name="import_newpipe_backup">Uvezi sigurnosnu kopiju iz NewPipe-a</string>
@@ -268,14 +268,14 @@
     <string name="peace_and_quiet">Mir i tišina</string>
     <string name="notifications_empty_body">Pregledali ste sve! Nova ažuriranja iz vaših pretplata pojavit će se ovdje.</string>
     <string name="settings_title">Postavke</string>
-    <string name="settings_flow_engine_header">Flow Engine</string>
+    <string name="settings_flow_engine_header">GFlow Engine</string>
     <string name="settings_active_learning">AKTIVNO UČENJE</string>
     <string name="settings_reset_brain_title">Resetiraj osobinu Flow-a?</string>
-    <string name="settings_reset_brain_body">Ovo će potpuno obrisati vaš profil interesa \'Flow Brain\'.\n\n• Sve naučene teme će biti zaboravljene.\n• Osobine ličnosti će biti resetovane na neutralno.\n• Preporuke će se vratiti na zadane vrijednosti.\n\nOva radnja se ne može poništiti.</string>
+    <string name="settings_reset_brain_body">Ovo će potpuno obrisati vaš profil interesa \'GFlow Brain\'.\n\n• Sve naučene teme će biti zaboravljene.\n• Osobine ličnosti će biti resetovane na neutralno.\n• Preporuke će se vratiti na zadane vrijednosti.\n\nOva radnja se ne može poništiti.</string>
     <string name="settings_reset_everything">Resetuj sve</string>
     <string name="settings_analyzing_interactions">Analizirajući vaše interakcije...</string>
     <string name="settings_view_analytics">Pregled analitike</string>
-    <string name="deep_flow_mode_title">Deep Flow Modus</string>
+    <string name="deep_flow_mode_title">Deep GFlow Modus</string>
     <string name="deep_flow_mode_subtitle">Pauziraj učenje — pregledaj bez utjecaja na svoj profil</string>
     <string name="deep_flow_learning_paused">Učenje je obustavljeno</string>
     <string name="deep_flow_expires_in">Ističe za %s</string>
@@ -296,7 +296,7 @@
     <string name="settings_header_about">O aplikaciji</string>
     <string name="settings_header_notifications">Obavijesti</string>
     <string name="settings_item_notifications">Preferencije obavještenja</string>
-    <string name="settings_item_notifications_subtitle">Kontrolirajte koja obavještenja Flow može slati</string>
+    <string name="settings_item_notifications_subtitle">Kontrolirajte koja obavještenja GFlow može slati</string>
     <string name="notif_settings_title">Preferencije obavještenja</string>
     <string name="notif_type_new_videos">Novi videi</string>
     <string name="notif_type_new_videos_subtitle">Obavijestite kada pretplaćeni kanali postave nove videozapise</string>
@@ -314,7 +314,7 @@
     <string name="notif_check_interval">Interval provjere novih videa</string>
     <string name="notif_check_interval_subtitle_template">Provjeri svakih %s</string>
     <string name="notif_check_interval_dialog_title">Interval provjere</string>
-    <string name="notif_check_interval_dialog_body">Koliko često Flow provjerava nove videozapise s kanala na koje ste pretplaćeni.</string>
+    <string name="notif_check_interval_dialog_body">Koliko često GFlow provjerava nove videozapise s kanala na koje ste pretplaćeni.</string>
     <string name="notif_interval_15m">15 minuta</string>
     <string name="notif_interval_30m">30 minuta</string>
     <string name="notif_interval_1h">1 sat</string>
@@ -366,14 +366,14 @@
     <string name="channel_search_open">Pretraži Kanal</string>
     <string name="channel_search_close">Zatvori pretragu</string>
     <string name="channel_search_no_results">Nisu pronađeni rezultati za %1$s</string>
-    <string name="deep_flow_enabled_message">Deep Flow uključen</string>
-    <string name="deep_flow_disabled_message">Deep Flow isključen</string>
-    <string name="deep_flow_expired_message">Deep Flow tajmer je istekao</string>
-    <string name="deep_flow_active_until_disabled">Deep Flow ostaje aktivan dok ga ne isključite</string>
+    <string name="deep_flow_enabled_message">Deep GFlow uključen</string>
+    <string name="deep_flow_disabled_message">Deep GFlow isključen</string>
+    <string name="deep_flow_expired_message">Deep GFlow tajmer je istekao</string>
+    <string name="deep_flow_active_until_disabled">Deep GFlow ostaje aktivan dok ga ne isključite</string>
     <string name="deep_flow_duration_never">Nikad</string>
     <string name="settings_export_failed">Izvoz je propao: %1$s</string>
     <string name="appearance_title">Izgled</string>
-    <string name="appearance_subtitle">Personalizirajte svoje Flow iskustvo</string>
+    <string name="appearance_subtitle">Personalizirajte svoje GFlow iskustvo</string>
     <string name="appearance_current_theme">TRENUTNA TEMA</string>
     <string name="appearance_category_all">Sve</string>
     <string name="appearance_category_light">#Svjetlo</string>
@@ -404,7 +404,7 @@
     <string name="app_icon_picker_subtitle">Odaberite stil ikone pokretača. Promjena stupa na snagu odmah i pokretač će se nakratko osvježiti.</string>
     <string name="app_icon_picker_warning">⚠ Oprez: promjena ikona koristi mehanizam Android sistema koji može nakratko ukloniti prečac aplikacije s početnog ekrana. Dugo pritisnite launcher da ga vratite ako je potrebno.</string>
     <string name="app_icon_apply_toast">Ikona je ažurirana — vaš launcher će se osvježiti</string>
-    <string name="icon_name_flow_red">Flow Crvena</string>
+    <string name="icon_name_flow_red">GFlow Crvena</string>
     <string name="icon_name_amoled">AMOLED Tamna</string>
     <string name="icon_name_monochrome">Monochrome</string>
     <string name="icon_name_ghost">Duh</string>
@@ -415,7 +415,7 @@
     <string name="player_appearance_style_subtitle">Odaberite vizualni stil trake za plejer</string>
     <string name="settings_item_player_appearance">Izgled Plejera</string>
     <string name="settings_item_player_appearance_subtitle">Prilagodite stil trake napretka</string>
-    <string name="style_default">Podrazumijevano (Flow)</string>
+    <string name="style_default">Podrazumijevano (GFlow)</string>
     <string name="style_metrolist">Metrolist(Debela)</string>
     <string name="style_metrolist_slim">Metrolist (Tanka)</string>
     <string name="style_squiggly">Krivudava</string>
@@ -497,14 +497,14 @@
     <string name="channel_groups_empty">Još nema grupa</string>
     <string name="subscriptions_failed_channels_body">Njihovi najnoviji videozapisi nedostaju u ovom feedu: %1$s</string>
     <string name="subscriptions_failed_channels_more">%1$s i %2$d više</string>
-    <string name="channel_error_log_clip_label">Flow dnevnik grešaka kanala</string>
+    <string name="channel_error_log_clip_label">GFlow dnevnik grešaka kanala</string>
     <string name="conjunction_and">i</string>
     <string name="streamed_date_template">Stream %1$s</string>
     <string name="channel_and_more_template">%1$s i %2$d više</string>
     <string name="local_media_empty_title">Nije pronađeno %1$s</string>
     <string name="local_media_empty_body">Ovdje će se pojaviti videozapisi i muzika pohranjeni na ovom uređaju.</string>
     <string name="local_media_permission_title">Potrebna je dozvola</string>
-    <string name="local_media_permission_body">Dozvolite pristup vašim medijima kako bi Flow mogao pronaći i reproducirati lokalne video zapise i muziku.</string>
+    <string name="local_media_permission_body">Dozvolite pristup vašim medijima kako bi GFlow mogao pronaći i reproducirati lokalne video zapise i muziku.</string>
     <plurals name="download_all_confirmation">
         <item quantity="one">Preuzeti %1$d video? Ovo može koristiti značajnu memoriju.</item>
         <item quantity="few">Preuzeti sve %1$d videozapise? Ovo može koristiti značajnu memoriju.</item>
@@ -574,10 +574,10 @@
     <string name="explicit_badge">E</string>
     <string name="share_link_only_template">https://youtube.com/watch?v=%1$s</string>
     <string name="check_out_short_template">Pogledajte ovo kratko: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow ne može otvoriti ovu vrstu veze</string>
+    <string name="link_not_supported">GFlow ne može otvoriti ovu vrstu veze</string>
     <string name="content_settings_share_without_text_title">Dijelite veze bez teksta</string>
     <string name="content_settings_share_without_text_subtitle">Podijelite samo video vezu, bez poruke \"Pogledajte ovaj video\".</string>
-    <string name="music_service_disabled">Muzika se ne može reproducirati. Muzička usluga Flow je isključena na ovom uređaju.</string>
+    <string name="music_service_disabled">Muzika se ne može reproducirati. Muzička usluga GFlow je isključena na ovom uređaju.</string>
     <string name="not_interested_toast">Imam ga! Vidjet ćete manje ovakvog sadržaja.</string>
     <string name="quick_actions_error_template">Greška: %1$s</string>
     <string name="quick_action_watched">Gledao</string>
@@ -701,7 +701,7 @@
     <string name="player_time_separator">/</string>
     <string name="you">Vi</string>
     <string name="downloads_recover_title">Pronađite preuzimanja iz ranije instalacije</string>
-    <string name="downloads_recover_body">Flow čuva preuzimanja u Download/Flow i Music/Flow. Da biste naveli datoteke koje su tamo sačuvane ranije instalacije, dozvolite pristup video zapisima i audio zapisima.</string>
+    <string name="downloads_recover_body">GFlow čuva preuzimanja u Download/Flow i Music/Flow. Da biste naveli datoteke koje su tamo sačuvane ranije instalacije, dozvolite pristup video zapisima i audio zapisima.</string>
     <string name="downloads_recover_allow">Dozvoli pristup</string>
     <string name="downloads_recover_dismiss">Ne sada</string>
     <plurals name="downloads_recovered_count">
@@ -842,12 +842,12 @@
     <string name="notifications_clear_confirm">Obriši sve</string>
     <string name="deep_flow_save_history_title">Sačuvaj u historiju gledanja</string>
     <string name="deep_flow_save_history_subtitle">Zadržite historiju gledanja bez preporuka za podučavanje</string>
-    <string name="deep_flow_scrobble_title">Scrobble tokom Deep Flow</string>
-    <string name="taste_learning_paused">Deep Flow je uključen, učenje je pauzirano</string>
+    <string name="deep_flow_scrobble_title">Scrobble tokom Deep GFlow</string>
+    <string name="taste_learning_paused">Deep GFlow je uključen, učenje je pauzirano</string>
     <string name="deep_flow_scrobble_subtitle">Nastavite sa slanjem slušanja Last.fm, Libre.fm i ListenBrainz</string>
     <string name="deep_flow_on_search_title">Prikaži na pretrazi</string>
-    <string name="deep_flow_on_search_subtitle">Duboki prekidač Flow iznad nedavnih pretraživanja</string>
-    <string name="deep_flow_long_press_hint">Dugo pritisnite Flow logo ili ime na Početnoj stranici da prebacite Deep Flow</string>
+    <string name="deep_flow_on_search_subtitle">Duboki prekidač GFlow iznad nedavnih pretraživanja</string>
+    <string name="deep_flow_long_press_hint">Dugo pritisnite GFlow logo ili ime na Početnoj stranici da prebacite Deep GFlow</string>
     <plurals name="deep_flow_duration_hours">
         <item quantity="one">%1$d sat</item>
         <item quantity="few">%1$d sata</item>
@@ -856,9 +856,9 @@
     <string name="notif_type_shorts">Shorts</string>
     <string name="notif_type_shorts_subtitle">Uključite Shorts u nova video upozorenja iz pretplata</string>
     <string name="notif_master_toggle">Omogući obavještenja</string>
-    <string name="notif_master_toggle_subtitle">Neka Flow provjeri ima li novih videozapisa u pozadini</string>
+    <string name="notif_master_toggle_subtitle">Neka GFlow provjeri ima li novih videozapisa u pozadini</string>
     <string name="notif_background_restricted_title">Provjere prošlosti su ograničene</string>
-    <string name="notif_background_restricted_subtitle">Android blokira provjere dok je Flow zatvoren. Dodirnite da dozvolite pozadinsku aktivnost.</string>
+    <string name="notif_background_restricted_subtitle">Android blokira provjere dok je GFlow zatvoren. Dodirnite da dozvolite pozadinsku aktivnost.</string>
     <string name="notif_check_interval_disabled">Provjere obavijesti u pozadini su onemogućene</string>
     <string name="notif_check_interval_off_new_videos">Isključeno dok je Novi video isključen</string>
     <string name="settings_item_proxy">Proxy Settings</string>
@@ -910,8 +910,8 @@
     <string name="appearance_system_defaults_subtitle">Odaberite koja će se tema koristiti kada vaš uređaj prelazi između svijetlog i tamnog načina rada.</string>
     <string name="appearance_system_light_theme">Tema za svjetlosni način rada</string>
     <string name="appearance_system_dark_theme">Tamna tema</string>
-    <string name="icon_name_flow_light">Flow Light</string>
-    <string name="icon_name_flow_play">Flow Igraj</string>
+    <string name="icon_name_flow_light">GFlow Light</string>
+    <string name="icon_name_flow_play">GFlow Igraj</string>
     <string name="icon_name_material_sky">Materijalno nebo</string>
     <string name="icon_name_material_mint">Materijal Mint</string>
     <string name="icon_name_expressive_scallop">Scallop</string>
@@ -1036,8 +1036,8 @@
     <string name="theme_desc_sky_blue">Lagana, prozračna paleta sa otvorenim nebo plavim.</string>
     <string name="theme_name_cream_paper">Krem papir</string>
     <string name="theme_desc_cream_paper">Topli papirni tonovi za ugodno čitanje tokom dana.</string>
-    <string name="theme_name_classic_dark">Flow Zadano</string>
-    <string name="theme_desc_classic_dark">Originalna paleta Flow sa YouTube crvenim akcentom.</string>
+    <string name="theme_name_classic_dark">GFlow Zadano</string>
+    <string name="theme_desc_classic_dark">Originalna paleta GFlow sa YouTube crvenim akcentom.</string>
     <string name="theme_name_true_black">True Black</string>
     <string name="theme_desc_true_black">Čisti OLED</string>
     <string name="theme_name_monochrome">Monochrome</string>
@@ -1153,9 +1153,9 @@
     <string name="content_settings_home_subscriptions_subtitle">Pomiješajte videozapise s kanala koje pratite na početnoj stranici</string>
     <string name="settings_section_watch_history">Gledajte historiju</string>
     <string name="pause_watch_history_title">Pauzirajte historiju gledanja</string>
-    <string name="pause_watch_history_subtitle">Prestanite čuvati ono što gledate. Deep Flow takođe pauzira učenje</string>
+    <string name="pause_watch_history_subtitle">Prestanite čuvati ono što gledate. Deep GFlow takođe pauzira učenje</string>
     <string name="content_settings_show_app_logo_title">Prikaži ikonu logotipa aplikacije</string>
-    <string name="content_settings_show_app_logo_subtitle">Prikažite logotip Flow na gornjoj traci Početna</string>
+    <string name="content_settings_show_app_logo_subtitle">Prikažite logotip GFlow na gornjoj traci Početna</string>
     <string name="content_settings_header_shorts">Shorts</string>
     <string name="content_settings_shorts_content_title">Prikaži Shorts</string>
     <string name="content_settings_shorts_content_subtitle">Sakrij Shorts posvuda. Sačuvani Shorts i istorija se čuvaju.</string>
@@ -1209,7 +1209,7 @@
     <string name="content_settings_subs_collaborations_title">Saradnje</string>
     <string name="content_settings_subs_collaborations_subtitle">Videozapisi napravljeni sa kanalima koje pratite</string>
     <string name="content_settings_nav_order_title">Redoslijed kartica i zadano</string>
-    <string name="content_settings_nav_order_subtitle">Prevucite da promijenite redoslijed. Odaberite karticu na kojoj se otvara Flow.</string>
+    <string name="content_settings_nav_order_subtitle">Prevucite da promijenite redoslijed. Odaberite karticu na kojoj se otvara GFlow.</string>
     <string name="settings_subs_shorts_shelf_title">Pretplatnička polica za kratke hlače</string>
     <string name="settings_subs_shorts_shelf_subtitle">Prikaži policu Shorts u sažetku sadržaja pretplate</string>
     <string name="settings_home_shorts_shelf_title">Polica za kratke hlače na početnom ekranu</string>
@@ -1274,8 +1274,8 @@
     <string name="player_settings_background_play">Pozadinska reprodukcija</string>
     <string name="pip_listen_in_background">Slušajte u pozadini</string>
     <string name="player_settings_background_play_subtitle">Nastavite igrati kada je aplikacija u pozadini</string>
-    <string name="player_settings_keep_playing_after_swipe">Nastavite igrati nakon zatvaranja Flow</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">Reprodukcija se nastavlja kada prevučete Flow sa nedavnih aplikacija</string>
+    <string name="player_settings_keep_playing_after_swipe">Nastavite igrati nakon zatvaranja GFlow</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">Reprodukcija se nastavlja kada prevučete GFlow sa nedavnih aplikacija</string>
     <string name="player_settings_shorts_background_play">Shorts Pozadinska reprodukcija</string>
     <string name="player_settings_shorts_background_play_subtitle">Nastavite igrati Shorts kada je aplikacija u pozadini</string>
     <string name="player_settings_shorts_pip">Shorts Slika u slici</string>
@@ -1418,14 +1418,14 @@
     <string name="player_settings_audio_original_desc">Koristi izvorni audio zapis videozapisa</string>
     <string name="player_settings_subtitle_language">Željeni jezik titlova</string>
     <string name="player_settings_subtitle_language_dialog_title">Jezik podnaslova</string>
-    <string name="player_settings_subtitle_language_dialog_body">Naslovi se otvaraju na ovom jeziku kada su dostupni. Inače Flow prevodi postojeću stazu.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Naslovi se otvaraju na ovom jeziku kada su dostupni. Inače GFlow prevodi postojeću stazu.</string>
     <string name="player_settings_subtitle_language_none">Nema preferencija</string>
     <string name="player_settings_subtitle_language_none_desc">Koristite prvu traku titlova koju nudi video</string>
     <string name="player_settings_auto_enable_subtitles">Automatski uključite titlove</string>
     <string name="player_settings_auto_enable_subtitles_subtitle">Uključite titlove na željenom jeziku</string>
     <string name="player_settings_video_codec">Zadani video kodek</string>
     <string name="player_settings_video_codec_dialog_title">Zadani video kodek</string>
-    <string name="player_settings_video_codec_dialog_body">Kodek Flow bira prvi. I dalje možete odabrati bilo koji kodek iz menija kvaliteta. H.264 reproducira najglađe na većini uređaja. AV1 i VP9 koriste manje podataka, ali im je potrebno više energije.</string>
+    <string name="player_settings_video_codec_dialog_body">Kodek GFlow bira prvi. I dalje možete odabrati bilo koji kodek iz menija kvaliteta. H.264 reproducira najglađe na većini uređaja. AV1 i VP9 koriste manje podataka, ali im je potrebno više energije.</string>
     <string name="player_settings_video_codec_auto_desc">Neka aplikacija odabere (preferira H.264)</string>
     <string name="player_settings_video_codec_fallback">Fallback Codec</string>
     <string name="player_settings_video_codec_fallback_auto">Automatski</string>
@@ -1521,7 +1521,7 @@
     <string name="cache_videos_size_title">Veličina video keša</string>
     <string name="cache_songs_size_title">Veličina predmemorije pjesme</string>
     <string name="cache_artwork_size_title">Veličina predmemorije umjetnina</string>
-    <string name="cache_size_applies_on_restart">Primjenjuje se sljedeći put kada se Flow pokrene.</string>
+    <string name="cache_size_applies_on_restart">Primjenjuje se sljedeći put kada se GFlow pokrene.</string>
     <string name="btn_back">Nazad</string>
     <string name="back">Nazad</string>
     <string name="btn_close">Zatvori</string>
@@ -1589,7 +1589,7 @@
     <string name="delete_selected">Izbriši odabrano</string>
     <string name="time_management_title">Upravljanje vremenom</string>
     <string name="time_management_subtitle">Pratite i kontrolirajte svoje vrijeme ispred ekrana</string>
-    <string name="stats_disclaimer">Na osnovu vaše historije gledanja u Flow. Stvarna upotreba se može razlikovati.</string>
+    <string name="stats_disclaimer">Na osnovu vaše historije gledanja u GFlow. Stvarna upotreba se može razlikovati.</string>
     <string name="tools_to_manage_time">Alati za upravljanje vremenom</string>
     <string name="remind_bedtime">Podsjeti me kada je vrijeme za spavanje</string>
     <string name="start_time">Vrijeme početka</string>
@@ -1692,12 +1692,12 @@
         <item quantity="other">%1$d dana</item>
     </plurals>
     <string name="import_data_title">Uvoz podataka</string>
-    <string name="import_flow_backup_success">Sigurnosna kopija Flow je uspješno uvezena</string>
-    <string name="import_flow_backup_failed_template">Uvoz sigurnosne kopije Flow nije uspio: %1$s</string>
+    <string name="import_flow_backup_success">Sigurnosna kopija GFlow je uspješno uvezena</string>
+    <string name="import_flow_backup_failed_template">Uvoz sigurnosne kopije GFlow nije uspio: %1$s</string>
     <string name="import_newpipe_failed_template">Uvoz rezervne kopije NewPipea nije uspio: %1$s</string>
     <string name="import_youtube_failed_template">Uvoz sigurnosne kopije YouTube nije uspio: %1$s</string>
-    <string name="import_flow_backup_item_title">Uvezite sigurnosnu kopiju Flow</string>
-    <string name="import_flow_backup_desc">Vratite svoju historiju, postavke i pretplate iz datoteke sigurnosne kopije Flow.</string>
+    <string name="import_flow_backup_item_title">Uvezite sigurnosnu kopiju GFlow</string>
+    <string name="import_flow_backup_desc">Vratite svoju historiju, postavke i pretplate iz datoteke sigurnosne kopije GFlow.</string>
     <string name="import_from_newpipe">Uvoz iz NewPipe-a</string>
     <string name="import_from_newpipe_desc">Uvezite pretplate iz datoteke za izvoz NewPipe (JSON).</string>
     <string name="import_from_libretube">Uvoz iz LibreTube-a</string>
@@ -1829,10 +1829,10 @@
     <string name="location_dialog_subtitle">Odaberite gdje se preuzimaju datoteke pohranjuju na vašem uređaju.</string>
     <string name="location_preset_header">Unaprijed postavljene lokacije</string>
     <string name="location_custom_header">Custom Location</string>
-    <string name="location_downloads_label">Preuzimanja / Flow</string>
-    <string name="location_movies_label">Filmovi / Flow</string>
+    <string name="location_downloads_label">Preuzimanja / GFlow</string>
+    <string name="location_movies_label">Filmovi / GFlow</string>
     <string name="location_internal_app_label">Interna pohrana aplikacija</string>
-    <string name="location_internal_app_desc">Privatno za Flow. Uklonjeno ako deinstalirate.</string>
+    <string name="location_internal_app_desc">Privatno za GFlow. Uklonjeno ako deinstalirate.</string>
     <string name="location_custom_saf_label">Pregledaj…</string>
     <string name="location_custom_saf_desc">Izaberite bilo koju fasciklu koristeći birač sistemskih datoteka</string>
     <string name="download_location_not_writable">Ne mogu spasiti tamo. Korištenje %1$s</string>
@@ -1850,15 +1850,15 @@
         <item quantity="other">%1$d niti</item>
     </plurals>
     <string name="support_donations_title">Podrška i donacije</string>
-    <string name="support_flow_dev_title">Podrška razvoju Flow</string>
-    <string name="support_flow_dev_desc">Ako vam je Flow koristan, možete ga podržati na Open Collective, Patreon ili pomoću kriptovalute ispod. Hvala vam!</string>
-    <string name="support_flow_open_collective">Podržava Flow na Open Collective</string>
-    <string name="support_flow_patreon">Podržava Flow na Patreon</string>
+    <string name="support_flow_dev_title">Podrška razvoju GFlow</string>
+    <string name="support_flow_dev_desc">Ako vam je GFlow koristan, možete ga podržati na Open Collective, Patreon ili pomoću kriptovalute ispod. Hvala vam!</string>
+    <string name="support_flow_open_collective">Podržava GFlow na Open Collective</string>
+    <string name="support_flow_patreon">Podržava GFlow na Patreon</string>
     <string name="thank_you_support_message">Hvala vam na podršci! ❤️</string>
     <string name="address_copied_toast">Adresa je kopirana u međuspremnik</string>
     <string name="donation_address_clip_label">Adresa za donaciju</string>
-    <string name="donation_prompt_title">Uživate u Flow?</string>
-    <string name="donation_prompt_message">Flow je besplatan, otvorenog koda i bez oglasa. Ako je zaslužio mjesto na vašem telefonu, mala podrška će ga održati.</string>
+    <string name="donation_prompt_title">Uživate u GFlow?</string>
+    <string name="donation_prompt_message">GFlow je besplatan, otvorenog koda i bez oglasa. Ako je zaslužio mjesto na vašem telefonu, mala podrška će ga održati.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">Podrška razvoju</string>
     <string name="donation_prompt_later">Možda kasnije</string>
@@ -1877,7 +1877,7 @@
     <string name="about_notices_summary">Word liste i kod iz drugih projekata</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Dnevnik promjena</string>
-    <string name="whats_new_in_flow">Šta je novo u Flow</string>
+    <string name="whats_new_in_flow">Šta je novo u GFlow</string>
     <string name="about_device_info">Informacije o uređaju</string>
     <string name="gnu_license_full_title">GNU Opća javna licenca</string>
     <string name="loading_ellipsis">Učitavanje...</string>
@@ -1933,7 +1933,7 @@
     </plurals>
     <string name="remove_selected_playlist_text">Oni će biti uklonjeni sa ove plejliste.</string>
     <string name="remove_selected_watch_later_text">Oni će biti uklonjeni iz Gledanja kasnije.</string>
-    <string name="welcome_to_flow">Dobrodošli u Flow</string>
+    <string name="welcome_to_flow">Dobrodošli u GFlow</string>
     <string name="onboarding_subtitle">Recite nam šta vas zanima</string>
     <string name="onboarding_instructions">Odaberite najmanje 3 teme da personalizirate svoje iskustvo</string>
     <string name="onboarding_interests_title">u čemu uživate?</string>
@@ -1974,7 +1974,7 @@
     <string name="onboarding_step_interests">Interesi</string>
     <string name="onboarding_step_channels">Kanali</string>
     <string name="onboarding_step_import">Uvoz</string>
-    <string name="onboarding_import_source_flow">Sigurnosna kopija Flow</string>
+    <string name="onboarding_import_source_flow">Sigurnosna kopija GFlow</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Ovdje je sve opciono. Postavke imaju isti uvoz.</string>
     <string name="onboarding_import_done">Uvezeno</string>
@@ -2000,7 +2000,7 @@
         <item quantity="few">Odaberite još %d</item>
         <item quantity="other">Odaberite još %d</item>
     </plurals>
-    <string name="onboarding_welcome_title">Neka Flow bude vaš</string>
+    <string name="onboarding_welcome_title">Neka GFlow bude vaš</string>
     <string name="onboarding_welcome_subtitle">Video zapisi i muzika o onome što volite. Podešavanje traje minut.</string>
     <string name="onboarding_alerts_title">Nikada ne propustite otpremanje</string>
     <string name="onboarding_alerts_subtitle">Obavijestite se kada vaši kanali budu objavljivali.</string>
@@ -2041,7 +2041,7 @@
     <string name="category_creative">Kreativno</string>
     <string name="category_science_nature">Nauka i priroda</string>
     <string name="category_news_current_events">Vijesti &amp; Aktuelni događaji</string>
-    <string name="flow_control_center">Flow Kontrolni centar</string>
+    <string name="flow_control_center">GFlow Kontrolni centar</string>
     <string name="action_refresh">Osvježi</string>
     <string name="loading_neural_matrix">Učitavanje neuronske matrice...</string>
     <string name="neural_interest_map_subtitle">Vaša mapa neuralnog interesovanja</string>
@@ -2056,7 +2056,7 @@
     <string name="persona_initiate_title">Posvećeni</string>
     <string name="persona_initiate_description">Tek počinjem. Vaš profil se još uvijek formira.</string>
     <string name="persona_audiophile_title">Audiofil</string>
-    <string name="persona_audiophile_description">Koristite Flow uglavnom za muziku. Vibra je sve.</string>
+    <string name="persona_audiophile_description">Koristite GFlow uglavnom za muziku. Vibra je sve.</string>
     <string name="persona_livewire_title">The Livewire</string>
     <string name="persona_livewire_description">Volite sirovu energiju prijenosa uživo i premijera.</string>
     <string name="persona_night_owl_title">Noćna sova</string>
@@ -2085,7 +2085,7 @@
     <string name="stats_topics">Teme</string>
     <string name="empty_bubble_cloud_message">Pogledajte nekoliko videozapisa kako biste popunili svoju interesnu maglicu!</string>
     <string name="export_profile_data">Izvezi podatke profila</string>
-    <string name="flow_neural_profile_export_subject">Flow Izvoz neuronskog profila</string>
+    <string name="flow_neural_profile_export_subject">GFlow Izvoz neuronskog profila</string>
     <string name="screen_title_music_library">Muzička biblioteka</string>
     <string name="header_your_collection">Vaša kolekcija</string>
     <string name="subtitle_liked_music">Vaše omiljene pesme</string>
@@ -2181,7 +2181,7 @@
     <string name="settings_resume_from_headphones_title">Nastavi sa slušalica</string>
     <string name="settings_resume_from_headphones_summary">Dugme Play na slušalicama ponovo pokreće vaše posljednje pjesme</string>
     <string name="playback_background_restricted_title">Pozadinska aktivnost je ograničena</string>
-    <string name="playback_background_restricted_subtitle">Vaš telefon može zaustaviti Flow kada ga prevučete. Dodirnite da to dozvolite.</string>
+    <string name="playback_background_restricted_subtitle">Vaš telefon može zaustaviti GFlow kada ga prevučete. Dodirnite da to dozvolite.</string>
     <string name="settings_music_side_swipes_title">Brzina i jačina prevlačenja</string>
     <string name="settings_music_side_swipes_summary">Prevucite lijevu stranu za brzinu, desnu za jačinu zvuka</string>
     <string name="music_watch_video_desc">Otvorite muzički video u video plejeru</string>
@@ -2355,7 +2355,7 @@
     <string name="eq_bass_boost">Pojačanje basa</string>
     <string name="eq_edit">Uredi ekvilajzer</string>
     <string name="eq_system">Sistemski ekvilajzer</string>
-    <string name="eq_system_desc">Dodaje se vlastitom ekvilajzeru Flow</string>
+    <string name="eq_system_desc">Dodaje se vlastitom ekvilajzeru GFlow</string>
     <string name="eq_graph_description">Kriva odgovora, %1$d pojasevi. Prevucite tačku da je promijenite.</string>
     <string name="eq_graph_hint">Dodirnite krivu da dodate traku</string>
     <string name="eq_name">Ime</string>
@@ -2482,7 +2482,7 @@
     <string name="download_menu_style_compact_desc">Uređivanje naslova, padajućih menija i broja niti</string>
     <string name="download_ask_every_time_title">Pitaj svaki put</string>
     <string name="download_ask_every_time_summary">Kada je isključeno, Preuzimanje koristi kvalitet vašeg preuzimanja</string>
-    <string name="share_download_with_flow">Preuzmite sa Flow</string>
+    <string name="share_download_with_flow">Preuzmite sa GFlow</string>
     <string name="share_download_not_a_video">Samo video zapisi se mogu preuzeti sa zajedničkog linka</string>
     <string name="downloads_storage_card_title">Sažetak skladištenja</string>
     <string name="downloads_storage_card_summary">Prikažite prostor koji se koristi i slobodan na vrhu Preuzimanja</string>
@@ -2541,7 +2541,7 @@
     <string name="subtitle_timing_step_template">%1$s s</string>
     <string name="download_subtitle_file">Datoteka titlova</string>
     <string name="download_subtitle_file_subtitle">Sačuvajte titlove na vašem jeziku titlova pored video zapisa preuzetih bez menija</string>
-    <string name="subtitle_add_file_failed">Flow ne može pročitati tu datoteku kao titlove</string>
+    <string name="subtitle_add_file_failed">GFlow ne može pročitati tu datoteku kao titlove</string>
     <string name="off">Isključeno</string>
     <string name="on">On</string>
     <string name="player_settings">Postavke plejera</string>
@@ -2586,13 +2586,13 @@
     <string name="check_for_updates">Provjerite ima li ažuriranja</string>
     <string name="check_for_updates_subtitle">Dodirnite za provjeru najnovije verzije</string>
     <string name="checking_for_updates">Provjera ažuriranja…</string>
-    <string name="flow_is_up_to_date">Flow je ažuriran!</string>
+    <string name="flow_is_up_to_date">GFlow je ažuriran!</string>
     <string name="update_check_failed">Nije moguće provjeriti ažuriranja. Provjerite svoju vezu.</string>
     <string name="export_engine_data">Izvezi profil motora</string>
     <string name="export_engine_data_subtitle">Napravite sigurnosnu kopiju vaše AI ličnosti i podataka o učenju</string>
     <string name="export_engine_success">Profil motora je uspješno izvezen</string>
     <string name="export_engine_failed">Izvoz profila motora nije uspio</string>
-    <string name="import_engine_data">Uvezite podatke motora Flow</string>
+    <string name="import_engine_data">Uvezite podatke motora GFlow</string>
     <string name="import_engine_data_desc">Vratite svoj AI profil ličnosti iz rezervne kopije</string>
     <string name="import_engine_success">Profil motora je uspješno vraćen</string>
     <string name="import_engine_failed">Uvoz profila motora nije uspio</string>
@@ -2637,16 +2637,16 @@
     <string name="linked_consent_ask">Pitaj svaki put</string>
     <string name="linked_consent_allowed">Dozvoljeno</string>
     <string name="linked_consent_declined">Nije dozvoljeno</string>
-    <string name="linked_intro">Održavajte sinhronizaciju ovog uređaja sa svojim drugim uređajima putem vašeg Flow servera za sinhronizaciju, WebDAV foldera ili vaše Wi-Fi mreže. Sve je šifrirano na vašim uređajima; nijedan server to ne može pročitati.</string>
+    <string name="linked_intro">Održavajte sinhronizaciju ovog uređaja sa svojim drugim uređajima putem vašeg GFlow servera za sinhronizaciju, WebDAV foldera ili vaše Wi-Fi mreže. Sve je šifrirano na vašim uređajima; nijedan server to ne može pročitati.</string>
     <string name="linked_create_title">Kreirajte grupu</string>
-    <string name="linked_create_body">Započnite povezivanje na Flow serveru za sinhronizaciju, u WebDAV folderu ili na ovoj mreži</string>
+    <string name="linked_create_body">Započnite povezivanje na GFlow serveru za sinhronizaciju, u WebDAV folderu ili na ovoj mreži</string>
     <string name="linked_where_title">Gdje bi se vaši uređaji trebali sinhronizirati?</string>
     <string name="linked_restore_where_title">Gdje je grupa?</string>
-    <string name="linked_where_server">Flow server za sinhronizaciju</string>
+    <string name="linked_where_server">GFlow server za sinhronizaciju</string>
     <string name="linked_where_server_body">Vaš vlastiti server: ažuriranja uživo i najbrža sinhronizacija. Potrebna je njegova adresa i administratorski token</string>
     <string name="linked_where_webdav">WebDAV folder</string>
     <string name="linked_where_webdav_body">Nextcloud ili neki drugi WebDAV server. Potrebna je adresa foldera, korisničko ime i lozinka</string>
-    <string name="linked_webdav_body">Koristite praznu fasciklu samo za Flow. Prijava se čuva samo u sigurnoj pohrani ovog uređaja i predaje se uređajima koje povežete.</string>
+    <string name="linked_webdav_body">Koristite praznu fasciklu samo za GFlow. Prijava se čuva samo u sigurnoj pohrani ovog uređaja i predaje se uređajima koje povežete.</string>
     <string name="linked_webdav_url">Adresa foldera</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">Korisničko ime</string>
@@ -2783,7 +2783,7 @@
     <string name="linked_profile_add_body">Novi profil na ovom uređaju se sinhronizuje sa njim.</string>
     <string name="linked_profile_add">Dodaj</string>
     <string name="linked_profile_limit">Ovaj uređaj već ima %1$d profile.</string>
-    <string name="linked_profile_switch_body">Samo profil koji se koristi može započeti sinhronizaciju, tako da se Flow prvo ponovo pokreće u njemu. Zatim tamo uključite sinhronizaciju.</string>
+    <string name="linked_profile_switch_body">Samo profil koji se koristi može započeti sinhronizaciju, tako da se GFlow prvo ponovo pokreće u njemu. Zatim tamo uključite sinhronizaciju.</string>
     <string name="linked_profile_switch">Prebacite se na sinhronizaciju</string>
     <string name="sync_default_only_title">Prebacite se na %1$s za sinhronizaciju</string>
     <string name="sync_devices_subtitle">Sinhronizirajte biblioteku, historiju i profil preko lokalne Wi-Fi mreže</string>
@@ -2854,12 +2854,12 @@
     <string name="sync_error_peer_also_receive">Drugi uređaj je također postavljen na Prijem. Postavite na Pošalji, a zatim pokušajte ponovo.</string>
     <string name="sync_error_qr_expired">Ovaj kod je istekao. Zamolite drugi uređaj da kreira novi. Ako kodovi i dalje ističu odmah, provjerite jesu li datum i vrijeme ispravni na oba uređaja.</string>
     <string name="sync_error_qr_wrong_version">Nekompatibilna verzija aplikacije na drugom uređaju.</string>
-    <string name="sync_error_qr_not_flow">To ne izgleda kao valjani Flow podaci o vezi.</string>
+    <string name="sync_error_qr_not_flow">To ne izgleda kao valjani GFlow podaci o vezi.</string>
     <string name="sync_error_qr_bad_address">Podacima o vezi nedostaje važeća mrežna adresa.</string>
-    <string name="sync_error_qr_not_local">Ovaj kod pokazuje izvan vaše lokalne mreže, tako da se Flow neće povezati na njega. Koristite samo kodove prikazane na vašim uređajima.</string>
+    <string name="sync_error_qr_not_local">Ovaj kod pokazuje izvan vaše lokalne mreže, tako da se GFlow neće povezati na njega. Koristite samo kodove prikazane na vašim uređajima.</string>
     <string name="sync_error_no_peer">Nijedan uređaj nije povezan prije isteka koda. Provjerite jesu li oba uređaja na istoj Wi-Fi mreži, a zatim pokušajte ponovo.</string>
     <string name="sync_error_unreachable">Nije moguće doći do drugog uređaja. Provjerite jesu li oba uređaja na istoj Wi-Fi mreži i da VPN ili zaštitni zid ne blokiraju vezu.</string>
-    <string name="sync_error_timeout">Drugi uređaj je prestao da reaguje. Ostavite Flow otvorenim na oba uređaja i pokušajte ponovo.</string>
+    <string name="sync_error_timeout">Drugi uređaj je prestao da reaguje. Ostavite GFlow otvorenim na oba uređaja i pokušajte ponovo.</string>
     <string name="sync_error_peer_closed">Drugi uređaj je prekinuo vezu. Provjerite ima li poruke, a zatim pokušajte ponovo.</string>
     <string name="sync_error_corrupted">Podaci su oštećeni na putu. Pokušajte ponovo.</string>
     <string name="sync_error_apply_failed">Podaci su stigli, ali ih nije bilo moguće sačuvati. Ništa na ovom uređaju nije promijenjeno.</string>
@@ -2867,7 +2867,7 @@
     <string name="sync_error_code_not_confirmed">Verifikacioni kodovi nisu potvrđeni, tako da ništa nije preneseno.</string>
     <string name="sync_error_code_rejected">Drugi uređaj nije potvrdio verifikacioni kod, tako da ništa nije preneseno.</string>
     <string name="sync_error_declined">Spajanje je odbijeno. Ništa nije preneseno.</string>
-    <string name="sync_error_protocol">Dva uređaja se nisu mogla složiti oko koraka sinhronizacije. Ažurirajte Flow na oba uređaja i pokušajte ponovo.</string>
+    <string name="sync_error_protocol">Dva uređaja se nisu mogla složiti oko koraka sinhronizacije. Ažurirajte GFlow na oba uređaja i pokušajte ponovo.</string>
     <string name="sync_error_peer">Drugi uređaj je prijavio problem: %1$s</string>
     <string name="sync_step_title_send">Pošalji</string>
     <string name="sync_step_title_receive">Primite</string>
@@ -2892,8 +2892,8 @@
     <string name="sync_collection_likes_body">Sviđa mi se i ne sviđa se videozapisi i muzika.</string>
     <string name="sync_collection_subscriptions_body">Kanali koje pratite.</string>
     <string name="sync_collection_settings_body">Postavke reprodukcije, izgleda i preuzimanja.</string>
-    <string name="sync_collection_recommendation_profile_body">Šta je Flow naučio o onome što gledate.</string>
-    <string name="sync_collection_music_profile_body">Šta je Flow naučio o onome što slušate.</string>
+    <string name="sync_collection_recommendation_profile_body">Šta je GFlow naučio o onome što gledate.</string>
+    <string name="sync_collection_music_profile_body">Šta je GFlow naučio o onome što slušate.</string>
     <string name="sync_waiting_for_peer">Čeka se da se drugi uređaj poveže…</string>
     <string name="sync_cancel_session">Otkaži sinhronizaciju</string>
     <string name="sync_expires_label">QR kod ističe</string>
@@ -2967,7 +2967,7 @@
     <string name="error_not_available">Video nije dostupan</string>
     <string name="error_not_available_hint">Ovaj video je možda obrisao, učinio privatnim ili uklonio YouTube.</string>
     <string name="error_not_supported">Vrsta sadržaja nije podržana</string>
-    <string name="error_not_supported_hint">Ovaj format ili tip sadržaja ne može se reproducirati u Flow.</string>
+    <string name="error_not_supported_hint">Ovaj format ili tip sadržaja ne može se reproducirati u GFlow.</string>
     <string name="error_no_internet">Nema internetske veze</string>
     <string name="error_no_internet_hint">Provjerite Wi-Fi ili mobilne podatke i pokušajte ponovo.</string>
     <string name="error_timeout">Veza je istekla</string>
@@ -2985,7 +2985,7 @@
     <string name="error_playback_failed">Reprodukcija nije uspjela</string>
     <string name="error_playback_failed_hint">Došlo je do neočekivane greške igrača. Molimo pokušajte ponovo.</string>
     <string name="error_extraction_failed">Parsiranje video podataka nije uspjelo</string>
-    <string name="error_extraction_failed_hint">YouTube je možda ažurirao svoj format. Flow će se uskoro ažurirati — pokušajte ponovo kasnije.</string>
+    <string name="error_extraction_failed_hint">YouTube je možda ažurirao svoj format. GFlow će se uskoro ažurirati — pokušajte ponovo kasnije.</string>
     <string name="error_generic">Učitavanje videozapisa nije uspjelo</string>
     <string name="error_generic_hint">Došlo je do nepoznate greške. Molimo pokušajte ponovo.</string>
     <string name="music_playback_warning_forbidden">Pristup muzičkom prijenosu je odbijen. YouTube možda ograničava ovaj IP; pokušajte ponovo učitati ili prebaciti mrežu/VPN.</string>
@@ -3038,7 +3038,7 @@
     <string name="settings_item_diagnostics">Dijagnostika</string>
     <string name="settings_item_diagnostics_subtitle">Pregledajte evidenciju grešaka i izvještaje o padu</string>
     <string name="diagnostics_title">Dijagnostika</string>
-    <string name="diagnostics_report_subject">Flow Izvještaj o dijagnostici</string>
+    <string name="diagnostics_report_subject">GFlow Izvještaj o dijagnostici</string>
     <string name="diagnostics_tab_session">Dnevnici sesija</string>
     <string name="diagnostics_tab_crashes">Izvještaji o padu</string>
     <string name="diagnostics_copy">Kopiraj izvještaj</string>
@@ -3048,7 +3048,7 @@
     <string name="diagnostics_clear_confirm_body">Svi sačuvani izvještaji o padu će biti izbrisani. Ovo se ne može poništiti.</string>
     <string name="diagnostics_reset_session">Resetujte sesiju YouTube</string>
     <string name="diagnostics_reset_session_confirm_title">Resetirati YouTube sesiju?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow će izgraditi novi identitet reprodukcije. Isprobajte ovo ako videozapisi prestanu nakon jedne minute ili se ne reproduciraju.\n\nReprodukcija može biti gruba minut ili dva. To ne utiče na vaše sačuvane podatke.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow će izgraditi novi identitet reprodukcije. Isprobajte ovo ako videozapisi prestanu nakon jedne minute ili se ne reproduciraju.\n\nReprodukcija može biti gruba minut ili dva. To ne utiče na vaše sačuvane podatke.</string>
     <string name="diagnostics_reset_session_done">Resetovanje sesije YouTube. Ponovo otvorite videozapis da pokušate ponovo.</string>
     <string name="diagnostics_profiles_section">Profili (debug)</string>
     <string name="diagnostics_profiles_footer">Samo za ispravljanje grešaka. Prebacivanje ponovo pokreće aplikaciju.</string>
@@ -3115,7 +3115,7 @@
     <string name="profiles_copy_subscriptions">Pretplate</string>
     <string name="profiles_copy_subscriptions_summary">Kanali i grupe kanala</string>
     <string name="profiles_copy_recommendations">Preporuke</string>
-    <string name="profiles_copy_recommendations_summary">Šta je Flow naučio o vašem ukusu</string>
+    <string name="profiles_copy_recommendations_summary">Šta je GFlow naučio o vašem ukusu</string>
     <string name="profiles_create_and_switch">Kreirajte i prebacite se</string>
     <string name="profiles_create">Kreirajte profil</string>
     <string name="profiles_save">Sačuvaj</string>
@@ -3267,7 +3267,7 @@
     <string name="shorts_playback_speed">Brzina reprodukcije</string>
     <string name="speed_normal">Normalno</string>
     <string name="export_watch_history_title">Gledajte historiju</string>
-    <string name="export_watch_history_desc">Izvezi kao YouTube-istorija JSON (uvozi u LibreTube i Flow)</string>
+    <string name="export_watch_history_desc">Izvezi kao YouTube-istorija JSON (uvozi u LibreTube i GFlow)</string>
     <string name="history_export_failed">Izvoz historije gledanja nije uspio</string>
     <string name="history_delete_shorts">Izbrišite Shorts iz istorije</string>
     <string name="history_delete_shorts_title">Izbrisati Shorts?</string>
@@ -3280,7 +3280,7 @@
     <string name="no_match_found">Nije pronađeno podudaranje</string>
     <string name="recognition_error">Prepoznavanje nije uspjelo</string>
     <string name="try_again">Pokušajte ponovo</string>
-    <string name="search_in_flow">Traži u Flow</string>
+    <string name="search_in_flow">Traži u GFlow</string>
     <string name="recognition_search_history">Pretražite prepoznate pjesme</string>
     <string name="recognition_history_empty">Ovdje će se pojaviti prepoznate pjesme</string>
     <string name="recognition_clear_history">Izbrisati historiju?</string>
@@ -3310,15 +3310,15 @@
     <string name="discord_presence_account">Discord nalog</string>
     <string name="discord_presence_privacy_section">Rizik privatnosti i naloga</string>
     <string name="discord_presence_privacy_title">Privatnost</string>
-    <string name="discord_presence_privacy_body">Flow dijeli naslov, kreatora, umjetničko djelo i napredak onoga što svirate. Podrazumevano isključeno. Vaš Discord token je šifriran i nikada nije evidentiran.</string>
+    <string name="discord_presence_privacy_body">GFlow dijeli naslov, kreatora, umjetničko djelo i napredak onoga što svirate. Podrazumevano isključeno. Vaš Discord token je šifriran i nikada nije evidentiran.</string>
     <string name="discord_presence_gateway_warning">Ovo se prijavljuje pomoću vašeg Discord tokena umjesto službene prijave. To krši Discord-ove Uslove korištenja i može ograničiti ili zabraniti vaš račun.</string>
     <string name="discord_presence_risk_dialog_title">Prihvatiti rizik računa Discord?</string>
-    <string name="discord_presence_risk_dialog_body">Povezivanje daje Flow vaš Discord token. Ostaje šifriran na ovom uređaju i šalje se samo u Discord. Ova metoda krši Discord-ove Uslove korištenja, tako da vaš račun može biti ograničen ili zabranjen.</string>
+    <string name="discord_presence_risk_dialog_body">Povezivanje daje GFlow vaš Discord token. Ostaje šifriran na ovom uređaju i šalje se samo u Discord. Ova metoda krši Discord-ove Uslove korištenja, tako da vaš račun može biti ograničen ili zabranjen.</string>
     <string name="discord_presence_risk_accept">Razumijem, poveži se</string>
     <string name="discord_error_not_initialized">Discord Rich Presence nije inicijaliziran.</string>
     <string name="discord_error_enable_before_connect">Omogućite Discord Rich Presence prije povezivanja računa.</string>
     <string name="discord_error_unavailable">Discord Rich Presence nije dostupan u ovoj verziji.</string>
-    <string name="discord_error_open_flow">Otvorite Flow prije povezivanja Discord-a.</string>
+    <string name="discord_error_open_flow">Otvorite GFlow prije povezivanja Discord-a.</string>
     <string name="discord_error_connection_in_progress">Discord veza je već u toku.</string>
     <string name="discord_error_login_timeout">Discord prijava je istekla.</string>
     <string name="discord_error_login_cancelled">Discord veza je otkazana.</string>
@@ -3332,7 +3332,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Otkucaji srca Discord Gatewaya nisu potvrđeni.</string>
     <string name="discord_error_heartbeat_failed">Otkucaj srca Discord Gatewaya nije uspio.</string>
     <string name="discord_account_fallback">Discord korisnik</string>
-    <string name="discord_presence_playing_fallback">Igra se u Flow</string>
+    <string name="discord_presence_playing_fallback">Igra se u GFlow</string>
     <string name="discord_presence_by_creator">od %1$s</string>
     <string name="settings_item_interface_mode">Način rada interfejsa</string>
     <string name="settings_item_interface_mode_subtitle">Odaberite automatski, mobilni ili TV izgled</string>
@@ -3345,7 +3345,7 @@
     <string name="interface_mode_tv_summary">Uvijek koristite televizijski interfejs prilagođen daljinskom upravljaču</string>
     <string name="tv_player_queue">Red</string>
     <string name="tv_remote_guide_title">Vodič za daljinski upravljač i tastaturu</string>
-    <string name="tv_remote_guide_subtitle">Brza referenca za navigaciju Flow sa kauča</string>
+    <string name="tv_remote_guide_subtitle">Brza referenca za navigaciju GFlow sa kauča</string>
     <string name="tv_guide_navigation_title">Navigacija</string>
     <string name="tv_guide_search_title">Pretražujte i pretražujte</string>
     <string name="tv_guide_playback_title">Reprodukcija</string>
@@ -3377,9 +3377,9 @@
     <string name="tv_guide_player_media">Tasteri za reprodukciju, pauzu, prethodni, sljedeći, premotavanje, premotavanje unaprijed i titlovi rade direktno.</string>
     <string name="tv_guide_player_back">Prvo zatvorite panel ili kontrole; pritisnite ponovo da napustite plejer.</string>
     <string name="widget_now_playing_label">Sada svira</string>
-    <string name="widget_now_playing_description">Kontrolišite muziku koja se reprodukuje u Flow</string>
+    <string name="widget_now_playing_description">Kontrolišite muziku koja se reprodukuje u GFlow</string>
     <string name="widget_quick_actions_label">Brze akcije</string>
-    <string name="widget_quick_actions_description">Pretražujte Flow i idite na preuzimanja, istoriju ili prepoznavanje</string>
+    <string name="widget_quick_actions_description">Pretražujte GFlow i idite na preuzimanja, istoriju ili prepoznavanje</string>
     <string name="widget_recognize_label">Prepoznajte muziku</string>
     <string name="widget_recognize_description">Prepoznajte pjesmu koja svira oko vas jednim dodirom</string>
     <string name="widget_turntable_label">Gramofon</string>
@@ -3445,7 +3445,7 @@
     <string name="widget_week_title">Poslednjih 7 dana</string>
     <string name="widget_week_top_artist">Najbolji umjetnik ovog mjeseca</string>
     <string name="settings_widgets_title">Widgeti</string>
-    <string name="settings_widgets_summary">Stavite Flow na početni ekran</string>
+    <string name="settings_widgets_summary">Stavite GFlow na početni ekran</string>
     <string name="settings_widgets_add_header">Dodaj na početni ekran</string>
     <string name="settings_widgets_footer">Dodirnite jedan da ga postavite ili dugo pritisnite početni ekran.</string>
     <string name="settings_widgets_unsupported">Vaš pokretač ne može dodati vidžete za aplikacije. Dugo pritisnite početni ekran da ga dodate.</string>
@@ -3461,7 +3461,7 @@
     <string name="ui_navigate">Navigate</string>
     <string name="ui_options">Opcije</string>
     <string name="ui_selected">Odabrano</string>
-    <string name="ui_flow_logo">Flow logo</string>
+    <string name="ui_flow_logo">GFlow logo</string>
     <string name="ui_list_view">Prikaz liste</string>
     <string name="ui_grid_view">Mrežni prikaz</string>
     <string name="ui_back">Nazad</string>
@@ -3484,7 +3484,7 @@
     <string name="ui_no_crash_logs">Nema dnevnika pada</string>
     <string name="ui_copy_log">Kopiraj dnevnik</string>
     <string name="ui_clear_and_continue">Obriši i nastavi</string>
-    <string name="crash_title">Flow je neočekivano zatvoren</string>
+    <string name="crash_title">GFlow je neočekivano zatvoren</string>
     <string name="crash_subtitle">Ovaj izvještaj ostaje na vašem uređaju dok ga ne podijelite.</string>
     <string name="crash_summary_error">Greška</string>
     <string name="crash_summary_message">Poruka</string>
@@ -3497,7 +3497,7 @@
     <string name="crash_report">Izvještaj</string>
     <string name="crash_continue">Nastavi</string>
     <string name="crash_report_copied">Kompletan izvještaj kopiran. Zalijepite ga u polje Dnevnici.</string>
-    <string name="ui_crashed_last_session">Flow je srušio posljednju sesiju</string>
+    <string name="ui_crashed_last_session">GFlow je srušio posljednju sesiju</string>
     <string name="ui_copy_log_description">Kopirajte dnevnik ispod i zalijepite ga u GitHub problem kako bi se mogao popraviti.</string>
     <string name="ui_search_settings">Postavke pretraživanja…</string>
     <string name="ui_custom_interest_title">Dodajte prilagođenu kamatu</string>
@@ -3505,7 +3505,7 @@
     <string name="ui_custom_interest_hint">Prilagođeno interesovanje (npr. džez, astrofizika)</string>
     <string name="ui_add_interest">Dodajte interesovanje</string>
     <string name="ui_version">Verzija %1$s</string>
-    <string name="update_download_prompt">Dostupna je nova verzija Flow (%1$s). Preuzmite najnoviji APK?</string>
+    <string name="update_download_prompt">Dostupna je nova verzija GFlow (%1$s). Preuzmite najnoviji APK?</string>
     <string name="ui_instrumental">I N S T R U M E N T A L</string>
     <string name="ui_playlist_empty">Plejlista je prazna</string>
     <plurals name="ui_downloading_videos">
@@ -3576,7 +3576,7 @@
     <string name="notification_downloading">Preuzimanje: %1$s</string>
     <string name="notification_download_complete">Preuzimanje je završeno</string>
     <string name="notification_download_failed">Preuzimanje nije uspjelo</string>
-    <string name="notification_channel_downloads_name">Flow Preuzimanja</string>
+    <string name="notification_channel_downloads_name">GFlow Preuzimanja</string>
     <string name="notification_download_paused">Pauzirano — %1$s</string>
     <string name="notification_download_paused_hint">dodirnite za nastavak</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3599,10 +3599,10 @@
     </plurals>
     <string name="notification_update_available">Dostupno ažuriranje: %1$s</string>
     <string name="notification_tap_to_update">Dodirnite za ažuriranje na najnoviju verziju.</string>
-    <string name="update_downloading_notification">Preuzimanje Flow %1$s</string>
-    <string name="update_ready_notification">Flow %1$s je spreman</string>
+    <string name="update_downloading_notification">Preuzimanje GFlow %1$s</string>
+    <string name="update_ready_notification">GFlow %1$s je spreman</string>
     <string name="update_ready_notification_text">Verified. Dodirnite za instalaciju.</string>
-    <string name="update_title">Flow %1$s je ovdje</string>
+    <string name="update_title">GFlow %1$s je ovdje</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Ne sada</string>
     <string name="update_skip_version">Preskoči ovu verziju</string>
@@ -3614,11 +3614,11 @@
     <string name="update_action_allow">Dozvoli instalacije</string>
     <string name="update_action_install">Instalirajte ažuriranje</string>
     <string name="update_action_installing">Instaliranje</string>
-    <string name="update_permission_notice">Dozvolite Flow da instalira ažuriranja. Android traži ovo jednom.</string>
+    <string name="update_permission_notice">Dozvolite GFlow da instalira ažuriranja. Android traži ovo jednom.</string>
     <string name="update_failed_network">Preuzimanje je zaustavljeno. Provjerite vezu i pokušajte ponovo.</string>
     <string name="update_failed_storage">Nema dovoljno prostora za ažuriranje.</string>
     <string name="update_failed_checksum">Fajl nije odgovarao izdanju, pa je izbrisan. Pokušajte ponovo.</string>
-    <string name="update_failed_package">Datoteka nije ažurirana Flow, pa je izbrisana.</string>
+    <string name="update_failed_package">Datoteka nije ažurirana GFlow, pa je izbrisana.</string>
     <string name="update_failed_install">Android nije mogao instalirati ažuriranje. Pokušajte ponovo.</string>
     <string name="notification_watch_later_reminder">Gledajte kasnije podsjetnik</string>
     <string name="notification_video_live">Video je uživo</string>
@@ -3694,7 +3694,7 @@
         <item quantity="other">%1$d fajlova je skriveno</item>
     </plurals>
     <string name="local_manage">Upravljaj</string>
-    <string name="local_partial_access_title">Flow može vidjeti samo videozapise koje ste odabrali</string>
+    <string name="local_partial_access_title">GFlow može vidjeti samo videozapise koje ste odabrali</string>
     <string name="local_partial_access_body">Dozvolite pristup svim videozapisima da vidite ostale.</string>
     <string name="local_open_settings">Otvorite postavke</string>
     <string name="local_permission_denied_body">Dozvolite pristup videozapisima i muzici u postavkama aplikacije da ih vidite ovdje.</string>
@@ -3762,7 +3762,7 @@
     <string name="downloads_sort_largest">Najveći</string>
     <string name="downloads_sort_title">Naslov</string>
     <string name="downloads_sort_channel">Kanal</string>
-    <string name="downloads_storage_used">%1$s u Flow</string>
+    <string name="downloads_storage_used">%1$s u GFlow</string>
     <string name="downloads_storage_free">%1$s besplatno</string>
     <string name="downloads_storage_videos">Videozapisi %1$s</string>
     <string name="downloads_storage_music">Muzika %1$s</string>
@@ -3816,9 +3816,9 @@
     <string name="download_failed_audio_length">Dobijanje dužine audio sadržaja nije uspjelo</string>
     <string name="download_workers_failed">Jedan ili više radnika su otkazali</string>
     <string name="download_block_failed">Blok %1$s nije uspio: %2$s</string>
-    <string name="import_migrate_description">Prenesite svoje pretplate i historiju sa drugih platformi na Flow neprimjetno.</string>
+    <string name="import_migrate_description">Prenesite svoje pretplate i historiju sa drugih platformi na GFlow neprimjetno.</string>
     <string name="import_backup_restore">Backup &amp; Restore</string>
-    <string name="import_manage_backups">Upravljajte svojim sigurnosnim kopijama Flow</string>
+    <string name="import_manage_backups">Upravljajte svojim sigurnosnim kopijama GFlow</string>
     <string name="import_external_services">Eksterne usluge</string>
     <string name="import_other_youtube_clients">Uvoz iz drugih YouTube klijenata</string>
     <string name="imported_successfully">%1$s je uspješno uvezen</string>
@@ -3900,7 +3900,7 @@
     <string name="settings_about_summary">Verzija, licenca i linkovi</string>
     <string name="settings_theme_summary">Paleta i svijetli ili tamni stil</string>
     <string name="settings_font_title">Font</string>
-    <string name="settings_font_summary">Pismo korišteno u Flow</string>
+    <string name="settings_font_summary">Pismo korišteno u GFlow</string>
     <string name="settings_keywords_font">font, tekst, slova, ttf, otf</string>
     <string name="font_system_default">Sistemski zadani</string>
     <string name="font_condensed">Kondenzirano</string>
@@ -4007,14 +4007,14 @@
     <string name="settings_section_watched">Gledali video zapise</string>
     <string name="settings_section_sharing">Dijeljenje</string>
     <string name="settings_section_links">Linkovi</string>
-    <string name="content_settings_open_links_title">Otvorite YouTube veze u Flow</string>
+    <string name="content_settings_open_links_title">Otvorite YouTube veze u GFlow</string>
     <string name="content_settings_open_links_subtitle">Odaberite koji se linkovi otvaraju ovdje</string>
     <string name="content_settings_open_links_all">Uključeno za svaku adresu YouTube</string>
     <string name="content_settings_open_links_some">Uključeno za %1$d od %2$d adresa</string>
     <string name="content_settings_open_links_off">Isključeno. Linkovi se otvaraju u drugoj aplikaciji</string>
     <string name="content_settings_open_links_system_asks">Android pita koju aplikaciju koristiti</string>
     <string name="content_settings_shared_links_title">Shared links</string>
-    <string name="content_settings_shared_links_subtitle">Šta radi video koji se dijeli na Flow</string>
+    <string name="content_settings_shared_links_subtitle">Šta radi video koji se dijeli na GFlow</string>
     <string name="content_settings_shared_links_dialog_body">Linkovi koje dodirnete u drugim aplikacijama uvijek se reproduciraju.</string>
     <string name="content_settings_shared_links_play">Igrajte odmah</string>
     <string name="content_settings_shared_links_ask_while_playing">Pitaj dok nešto svira</string>
@@ -4037,7 +4037,7 @@
     <string name="settings_backup_tab_auto">Automatski</string>
     <string name="settings_backup_full">Potpuna sigurnosna kopija</string>
     <string name="settings_backup_individual">Individualni izvoz</string>
-    <string name="settings_backup_restore_flow">Vraćanje iz Flow</string>
+    <string name="settings_backup_restore_flow">Vraćanje iz GFlow</string>
     <string name="settings_backup_source_youtube">YouTube i Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -4059,7 +4059,7 @@
     <string name="settings_storage_access_summary">Također omogućava da lokalni mediji listaju datoteke koje su sačuvale druge aplikacije</string>
     <string name="settings_storage_usage">%1$s bez %2$s</string>
     <string name="settings_location_default">Default</string>
-    <string name="settings_music_folder_label">Muzika / Flow</string>
+    <string name="settings_music_folder_label">Muzika / GFlow</string>
     <string name="settings_keywords_downloads">sačuvaj van mreže, folder, pohranu, SD karticu</string>
     <string name="settings_section_notification_types">Obavijesti me o</string>
     <string name="settings_keywords_notifications">upozorenja, push, nova učitavanja, provjere pozadine, kratke fotografije</string>
@@ -4099,7 +4099,7 @@
     <string name="settings_changelog_all_releases">Sva izdanja na GitHub</string>
     <string name="settings_changelog_expand">Prikaži promjene</string>
     <string name="settings_changelog_collapse">Sakrij promjene</string>
-    <string name="settings_creator_role">Kreator i programer Flow</string>
+    <string name="settings_creator_role">Kreator i programer GFlow</string>
     <string name="device_info_section_device">Uređaj</string>
     <string name="device_info_section_system">Sistem</string>
     <string name="device_info_section_display">Display</string>
@@ -4150,7 +4150,7 @@
     <string name="settings_custom_theme_start_from">Počni od</string>
     <string name="settings_custom_theme_count">%1$d od %2$d tema</string>
     <string name="settings_custom_theme_empty">Još nema prilagođenih tema</string>
-    <string name="settings_custom_theme_empty_body">Počnite s bilo koje palete ili uvezite onu napravljenu u Flow Desktopu.</string>
+    <string name="settings_custom_theme_empty_body">Počnite s bilo koje palete ili uvezite onu napravljenu u GFlow Desktopu.</string>
     <string name="settings_custom_theme_import_failed">Nema važećih tema u tom fajlu</string>
     <string name="settings_custom_theme_limit">Možete zadržati do %1$d tema</string>
     <string name="settings_custom_theme_exported">Tema je izvezena</string>
@@ -4183,9 +4183,9 @@
     <string name="settings_custom_theme_in_use">U upotrebi</string>
     <string name="settings_custom_theme_export_failed">Tema se ne može sačuvati</string>
     <string name="taste_title">Tvoj ukus</string>
-    <string name="taste_summary">Kako vas Flow vidi i šta oblikuje vaš feed</string>
+    <string name="taste_summary">Kako vas GFlow vidi i šta oblikuje vaš feed</string>
     <string name="taste_keywords">persona, profil, algoritam, preporuke, interesovanja, mozak, motor, kontrolni centar</string>
-    <string name="taste_card_hint">Pogledajte kako vas Flow vidi</string>
+    <string name="taste_card_hint">Pogledajte kako vas GFlow vidi</string>
     <string name="taste_card_loading">Čitanje vašeg profila</string>
     <string name="taste_shape_header">Oblik ukusa</string>
     <string name="taste_shape_description">Vaš profil u odnosu na ono što gledate u ovo doba dana</string>
@@ -4230,16 +4230,16 @@
     <string name="taste_export_music">Izvezi muzički profil</string>
     <string name="taste_import_music">Uvezite muzički profil</string>
     <string name="taste_reset_music">Resetujte muzički profil</string>
-    <string name="taste_reset_video_body">Flow zaboravlja šta je naučio iz vaših videozapisa i pretraživanja. Historija, lajkovi, plejliste i skrivene stavke ostaju, a Home ih i dalje koristi.</string>
+    <string name="taste_reset_video_body">GFlow zaboravlja šta je naučio iz vaših videozapisa i pretraživanja. Historija, lajkovi, plejliste i skrivene stavke ostaju, a Home ih i dalje koristi.</string>
     <string name="taste_reset_music_title">Poništiti muzički profil?</string>
-    <string name="taste_reset_music_body">Ovo čisti ono što je Flow naučio iz vaše muzike i počinje ponovo od nule. Tvoj rezime ostaje.</string>
+    <string name="taste_reset_music_body">Ovo čisti ono što je GFlow naučio iz vaše muzike i počinje ponovo od nule. Tvoj rezime ostaje.</string>
     <string name="taste_trait_now">Sada %1$s</string>
     <string name="taste_reset_done">Resetovanje profila</string>
     <string name="diagnostics_engine_header">Detalji motora</string>
     <string name="diagnostics_engine_queries_none">Još nijedna</string>
     <string name="taste_starter_searches">Početne pretrage</string>
-    <string name="taste_starter_searches_detail">%1$s. Koristi se dok Flow ne nauči šta gledate.</string>
-    <string name="recap_title">Flow Recap</string>
+    <string name="taste_starter_searches_detail">%1$s. Koristi se dok GFlow ne nauči šta gledate.</string>
+    <string name="recap_title">GFlow Recap</string>
     <string name="recap_summary">Ono što ste gledali i slušali, iz mjeseca u mjesec</string>
     <string name="recap_keywords">omotano, statistika, statistika, rezime, godina u pregledu, vrijeme gledanja, vrijeme slušanja, najgledaniji, vrhunski izvođači</string>
     <string name="recap_period_month">Mjesec</string>
@@ -4248,7 +4248,7 @@
     <string name="recap_source_all">Sve</string>
     <string name="recap_source_video">Videos</string>
     <string name="recap_source_music">Muzika</string>
-    <string name="recap_total_time">Vrijeme u Flow</string>
+    <string name="recap_total_time">Vrijeme u GFlow</string>
     <string name="recap_delta_up">%1$s više nego ranije</string>
     <string name="recap_delta_down">%1$s manje nego ranije</string>
     <string name="recap_delta_same">Otprilike isto kao i ranije</string>
@@ -4333,7 +4333,7 @@
         <item quantity="other">%d videozapisa</item>
     </plurals>
     <string name="recap_empty_title">Vaš rezime počinje sada</string>
-    <string name="recap_empty_body">Flow čuva ove statistike samo na ovom uređaju. Gledajte i slušajte neko vrijeme i oni se popune.</string>
+    <string name="recap_empty_body">GFlow čuva ove statistike samo na ovom uređaju. Gledajte i slušajte neko vrijeme i oni se popune.</string>
     <string name="recap_period_empty">Ništa nije zabilježeno za ovaj period</string>
     <string name="recap_insights_title">Šta se isticalo</string>
     <string name="recap_insight_night_owl">Noćna sova</string>
@@ -4355,7 +4355,7 @@
     <string name="recap_ready_body">Pogledajte šta ste gledali i slušali i podijelite ako želite</string>
     <string name="recap_ready_open">Otvori</string>
     <string name="recap_ready_dismiss">Ne sada</string>
-    <string name="recap_story_intro">Vaš %1$s u Flow</string>
+    <string name="recap_story_intro">Vaš %1$s u GFlow</string>
     <plurals name="recap_story_intro_body">
         <item quantity="one">Rasprostranjeno na %d dan</item>
         <item quantity="few">Prošireno na %d dana</item>
@@ -4379,12 +4379,12 @@
     <string name="recap_story_summary">Vaš %1$s, u jednoj kartici</string>
     <string name="recap_story_share">Dijeli</string>
     <string name="recap_story_share_title">Podijelite svoj rezime</string>
-    <string name="recap_story_share_text">Moj %1$s u Flow: %2$s</string>
+    <string name="recap_story_share_text">Moj %1$s u GFlow: %2$s</string>
     <string name="recap_story_close">Zatvori</string>
     <string name="recap_story_next">Sledeći</string>
     <string name="recap_story_previous">Prethodno</string>
     <string name="recap_story_page">Stranica %1$d od %2$d</string>
-    <string name="recap_story_made_with">Proizvedeno od Flow</string>
+    <string name="recap_story_made_with">Proizvedeno od GFlow</string>
     <string name="recap_story_pause">Pauza</string>
     <string name="recap_story_play">Igraj</string>
     <string name="recap_summary_top_channel">Top kanal</string>
@@ -4398,8 +4398,8 @@
     <string name="playlist_exported">Plejlista je sačuvana</string>
     <string name="playlist_export_failed">Nije moguće sačuvati plejlistu</string>
     <string name="playlist_share_failed">Nije moguće podijeliti plejlistu</string>
-    <string name="playlist_import_not_a_playlist">Ova datoteka nije Flow lista za reprodukciju</string>
-    <string name="playlist_import_too_new">Ovoj plejlisti je potrebna novija verzija Flow</string>
+    <string name="playlist_import_not_a_playlist">Ova datoteka nije GFlow lista za reprodukciju</string>
+    <string name="playlist_import_too_new">Ovoj plejlisti je potrebna novija verzija GFlow</string>
     <string name="playlist_import_empty">Ova plejlista nema videozapise za uvoz</string>
     <string name="playlist_import_unreadable">Nije moguće pročitati ovaj fajl</string>
     <plurals name="playlist_imported">
@@ -4612,7 +4612,7 @@
     <string name="scrobbling_import">Uvezite svoje vrhunske umjetnike</string>
     <string name="scrobbling_import_summary">Dodaje najčešće svirane izvođače u vaše favorite</string>
     <string name="scrobbling_import_offer_title">Oblikovati svoju muziku pomoću %1$s?</string>
-    <string name="scrobbling_import_offer_body">Flow dodaje vaših 20 najprodavanijih izvođača prošle godine vašim omiljenim izvođačima. Kasnije možete ukloniti bilo koji od njih.</string>
+    <string name="scrobbling_import_offer_body">GFlow dodaje vaših 20 najprodavanijih izvođača prošle godine vašim omiljenim izvođačima. Kasnije možete ukloniti bilo koji od njih.</string>
     <string name="scrobbling_import_action">Uvoz</string>
     <string name="scrobbling_import_later">Ne sada</string>
     <plurals name="scrobbling_import_done">

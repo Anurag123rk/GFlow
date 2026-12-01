@@ -11,6 +11,7 @@ import coil3.SingletonImageLoader
 import dagger.hilt.android.HiltAndroidApp
 import io.github.aedev.flow.applock.AppLock
 import io.github.aedev.flow.data.account.YouTubeAccountManager
+import io.github.aedev.flow.data.account.YouTubeAccountSync
 import io.github.aedev.flow.data.contentfilter.aislist.AiListRepository
 import io.github.aedev.flow.data.local.PlayerPreferences
 import io.github.aedev.flow.data.local.SubscriptionRepository
@@ -59,6 +60,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
@@ -94,6 +96,9 @@ class FlowApplication :
 
     @Inject
     lateinit var youTubeAccountManager: YouTubeAccountManager
+
+    @Inject
+    lateinit var youTubeAccountSync: YouTubeAccountSync
 
     @Inject
     internal lateinit var homeFeedLanguageReset: HomeFeedLanguageReset
@@ -144,6 +149,7 @@ class FlowApplication :
 
     companion object {
         private const val TAG = "FlowApplication"
+        private const val ACCOUNT_SYNC_DELAY_MS = 15_000L
         lateinit var appContext: Context
             private set
     }
@@ -252,6 +258,11 @@ class FlowApplication :
                 Log.w(TAG, "visitorData restore error: ${e.message}")
             }
             warmups.onIdentityRestored()
+            // Off the startup path: picks up channels subscribed to on YouTube since the last day's sync.
+            launch {
+                delay(ACCOUNT_SYNC_DELAY_MS)
+                runCatching { youTubeAccountSync.syncSubscriptionsIfStale() }
+            }
         }
 
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {

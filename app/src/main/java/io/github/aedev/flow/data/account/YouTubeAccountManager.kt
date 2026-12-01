@@ -26,6 +26,7 @@ class YouTubeAccountManager
     @Inject
     constructor(
         private val store: YouTubeAccountStore,
+        private val sync: YouTubeAccountSync,
     ) {
         val account: StateFlow<YouTubeAccount?> = store.account
 
@@ -104,6 +105,7 @@ class YouTubeAccountManager
         suspend fun signOut() {
             withContext(Dispatchers.IO) {
                 store.clear()
+                sync.clear()
                 detach()
             }
             withContext(Dispatchers.Main) {

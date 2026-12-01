@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="subscriptions_search_placeholder">Abunəlikləri axtar…</string>
     <string name="subscriptions_sort_label">Kanalları çeşidlə</string>
     <string name="subscriptions_sort_default">Standart</string>
@@ -17,7 +17,7 @@
     <string name="copy_logs">Qeydləri kopyala</string>
     <string name="logs_copied">Qeydlər kopyalandı</string>
     <string name="logs_copy_failed">Qeydlər kopyalana bilmədi</string>
-    <string name="channel_error_log_clip_label">Flow kanal xəta qeydi</string>
+    <string name="channel_error_log_clip_label">GFlow kanal xəta qeydi</string>
     <string name="shorts">Shorts</string>
     <string name="failed_to_load_channel">Kanal yüklənmədi</string>
     <string name="subscribers">Abunəçilər</string>
@@ -290,7 +290,7 @@
     <string name="artist">Sənətçi</string>
     <string name="playlist">İzləmə siyahısı</string>
     <string name="playlist_visibility_metadata">%1$s • %2$s</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="personalized_feed">Fərdiləşdirilmiş lentiniz</string>
     <string name="import_newpipe_backup">NewPipe Nüsxəsini İdxal Et</string>
@@ -383,14 +383,14 @@
     <string name="peace_and_quiet">Sakitlik və rahatlıq</string>
     <string name="notifications_empty_body">Hər şey qaydasındadır! Abunəliklərinizdən gələn yeni yeniləmələr burada görünəcək.</string>
     <string name="settings_title">Tənzimləmələr</string>
-    <string name="settings_flow_engine_header">Flow Mühərriki</string>
+    <string name="settings_flow_engine_header">GFlow Mühərriki</string>
     <string name="settings_active_learning">AKTİV ÖYRƏNMƏ</string>
-    <string name="settings_reset_brain_title">Flow Şəxsiyyəti Sıfırlansın?</string>
-    <string name="settings_reset_brain_body">Bu, Flow Beyin profilinizi siləcək.\n\n• Öyrənilən mövzular unudulur.\n• Şəxsiyyət xüsusiyyətləri sıfırlanır.\n• Tövsiyələr ilkin vəziyyətinə qayıdır.\n\nBunu geri qaytarmaq olmaz.</string>
+    <string name="settings_reset_brain_title">GFlow Şəxsiyyəti Sıfırlansın?</string>
+    <string name="settings_reset_brain_body">Bu, GFlow Beyin profilinizi siləcək.\n\n• Öyrənilən mövzular unudulur.\n• Şəxsiyyət xüsusiyyətləri sıfırlanır.\n• Tövsiyələr ilkin vəziyyətinə qayıdır.\n\nBunu geri qaytarmaq olmaz.</string>
     <string name="settings_reset_everything">Hər Şeyi Sıfırla</string>
     <string name="settings_analyzing_interactions">Qarşılıqlı əlaqələriniz təhlil edilir...</string>
     <string name="settings_view_analytics">Analitikaya Bax</string>
-    <string name="deep_flow_mode_title">Dərin Flow Rejimi</string>
+    <string name="deep_flow_mode_title">Dərin GFlow Rejimi</string>
     <string name="deep_flow_mode_subtitle">Öyrənməni və axtarış tarixçəsini dayandır</string>
     <string name="deep_flow_learning_paused">ÖYRƏNMƏ DAYANDIRILIB</string>
     <string name="deep_flow_expires_in">Bitmə vaxtı: %s</string>
@@ -400,10 +400,10 @@
     <string name="deep_flow_save_history_subtitle">Tövsiyələri öyrətmədən izləmə tarixçəsini qoru</string>
     <string name="deep_flow_dialog_title">Dayandırma Müddəti</string>
     <string name="deep_flow_dialog_body">Öyrənmə nə qədər müddətə dayandırılmalıdır?</string>
-    <string name="deep_flow_enabled_message">Dərin Flow aktivləşdirildi</string>
-    <string name="deep_flow_disabled_message">Dərin Flow qapadıldı</string>
-    <string name="deep_flow_expired_message">Dərin Flow taymeri bitdi</string>
-    <string name="deep_flow_active_until_disabled">Siz onu söndürənə qədər Dərin Flow aktiv qalır</string>
+    <string name="deep_flow_enabled_message">Dərin GFlow aktivləşdirildi</string>
+    <string name="deep_flow_disabled_message">Dərin GFlow qapadıldı</string>
+    <string name="deep_flow_expired_message">Dərin GFlow taymeri bitdi</string>
+    <string name="deep_flow_active_until_disabled">Siz onu söndürənə qədər Dərin GFlow aktiv qalır</string>
     <string name="deep_flow_duration_never">Heç vaxt</string>
     <string name="deep_flow_duration_1h">1 saat</string>
     <string name="deep_flow_duration_2h">2 saat</string>
@@ -476,7 +476,7 @@
     <string name="settings_item_export_data_subtitle">Məlumatlarınızı nüsxələyin</string>
     <string name="settings_item_import_data">Məlumatı İdxal Et</string>
     <string name="settings_item_import_data_subtitle">Nüsxədən bərpa edin və ya digər tətbiqlərdən idxal edin</string>
-    <string name="settings_item_about_flow">Flow Haqqında</string>
+    <string name="settings_item_about_flow">GFlow Haqqında</string>
     <string name="settings_item_about_flow_subtitle">Versiya, Lisenziya, Töhfəçilər</string>
     <string name="settings_item_support">Dəstək və İanələr</string>
     <string name="settings_item_support_subtitle">Flow-un inkişafına dəstək olun</string>
@@ -486,7 +486,7 @@
     <string name="settings_export_success">Məlumat uğurla ixrac edildi</string>
     <string name="settings_export_failed">İxrac alınmadı: %1$s</string>
     <string name="appearance_title">Görünüş</string>
-    <string name="appearance_subtitle">Flow təcrübənizi fərdiləşdirin</string>
+    <string name="appearance_subtitle">GFlow təcrübənizi fərdiləşdirin</string>
     <string name="appearance_current_theme">CARİ TEMA</string>
     <string name="appearance_category_all">Hamısı</string>
     <string name="appearance_category_light">İşıqlı</string>
@@ -555,9 +555,9 @@
     <string name="app_icon_picker_subtitle">Başlatıcı ikonu tərzi seçin. Dəyişiklik dərhal qüvvəyə minəcək və başlatıcı qısaca yenilənəcək.</string>
     <string name="app_icon_picker_warning">İkonun dəyişdirilməsi Flow-u qısa müddətə əsas ekranınızdan silə bilər. Lazım gələrsə, tətbiq menyusundan onu yenidən əlavə edin.</string>
     <string name="app_icon_apply_toast">İkon yeniləndi - başlatıcınız yenilənəcək</string>
-    <string name="icon_name_flow_red">Flow Qırmızı</string>
-    <string name="icon_name_flow_light">Flow İşıqlı</string>
-    <string name="icon_name_flow_play">Flow Oynat</string>
+    <string name="icon_name_flow_red">GFlow Qırmızı</string>
+    <string name="icon_name_flow_light">GFlow İşıqlı</string>
+    <string name="icon_name_flow_play">GFlow Oynat</string>
     <string name="icon_name_amoled">AMOLED Qarası</string>
     <string name="icon_name_monochrome">Monoxrom</string>
     <string name="icon_name_ghost">Kabus</string>
@@ -647,8 +647,8 @@
     <string name="theme_desc_sky_blue">Açıq səma maviləri olan geniş açıq palitra.</string>
     <string name="theme_name_cream_paper">Krem Kağızı</string>
     <string name="theme_desc_cream_paper">Rahat gündüz oxuması üçün isti kağız tonları.</string>
-    <string name="theme_name_classic_dark">Flow Standartı</string>
-    <string name="theme_desc_classic_dark">YouTube qırmızı vurğusu ilə orijinal Flow palitrası.</string>
+    <string name="theme_name_classic_dark">GFlow Standartı</string>
+    <string name="theme_desc_classic_dark">YouTube qırmızı vurğusu ilə orijinal GFlow palitrası.</string>
     <string name="theme_name_true_black">Əsl Qara</string>
     <string name="theme_desc_true_black">Təmiz OLED</string>
     <string name="theme_name_monochrome">Monoxrom</string>
@@ -734,7 +734,7 @@
     <string name="content_settings_video_card_mark_watched_title">Video kartı izlənildi kimi işarələ düyməsi</string>
     <string name="content_settings_video_card_mark_watched_subtitle">Videoları izlənildi kimi işarələmək üçün kartlar üzərində göz düyməsi</string>
     <string name="content_settings_show_app_logo_title">Tətbiq loqo simvolunu göstər</string>
-    <string name="content_settings_show_app_logo_subtitle">Əsas səhifənin yuxarı çubuğunda Flow loqosunu göstər</string>
+    <string name="content_settings_show_app_logo_subtitle">Əsas səhifənin yuxarı çubuğunda GFlow loqosunu göstər</string>
     <string name="content_settings_header_content_components">Məzmun Elementləri</string>
     <string name="content_settings_restored_music_mini_player_title">Bərpa edilmiş musiqi mini oynadıcısını göstər</string>
     <string name="content_settings_restored_music_mini_player_subtitle">Bərpa olunduqdan sonra son musiqi sessiyanızı göstərin</string>
@@ -1099,12 +1099,12 @@
     <string name="period_six_months">6 ay</string>
     <string name="period_one_year">1 il</string>
     <string name="import_data_title">Məlumatı İdxal Et</string>
-    <string name="import_flow_backup_success">Flow nüsxəsi uğurla idxal edildi</string>
-    <string name="import_flow_backup_failed_template">Flow nüsxəsini idxal etmək alınmadı: %1$s</string>
+    <string name="import_flow_backup_success">GFlow nüsxəsi uğurla idxal edildi</string>
+    <string name="import_flow_backup_failed_template">GFlow nüsxəsini idxal etmək alınmadı: %1$s</string>
     <string name="import_newpipe_failed_template">NewPipe nüsxəsini idxal etmək alınmadı: %1$s</string>
     <string name="import_youtube_failed_template">YouTube nüsxəsini idxal etmək alınmadı: %1$s</string>
-    <string name="import_flow_backup_item_title">Flow Nüsxəsini İdxal Et</string>
-    <string name="import_flow_backup_desc">Tarixçənizi, tənzimləmələrinizi və abunəliklərinizi Flow nüsxəsi faylından bərpa edin.</string>
+    <string name="import_flow_backup_item_title">GFlow Nüsxəsini İdxal Et</string>
+    <string name="import_flow_backup_desc">Tarixçənizi, tənzimləmələrinizi və abunəliklərinizi GFlow nüsxəsi faylından bərpa edin.</string>
     <string name="import_from_newpipe">NewPipe-dan İdxal Et</string>
     <string name="import_from_newpipe_desc">Abunəlikləri NewPipe ixrac faylından (JSON) idxal edin.</string>
     <string name="import_from_libretube">LibreTube-dan İdxal Et</string>
@@ -1174,10 +1174,10 @@
     <string name="location_dialog_subtitle">Yüklənmiş faylların cihazınızda harada saxlanacağını seçin.</string>
     <string name="location_preset_header">Hazır Məkanlar</string>
     <string name="location_custom_header">Xüsusi Məkan</string>
-    <string name="location_downloads_label">Downloads / Flow</string>
-    <string name="location_movies_label">Filmlər / Flow</string>
+    <string name="location_downloads_label">Downloads / GFlow</string>
+    <string name="location_movies_label">Filmlər / GFlow</string>
     <string name="location_internal_app_label">Daxili Tətbiq Yaddaşı</string>
-    <string name="location_internal_app_desc">Flow üçün şəxsi. Silinərsə, ləğv edilir.</string>
+    <string name="location_internal_app_desc">GFlow üçün şəxsi. Silinərsə, ləğv edilir.</string>
     <string name="location_custom_saf_label">Nəzər yetir…</string>
     <string name="location_custom_saf_desc">Sistem fayl seçicisin istifadə edərək istənilən qovluğu seç</string>
     <string name="location_custom_manual_label">Yolu əllə daxil edin</string>
@@ -1189,14 +1189,14 @@
     <string name="location_badge_active">Aktiv</string>
     <string name="select_threads_count_desc">Axın sayını seçin (1-8):</string>
     <string name="support_donations_title">Dəstək və İanələr</string>
-    <string name="support_flow_dev_title">Flow İnkişafını Dəstəkləyin</string>
-    <string name="support_flow_dev_desc">Əgər Flow sizin üçün faydalıdırsa, onu aşağıdan Open Collective, Patreon və ya kripto ilə dəstəkləyə bilərsiniz. Təşəkkürlər!</string>
+    <string name="support_flow_dev_title">GFlow İnkişafını Dəstəkləyin</string>
+    <string name="support_flow_dev_desc">Əgər GFlow sizin üçün faydalıdırsa, onu aşağıdan Open Collective, Patreon və ya kripto ilə dəstəkləyə bilərsiniz. Təşəkkürlər!</string>
     <string name="support_flow_patreon">Patreon-da Flow-u dəstəkləyin</string>
     <string name="thank_you_support_message">Dəstəyiniz üçün təşəkkür edirik! ❤️</string>
     <string name="address_copied_toast">Ünvan buferə kopyalandı</string>
     <string name="donation_address_clip_label">İanə Ünvanı</string>
-    <string name="donation_prompt_title">Flow xoşunuza gəlirmi?</string>
-    <string name="donation_prompt_message">Flow pulsuzdur, açıq mənbəlidir və reklamsızdır. Əgər telefonunuzda yer tutubsa, kiçik bir dəstək onun işləməyə davam etməsini təmin edir.</string>
+    <string name="donation_prompt_title">GFlow xoşunuza gəlirmi?</string>
+    <string name="donation_prompt_message">GFlow pulsuzdur, açıq mənbəlidir və reklamsızdır. Əgər telefonunuzda yer tutubsa, kiçik bir dəstək onun işləməyə davam etməsini təmin edir.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">İnkişafı dəstəklə</string>
     <string name="donation_prompt_later">Bəlkə sonra</string>
@@ -1295,7 +1295,7 @@
     <string name="category_creative">Yaradıcılıq</string>
     <string name="category_science_nature">Elm və Təbiət</string>
     <string name="category_news_current_events">Xəbərlər və Cari Hadisələr</string>
-    <string name="flow_control_center">Flow İdarəetmə Mərkəzi</string>
+    <string name="flow_control_center">GFlow İdarəetmə Mərkəzi</string>
     <string name="action_refresh">Yenilə</string>
     <string name="loading_neural_matrix">Neyron Matris Yüklənir...</string>
     <string name="neural_interest_map_subtitle">Sizin neyron maraq xəritəniz</string>
@@ -1339,7 +1339,7 @@
     <string name="stats_topics">Mövzular</string>
     <string name="empty_bubble_cloud_message">Maraq kosmosunu doldurmaq üçün bəzi videolar izləyin!</string>
     <string name="export_profile_data">Profil Məlumatlarını İxrac Et</string>
-    <string name="flow_neural_profile_export_subject">Flow Neyron Profil İxracı</string>
+    <string name="flow_neural_profile_export_subject">GFlow Neyron Profil İxracı</string>
     <string name="screen_title_music_library">Musiqi Kitabxanası</string>
     <string name="header_your_collection">Kolleksiyanız</string>
     <string name="subtitle_liked_music">Bəyəndiyiniz mahnılar</string>
@@ -1547,13 +1547,13 @@
     <string name="check_for_updates">Yeniləmələri Yoxla</string>
     <string name="check_for_updates_subtitle">Ən son versiyanı yoxlamaq üçün toxunun</string>
     <string name="checking_for_updates">Yeniləmələr yoxlanılır…</string>
-    <string name="flow_is_up_to_date">Flow yenilənib!</string>
+    <string name="flow_is_up_to_date">GFlow yenilənib!</string>
     <string name="update_check_failed">Yeniləmələr yoxlanılmadı. Bağlantınızı yoxlayın.</string>
     <string name="export_engine_data">Mühərrik Profilini İxrac Et</string>
     <string name="export_engine_data_subtitle">Sİ şəxsiyyətinizi və öyrənmə məlumatınızı nüsxələyin</string>
     <string name="export_engine_success">Mühərrik profili uğurla ixrac edildi</string>
     <string name="export_engine_failed">Mühərrik profilini ixrac etmək olmadı</string>
-    <string name="import_engine_data">Flow Mühərriki Məlumatlarını İdxal Et</string>
+    <string name="import_engine_data">GFlow Mühərriki Məlumatlarını İdxal Et</string>
     <string name="import_engine_data_desc">Nüsxə faylından Sİ şəxsiyyət profilinizi bərpa edin</string>
     <string name="import_engine_success">Mühərrik profili uğurla bərpa edildi</string>
     <string name="import_engine_failed">Mühərrik profilini idxal etmək olmadı</string>
@@ -1623,7 +1623,7 @@
     <string name="sync_error_peer_also_receive">Digər cihaz da Qəbul etmə rejiminə təyin edilib. Onu Göndər rejiminə keçirin və yenidən cəhd edin.</string>
     <string name="sync_error_qr_expired">Bu kodun vaxtı bitib. Digər cihazdan təzə kod yaratmasını xahiş edin. Kodların vaxtı dərhal bitməyə davam edərsə, hər iki cihazda tarix və saatın düzgün olub-olmadığını yoxlayın.</string>
     <string name="sync_error_qr_wrong_version">Digər cihazda uyğun gəlməyən tətbiq versiyası.</string>
-    <string name="sync_error_qr_not_flow">Bu, etibarlı Flow bağlantı məlumatlarına oxşamır.</string>
+    <string name="sync_error_qr_not_flow">Bu, etibarlı GFlow bağlantı məlumatlarına oxşamır.</string>
     <string name="sync_error_qr_bad_address">Bağlantı məlumatlarında etibarlı şəbəkə ünvanı yoxdur.</string>
     <string name="auto_backup_title">Avtomatlaşdırılmış Nüsxələr</string>
     <string name="auto_backup_subtitle">Qovluğa avtomatik nüsxələr təyin edin</string>
@@ -1693,7 +1693,7 @@
     <string name="error_playback_failed">Oynatma uğursuz oldu</string>
     <string name="error_playback_failed_hint">Gözlənilməz oynadıcı xətası baş verdi. Zəhmət olmasa yenidən cəhd edin.</string>
     <string name="error_extraction_failed">Video məlumatlarını təhlil etmək mümkün olmadı</string>
-    <string name="error_extraction_failed_hint">YouTube formatını yeniləmiş ola bilər. Flow tezliklə yenilənəcək — zəhmət olmasa daha sonra yenidən cəhd edin.</string>
+    <string name="error_extraction_failed_hint">YouTube formatını yeniləmiş ola bilər. GFlow tezliklə yenilənəcək — zəhmət olmasa daha sonra yenidən cəhd edin.</string>
     <string name="error_generic">Videonu yükləmək mümkün olmadı</string>
     <string name="error_generic_hint">Naməlum xəta baş verdi. Zəhmət olmasa yenidən cəhd edin.</string>
     <string name="music_playback_warning_forbidden">Musiqi yayımına giriş rədd edildi. YouTube bu IP-ni məhdudlaşdıra bilər; yenidən yükləməyə və ya şəbəkəni/VPN-i dəyişməyə cəhd edin.</string>
@@ -1920,7 +1920,7 @@
     <string name="ui_navigate">Keç</string>
     <string name="ui_options">Seçimlər</string>
     <string name="ui_selected">Seçilib</string>
-    <string name="ui_flow_logo">Flow loqosu</string>
+    <string name="ui_flow_logo">GFlow loqosu</string>
     <string name="ui_list_view">Siyahı görünüşü</string>
     <string name="ui_grid_view">Şəbəkə görünüşü</string>
     <string name="ui_back">Geri</string>
@@ -1943,7 +1943,7 @@
     <string name="ui_no_crash_logs">Qəza qeydi yoxdur</string>
     <string name="ui_copy_log">Qeydi Kopyala</string>
     <string name="ui_clear_and_continue">Təmizlə və Davam Et</string>
-    <string name="ui_crashed_last_session">Flow son sessiyada qəzaya uğrayıb</string>
+    <string name="ui_crashed_last_session">GFlow son sessiyada qəzaya uğrayıb</string>
     <string name="ui_copy_log_description">Aşağıdakı qeydi kopyala və həll edilməsi üçün onu GitHub probleminə yapışdır.</string>
     <string name="ui_search_settings">Tənzimləmələri axtar…</string>
     <string name="ui_custom_interest_title">Xüsusi Maraq Əlavə Et</string>
@@ -2060,7 +2060,7 @@
     <string name="download_block_failed">%1$s bloklama uğursuzdu: %2$s</string>
     <string name="import_migrate_description">Digər platformalardakı abunəliklərinizi və tarixçənizi qüsursuz şəkildə Flow-a köçürün.</string>
     <string name="import_backup_restore">Nüsxələmə və Bərpa</string>
-    <string name="import_manage_backups">Flow nüsxələrinizi idarə edin</string>
+    <string name="import_manage_backups">GFlow nüsxələrinizi idarə edin</string>
     <string name="import_external_services">Xarici Xidmətlər</string>
     <string name="import_other_youtube_clients">Digər YouTube müştərilərindən idxal et</string>
     <string name="imported_successfully">%1$s uğurla idxal edildi</string>
@@ -2165,7 +2165,7 @@
     <string name="audio_bitrate_kbps_template">%1$d kbit/san</string>
     <string name="explicit_badge">E</string>
     <string name="check_out_short_template">Bu Short-a baxın: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow bu cür keçidləri aça bilmir</string>
+    <string name="link_not_supported">GFlow bu cür keçidləri aça bilmir</string>
     <string name="music_service_disabled">Musiqi oynadıla bilmir. Flow-un musiqi xidməti bu cihazda qapadılıb.</string>
     <string name="quick_action_watched">İzlənilib</string>
     <string name="quick_action_go_to">Keçid et</string>
@@ -2239,7 +2239,7 @@
     <string name="player_time_separator">/</string>
     <string name="you">Siz</string>
     <string name="downloads_recover_title">Əvvəlki quraşdırmadan yükləmələri tap</string>
-    <string name="downloads_recover_body">Flow yükləmələri Download/Flow və Music/Flow qovluqlarında saxlayır. Əvvəlki quraşdırmanın orada saxladığı faylları siyahıya almaq üçün video və səslərə giriş icazəsi verin.</string>
+    <string name="downloads_recover_body">GFlow yükləmələri Download/Flow və Music/Flow qovluqlarında saxlayır. Əvvəlki quraşdırmanın orada saxladığı faylları siyahıya almaq üçün video və səslərə giriş icazəsi verin.</string>
     <string name="downloads_recover_allow">Girişə icazə ver</string>
     <string name="downloads_recover_dismiss">İndi yox</string>
     <plurals name="downloads_recovered_count">
@@ -2365,12 +2365,12 @@
         <item quantity="other">Bu, %d bildirişi silir. Bunu geri qaytara bilməzsiniz.</item>
     </plurals>
     <string name="notifications_clear_confirm">Hamısını təmizlə</string>
-    <string name="deep_flow_scrobble_title">Dərin Flow zamanı analiz et</string>
-    <string name="taste_learning_paused">Dərin Flow aktivdir, öyrənmə dayandırılıb</string>
+    <string name="deep_flow_scrobble_title">Dərin GFlow zamanı analiz et</string>
+    <string name="taste_learning_paused">Dərin GFlow aktivdir, öyrənmə dayandırılıb</string>
     <string name="deep_flow_scrobble_subtitle">Dinlənilənləri Last.fm, Libre.fm və ListenBrainz-ə göndərməyə davam et</string>
     <string name="deep_flow_on_search_title">Axtarışda göstər</string>
-    <string name="deep_flow_on_search_subtitle">Son axtarışların üzərində Dərin Flow keçidi</string>
-    <string name="deep_flow_long_press_hint">Dərin Flow rejimini dəyişmək üçün Əsas səhifədəki Flow loqosuna və ya adına uzun basın</string>
+    <string name="deep_flow_on_search_subtitle">Son axtarışların üzərində Dərin GFlow keçidi</string>
+    <string name="deep_flow_long_press_hint">Dərin GFlow rejimini dəyişmək üçün Əsas səhifədəki GFlow loqosuna və ya adına uzun basın</string>
     <plurals name="deep_flow_duration_hours">
         <item quantity="one">%1$d saat</item>
         <item quantity="other">%1$d saat</item>
@@ -2378,7 +2378,7 @@
     <string name="notif_type_shorts">Shorts</string>
     <string name="notif_type_shorts_subtitle">Abunəliklərdən gələn yeni video xəbərdarlıqlarına Shorts-u daxil et</string>
     <string name="notif_background_restricted_title">Arxa plan yoxlamaları məhdudlaşdırılıb</string>
-    <string name="notif_background_restricted_subtitle">Flow bağlı olarkən Android yoxlamaları bloklayır. Arxa plan fəaliyyətinə icazə vermək üçün toxunun.</string>
+    <string name="notif_background_restricted_subtitle">GFlow bağlı olarkən Android yoxlamaları bloklayır. Arxa plan fəaliyyətinə icazə vermək üçün toxunun.</string>
     <string name="notif_check_interval_off_new_videos">Yeni Videolar qapalı olanda bağlı</string>
     <plurals name="appearance_themes_count_all">
         <item quantity="one">%1$d tema</item>
@@ -2481,7 +2481,7 @@
     <string name="content_settings_home_subscriptions_subtitle">İzlədiyiniz kanalların videolarını Əsas səhifəyə qarışdırın</string>
     <string name="settings_section_watch_history">İzləmə tarixçəsi</string>
     <string name="pause_watch_history_title">İzləmə tarixçəsini dayandır</string>
-    <string name="pause_watch_history_subtitle">İzlədiklərinizi saxlamağı dayandırın. Dərin Flow həmçinin öyrənməni dayandırır</string>
+    <string name="pause_watch_history_subtitle">İzlədiklərinizi saxlamağı dayandırın. Dərin GFlow həmçinin öyrənməni dayandırır</string>
     <string name="content_settings_header_shorts">Shorts</string>
     <string name="content_settings_shorts_content_title">Shorts Göstər</string>
     <string name="content_settings_shorts_content_subtitle">Shorts videolarını hər yerdə gizlət. Saxlanılmış Shorts və tarixçə qorunur.</string>
@@ -2517,7 +2517,7 @@
     <string name="proxy_settings_vpn_paused">Proksi dayandırılıb</string>
     <string name="proxy_settings_vpn_paused_subtitle">VPN aktivdir, ona görə də trafik birbaşa qoşulur.</string>
     <string name="pip_listen_in_background">Arxa planda dinlə</string>
-    <string name="player_settings_keep_playing_after_swipe">Flow bağlandıqdan sonra oynatmağa davam et</string>
+    <string name="player_settings_keep_playing_after_swipe">GFlow bağlandıqdan sonra oynatmağa davam et</string>
     <string name="player_settings_keep_playing_after_swipe_subtitle">Flow-u son tətbiqlərdən sürüşdürüb bağladıqda oynatma davam edir</string>
     <string name="player_settings_shorts_pip">Shorts Şəkildə-Şəkildə</string>
     <string name="player_settings_shorts_pip_subtitle">Tərk etdiyiniz zaman Short-u üzən pəncərədə saxlayın</string>
@@ -2548,7 +2548,7 @@
     <string name="dearrow_random_frame_subtitle">Heç nə təqdim olunmadıqda, videodan bir kadr göstər</string>
     <string name="player_settings_subtitle_language">Üstünlük verilən subtitr dili</string>
     <string name="player_settings_subtitle_language_dialog_title">Subtitr Dili</string>
-    <string name="player_settings_subtitle_language_dialog_body">Mövcud olduqda subtitrlər bu dildə açılır. Əks halda Flow mövcud treki tərcümə edir.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Mövcud olduqda subtitrlər bu dildə açılır. Əks halda GFlow mövcud treki tərcümə edir.</string>
     <string name="player_settings_subtitle_language_none">Üstünlük yoxdur</string>
     <string name="player_settings_subtitle_language_none_desc">Videonun təklif etdiyi ilk subtitr trekini istifadə et</string>
     <string name="player_settings_auto_enable_subtitles">Subtitrləri Avtomatik Aç</string>
@@ -2601,7 +2601,7 @@
     <string name="cache_videos_size_title">Video keş ölçüsü</string>
     <string name="cache_songs_size_title">Mahnı keş ölçüsü</string>
     <string name="cache_artwork_size_title">Üzlük keş ölçüsü</string>
-    <string name="cache_size_applies_on_restart">Flow növbəti dəfə başladıqda tətbiq olunur.</string>
+    <string name="cache_size_applies_on_restart">GFlow növbəti dəfə başladıqda tətbiq olunur.</string>
     <string name="cd_short_watched">İzlənilib</string>
     <string name="shorts_linked_video">Əlaqəli video</string>
     <plurals name="topics_count_template">
@@ -2741,7 +2741,7 @@
     <string name="onboarding_step_interests">Maraqlar</string>
     <string name="onboarding_step_channels">Kanallar</string>
     <string name="onboarding_step_import">İdxal</string>
-    <string name="onboarding_import_source_flow">Flow nüsxəsi</string>
+    <string name="onboarding_import_source_flow">GFlow nüsxəsi</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Burada hər şey könüllüdür. Tənzimləmələrin də eyni idxalları var.</string>
     <string name="onboarding_import_done">İdxal edildi</string>
@@ -3017,7 +3017,7 @@
     <string name="download_size_estimate">~%1$s</string>
     <string name="download_ask_every_time_title">Hər dəfə soruş</string>
     <string name="download_ask_every_time_summary">Söndürüldükdə, Yüklə funksiyası sizin yükləmə keyfiyyətinizdən istifadə edir</string>
-    <string name="share_download_with_flow">Flow ilə Yüklə</string>
+    <string name="share_download_with_flow">GFlow ilə Yüklə</string>
     <string name="share_download_not_a_video">Paylaşılan linkdən yalnız videolar yüklənə bilər</string>
     <string name="downloads_storage_card_title">Yaddaş xülasəsi</string>
     <string name="downloads_storage_card_summary">Yükləmələrin yuxarısında istifadə olunmuş və boş yeri göstər</string>
@@ -3063,7 +3063,7 @@
     <string name="subtitle_timing_step_template">%1$s s</string>
     <string name="download_subtitle_file">Subtitr faylı</string>
     <string name="download_subtitle_file_subtitle">Menyu olmadan yüklənən videoların yanına subtitr dilinizdəki titrləri əlavə edin</string>
-    <string name="subtitle_add_file_failed">Flow həmin faylı subtitr kimi oxuya bilmir</string>
+    <string name="subtitle_add_file_failed">GFlow həmin faylı subtitr kimi oxuya bilmir</string>
     <string name="subtitle_fullscreen_position_template">Tam ekranda mövqe: %1$d</string>
     <string name="subtitle_fullscreen_landscape">Albom</string>
     <string name="subtitle_fullscreen_vertical">Şaquli</string>
@@ -3109,16 +3109,16 @@
     <string name="linked_consent_ask">Hər dəfə soruş</string>
     <string name="linked_consent_allowed">İcazə verilib</string>
     <string name="linked_consent_declined">İcazə verilməyib</string>
-    <string name="linked_intro">Bu cihazı öz Flow sinxronizasiya serveriniz, WebDAV qovluğu və ya Wi-Fi şəbəkəniz vasitəsilə digər cihazlarınızla sinxronlaşdırın. Cihazlarınızda hər şey şifrələnir; heç bir server onu oxuya bilməz.</string>
+    <string name="linked_intro">Bu cihazı öz GFlow sinxronizasiya serveriniz, WebDAV qovluğu və ya Wi-Fi şəbəkəniz vasitəsilə digər cihazlarınızla sinxronlaşdırın. Cihazlarınızda hər şey şifrələnir; heç bir server onu oxuya bilməz.</string>
     <string name="linked_create_title">Qrup yarat</string>
-    <string name="linked_create_body">Flow sinxronlaşdırma serverində, WebDAV qovluğunda və ya bu şəbəkədə əlaqələndirməyə başlayın</string>
+    <string name="linked_create_body">GFlow sinxronlaşdırma serverində, WebDAV qovluğunda və ya bu şəbəkədə əlaqələndirməyə başlayın</string>
     <string name="linked_where_title">Cihazlarınız harada sinxronlaşmalıdır?</string>
     <string name="linked_restore_where_title">Qrup haradadır?</string>
-    <string name="linked_where_server">Flow sinxronlaşdırma serveri</string>
+    <string name="linked_where_server">GFlow sinxronlaşdırma serveri</string>
     <string name="linked_where_server_body">Öz serveriniz: canlı yeniləmələr və ən sürətli sinxronizasiya. Ünvanı və admin tokeni tələb olunur</string>
     <string name="linked_where_webdav">WebDAV qovluğu</string>
     <string name="linked_where_webdav_body">Nextcloud və ya başqa WebDAV serveri. Qovluğun ünvanı, istifadəçi adı və şifrəsi tələb olunur</string>
-    <string name="linked_webdav_body">Yalnız Flow üçün boş qovluq istifadə edin. Giriş məlumatları yalnız bu cihazın təhlükəsiz yaddaşında saxlanılır və əlaqələndirdiyiniz cihazlara ötürülür.</string>
+    <string name="linked_webdav_body">Yalnız GFlow üçün boş qovluq istifadə edin. Giriş məlumatları yalnız bu cihazın təhlükəsiz yaddaşında saxlanılır və əlaqələndirdiyiniz cihazlara ötürülür.</string>
     <string name="linked_webdav_url">Qovluq ünvanı</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">İstifadəçi adı</string>
@@ -3254,7 +3254,7 @@
     <string name="linked_profile_add_body">Bu cihazdakı yeni profil onunla sinxronlaşır.</string>
     <string name="linked_profile_add">Əlavə et</string>
     <string name="linked_profile_limit">Bu cihazda artıq %1$d profil var.</string>
-    <string name="linked_profile_switch_body">Yalnız istifadədə olan profil sinxronizasiyaya başlaya bilər, ona görə də Flow əvvəlcə onda yenidən işə düşür. Sonra orada sinxronizasiyanı yandırın.</string>
+    <string name="linked_profile_switch_body">Yalnız istifadədə olan profil sinxronizasiyaya başlaya bilər, ona görə də GFlow əvvəlcə onda yenidən işə düşür. Sonra orada sinxronizasiyanı yandırın.</string>
     <string name="linked_profile_switch">Sinxronizasiya üçün keçid et</string>
     <string name="sync_default_only_title">Sinxronizasiya üçün %1$s profilinə keçin</string>
     <string name="sync_collection_subscription_groups">Abunəlik qrupları</string>
@@ -3269,7 +3269,7 @@
     <string name="sync_connect">Qoşul</string>
     <string name="sync_qr_advertised_address">Bu cihaz: %1$s</string>
     <string name="sync_verification_after_connect">Qoşulduqdan sonra hər iki cihazda eyni kodun göründüyünü yoxlayın.</string>
-    <string name="sync_error_qr_not_local">Bu kod yerli şəbəkənizdən kənara işarə edir, ona görə də Flow ona qoşulmayacaq. Yalnız öz cihazlarınızın göstərdiyi kodlardan istifadə edin.</string>
+    <string name="sync_error_qr_not_local">Bu kod yerli şəbəkənizdən kənara işarə edir, ona görə də GFlow ona qoşulmayacaq. Yalnız öz cihazlarınızın göstərdiyi kodlardan istifadə edin.</string>
     <string name="sync_error_no_peer">Kodun vaxtı bitməmiş heç bir cihaz qoşulmadı. Hər iki cihazın eyni Wi-Fi-da olduğunu yoxlayın və yenidən cəhd edin.</string>
     <string name="sync_error_unreachable">Digər cihazla əlaqə qurmaq mümkün olmadı. Hər iki cihazın eyni Wi-Fi-da olduğunu və VPN və ya firewall-un əlaqəni bloklamadığını yoxlayın.</string>
     <string name="sync_error_timeout">Digər cihaz cavab verməyi dayandırdı. Flow-u hər iki cihazda açıq saxlayın və yenidən cəhd edin.</string>
@@ -3342,10 +3342,10 @@
     <string name="player_settings_overlay_sponsorblock_subtitle">SponsorBlock aktiv olduqda və videonun bölümləri olduqda göstərilir</string>
     <string name="player_settings_overlay_next_prev">Əvvəlki və Növbəti Düymələr</string>
     <string name="player_settings_overlay_next_prev_subtitle">Video oynadıcı üst qatında əvvəlki və növbəti video düymələrini göstər</string>
-    <string name="diagnostics_report_subject">Flow Diaqnostika Hesabatı</string>
+    <string name="diagnostics_report_subject">GFlow Diaqnostika Hesabatı</string>
     <string name="diagnostics_reset_session">YouTube sessiyasını sıfırla</string>
     <string name="diagnostics_reset_session_confirm_title">YouTube sessiyası sıfırlansın?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow yeni oynatma kimliyi yaradacaq. Videolar bir dəqiqədən sonra dayanarsa və ya oynamazsa bunu sına.\n\nOynatma bir-iki dəqiqə ərzində pis ola bilər. Saxlanılan məlumatlarınız təsirlənmir.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow yeni oynatma kimliyi yaradacaq. Videolar bir dəqiqədən sonra dayanarsa və ya oynamazsa bunu sına.\n\nOynatma bir-iki dəqiqə ərzində pis ola bilər. Saxlanılan məlumatlarınız təsirlənmir.</string>
     <string name="diagnostics_reset_session_done">YouTube sessiyası sıfırlandı. Yenidən cəhd etmək üçün videonu yenidən açın.</string>
     <string name="diagnostics_profiles_section">Profillər (sazlama)</string>
     <string name="diagnostics_profiles_footer">Yalnız sazlanma qurulumları. Keçid tətbiqi yenidən başladır.</string>
@@ -3461,7 +3461,7 @@
     <string name="discord_presence_account">Discord hesabı</string>
     <string name="discord_presence_privacy_section">Məxfilik və hesab riski</string>
     <string name="discord_presence_privacy_title">Məxfilik</string>
-    <string name="discord_presence_privacy_body">Flow oynatdığınızın başlığını, yaradıcısını, albom üzlüyünü və gedişatını paylaşır. Standart olaraq söndürüldür. Discord tokeniniz şifrələnir və heç vaxt qeydə alınmır.</string>
+    <string name="discord_presence_privacy_body">GFlow oynatdığınızın başlığını, yaradıcısını, albom üzlüyünü və gedişatını paylaşır. Standart olaraq söndürüldür. Discord tokeniniz şifrələnir və heç vaxt qeydə alınmır.</string>
     <string name="discord_presence_gateway_warning">Bu, rəsmi giriş əvəzinə Discord tokeninizlə daxil olur. Bu, Discord-un Xidmət Şərtlərini pozur və hesabınızın məhdudlaşdırılmasına və ya qadağa olunmasına səbəb ola bilər.</string>
     <string name="discord_presence_risk_dialog_title">Discord hesab riskini qəbul edirsiniz?</string>
     <string name="discord_presence_risk_dialog_body">Qoşulmaq Flow-a Discord tokeninizi verir. O, bu cihazda şifrələnmiş şəkildə qalır və yalnız Discord-a göndərilir. Bu üsul Discord-un Xidmət Şərtlərini pozur, ona görə də hesabınız məhdudlaşdırıla və ya qadağan oluna bilər.</string>
@@ -3572,7 +3572,7 @@
     <string name="settings_widgets_footer">Yerləşdirmək üçün birinə toxunun və ya əsas ekranınızı basıb saxlayın.</string>
     <string name="settings_widgets_unsupported">Başlatıcınız tətbiqlər üçün vidjetlər əlavə edə bilmir. Birini əlavə etmək üçün əsas ekranınızı basıb saxlayın.</string>
     <string name="settings_keywords_widgets">əsas ekran, başlatıcı, vidjet, indi oynadılır, disk səsləndirici</string>
-    <string name="crash_title">Flow gözlənilmədən bağlandı</string>
+    <string name="crash_title">GFlow gözlənilmədən bağlandı</string>
     <string name="crash_subtitle">Bu hesabat paylaşana qədər cihazınızda qalır.</string>
     <string name="crash_summary_error">Xəta</string>
     <string name="crash_summary_message">Mesaj</string>
@@ -3612,7 +3612,7 @@
     <string name="playlist_move_to_videos">Videolara köçür</string>
     <string name="playlist_moved_to_music">Musiqiyə köçürüldü</string>
     <string name="playlist_moved_to_videos">Videolara köçürüldü</string>
-    <string name="notification_channel_downloads_name">Flow Yükləmələri</string>
+    <string name="notification_channel_downloads_name">GFlow Yükləmələri</string>
     <string name="notification_download_paused">Dayandırıldı — %1$s</string>
     <string name="notification_download_paused_hint">davam etmək üçün toxunun</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3628,10 +3628,10 @@
         <item quantity="one">Abunəliklərinizdən %1$d yeni video</item>
         <item quantity="other">Abunəliklərinizdən %1$d yeni video</item>
     </plurals>
-    <string name="update_downloading_notification">Flow %1$s yüklənir</string>
-    <string name="update_ready_notification">Flow %1$s hazırdır</string>
+    <string name="update_downloading_notification">GFlow %1$s yüklənir</string>
+    <string name="update_ready_notification">GFlow %1$s hazırdır</string>
     <string name="update_ready_notification_text">Təsdiqləndi. Quraşdırmaq üçün toxunun.</string>
-    <string name="update_title">Flow %1$s artıq buradadır</string>
+    <string name="update_title">GFlow %1$s artıq buradadır</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">İndi yox</string>
     <string name="update_skip_version">Bu versiyanı ötür</string>
@@ -3647,7 +3647,7 @@
     <string name="update_failed_network">Yükləmə dayandı. Bağlantınızı yoxlayın və yenidən cəhd edin.</string>
     <string name="update_failed_storage">Yeniləmə üçün kifayət qədər yaddaş sahəsi yoxdur.</string>
     <string name="update_failed_checksum">Fayl buraxılış versiyası ilə uyğun gəlmədi, ona görə də silindi. Yenidən cəhd edin.</string>
-    <string name="update_failed_package">Fayl Flow yeniləməsi deyilmiş, ona görə də silindi.</string>
+    <string name="update_failed_package">Fayl GFlow yeniləməsi deyilmiş, ona görə də silindi.</string>
     <string name="update_failed_install">Android yeniləməni quraşdıra bilmədi. Yenidən cəhd edin.</string>
     <string name="error_channel_link_not_found">Bu linkin işarə etdiyi kanal tapılmadı</string>
     <string name="error_failed_to_load_artist">Bu sənətçini yükləmək mümkün olmadı</string>
@@ -3680,7 +3680,7 @@
         <item quantity="other">%1$d fayl gizlədilib</item>
     </plurals>
     <string name="local_manage">İdarə et</string>
-    <string name="local_partial_access_title">Flow yalnız seçdiyiniz videoları görə bilər</string>
+    <string name="local_partial_access_title">GFlow yalnız seçdiyiniz videoları görə bilər</string>
     <string name="local_partial_access_body">Qalanlarını görmək üçün bütün videolara giriş icazəsi verin.</string>
     <string name="local_open_settings">Tənzimləmələri aç</string>
     <string name="local_permission_denied_body">Onları burada görmək üçün tənzimləmələrdə video və musiqilərə giriş icazəsi verin.</string>
@@ -3834,7 +3834,7 @@
     <string name="settings_about_summary">Versiya, lisenziya və linklər</string>
     <string name="settings_theme_summary">Palitra və işıqlı və ya qaranlıq tərz</string>
     <string name="settings_font_title">Şrift</string>
-    <string name="settings_font_summary">Flow daxilində istifadə olunan şrift növü</string>
+    <string name="settings_font_summary">GFlow daxilində istifadə olunan şrift növü</string>
     <string name="settings_keywords_font">yazı növü, mətn, hərflər, ttf, otf</string>
     <string name="font_system_default">Sistem standartı</string>
     <string name="font_condensed">Sıxlaşdırılmış</string>
@@ -3993,7 +3993,7 @@
     <string name="settings_storage_access_summary">Həmçinin Yerli medianın digər tətbiqlər tərəfindən saxlanılan faylları siyahıya almasına icazə verir</string>
     <string name="settings_storage_usage">%2$s içindən %1$s boş</string>
     <string name="settings_location_default">İlkin</string>
-    <string name="settings_music_folder_label">Musiqi / Flow</string>
+    <string name="settings_music_folder_label">Musiqi / GFlow</string>
     <string name="settings_keywords_downloads">oflayn saxla, qovluq, yaddaş, sd kart</string>
     <string name="settings_section_notification_types">Haqqımda bildiriş göndər</string>
     <string name="settings_keywords_notifications">xəbərdarlıqlar, təkan bildirişi, yeni yükləmələr, fon yoxlamaları, shorts</string>
@@ -4084,7 +4084,7 @@
     <string name="settings_custom_theme_start_from">Buradan başla</string>
     <string name="settings_custom_theme_count">%2$d mövzu içindən %1$d</string>
     <string name="settings_custom_theme_empty">Hələ ki xüsusi mövzu yoxdur</string>
-    <string name="settings_custom_theme_empty_body">İstənilən palitradan başlayın və ya Flow Desktop-da yaradılmış birini idxal edin.</string>
+    <string name="settings_custom_theme_empty_body">İstənilən palitradan başlayın və ya GFlow Desktop-da yaradılmış birini idxal edin.</string>
     <string name="settings_custom_theme_import_failed">Həmin faylda etibarlı mövzu yoxdur</string>
     <string name="settings_custom_theme_limit">%1$d-ə qədər mövzu saxlaya bilərsiniz</string>
     <string name="settings_custom_theme_exported">Mövzu ixrac edildi</string>
@@ -4162,7 +4162,7 @@
     <string name="taste_export_music">Musiqi profilini ixrac et</string>
     <string name="taste_import_music">Musiqi profilini idxal et</string>
     <string name="taste_reset_music">Musiqi profilini sıfırla</string>
-    <string name="taste_reset_video_body">Flow videolarınızdan və axtarışlarınızdan öyrəndiklərini unudur. Tarixçə, bəyənilənlər, oxutma siyahıları və gizlədilmiş elementlər qalır və Əsas səhifə hələ də onlardan istifadə edir.</string>
+    <string name="taste_reset_video_body">GFlow videolarınızdan və axtarışlarınızdan öyrəndiklərini unudur. Tarixçə, bəyənilənlər, oxutma siyahıları və gizlədilmiş elementlər qalır və Əsas səhifə hələ də onlardan istifadə edir.</string>
     <string name="taste_reset_music_title">Musiqi profili sıfırlansın?</string>
     <string name="taste_reset_music_body">Bu, Flow-un musiqinizdən öyrəndiklərini təmizləyir və sıfırdan yenidən başlayır. Xülasəniz qalır.</string>
     <string name="taste_trait_now">İndi %1$s</string>
@@ -4170,8 +4170,8 @@
     <string name="diagnostics_engine_header">Mühərrik təfərrüatları</string>
     <string name="diagnostics_engine_queries_none">Hələ ki yoxdur</string>
     <string name="taste_starter_searches">Başlanğıc axtarışları</string>
-    <string name="taste_starter_searches_detail">%1$s. Flow nə izlədiyinizi öyrənənə qədər istifadə olunur.</string>
-    <string name="recap_title">Flow Xülasəsi</string>
+    <string name="taste_starter_searches_detail">%1$s. GFlow nə izlədiyinizi öyrənənə qədər istifadə olunur.</string>
+    <string name="recap_title">GFlow Xülasəsi</string>
     <string name="recap_summary">Aylıq izlədikləriniz və dinlədikləriniz</string>
     <string name="recap_keywords">bükülmüş, statistika, statistika, xülasə, ilin icmalı, baxış müddəti, dinləmə müddəti, ən çox izlənilən, ən yaxşı sənətçilər</string>
     <string name="recap_period_month">Ay</string>
@@ -4258,7 +4258,7 @@
         <item quantity="other">%d video</item>
     </plurals>
     <string name="recap_empty_title">Xülasəniz indi başlayır</string>
-    <string name="recap_empty_body">Flow bu statistikaları yalnız bu cihazda saxlayır. Bir müddət izləyin və dinləyin və onlar dolacaq.</string>
+    <string name="recap_empty_body">GFlow bu statistikaları yalnız bu cihazda saxlayır. Bir müddət izləyin və dinləyin və onlar dolacaq.</string>
     <string name="recap_period_empty">Bu dövr üçün heç nə qeydə alınmayıb</string>
     <string name="recap_insights_title">Diqqət çəkənlər</string>
     <string name="recap_insight_night_owl">Gecə bayquşu</string>
@@ -4308,7 +4308,7 @@
     <string name="recap_story_next">Növbəti</string>
     <string name="recap_story_previous">Əvvəlki</string>
     <string name="recap_story_page">Səhifə %1$d / %2$d</string>
-    <string name="recap_story_made_with">Flow ilə hazırlanıb</string>
+    <string name="recap_story_made_with">GFlow ilə hazırlanıb</string>
     <string name="recap_story_pause">Fasilə</string>
     <string name="recap_story_play">Oynat</string>
     <string name="recap_summary_top_channel">Ən yaxşı kanal</string>
@@ -4322,7 +4322,7 @@
     <string name="playlist_exported">Oxutma siyahısı saxlandı</string>
     <string name="playlist_export_failed">Oxutma siyahısını saxlamaq olmadı</string>
     <string name="playlist_share_failed">Oxutma siyahısını paylaşmaq olmadı</string>
-    <string name="playlist_import_not_a_playlist">Bu fayl Flow oxutma siyahısı deyil</string>
+    <string name="playlist_import_not_a_playlist">Bu fayl GFlow oxutma siyahısı deyil</string>
     <string name="playlist_import_too_new">Bu oxutma siyahısı Flow-un daha yeni versiyasını tələb edir</string>
     <string name="playlist_import_empty">Bu oxutma siyahısında idxal ediləcək video yoxdur</string>
     <string name="playlist_import_unreadable">Bu faylı oxumaq olmadı</string>
@@ -4526,7 +4526,7 @@
     <string name="scrobbling_import">Ən yaxşı sənətçilərinizi idxal edin</string>
     <string name="scrobbling_import_summary">Ən çox dinlədiyiniz sənətçilərinizi sevimlilərinizə əlavə edir</string>
     <string name="scrobbling_import_offer_title">%1$s ilə musiqinizi formalaşdırsın?</string>
-    <string name="scrobbling_import_offer_body">Flow son ilin ən çox dinlədiyiniz 20 sənətçisini sevimli sənətçilərinizə əlavə edir. Onlardan istənilən birini daha sonra silə bilərsiniz.</string>
+    <string name="scrobbling_import_offer_body">GFlow son ilin ən çox dinlədiyiniz 20 sənətçisini sevimli sənətçilərinizə əlavə edir. Onlardan istənilən birini daha sonra silə bilərsiniz.</string>
     <string name="scrobbling_import_action">İdxal</string>
     <string name="scrobbling_import_later">İndi yox</string>
     <plurals name="scrobbling_import_done">
@@ -4636,7 +4636,7 @@
     <string name="eq_spatial_low">Aşağı</string>
     <string name="eq_spatial_medium">Orta</string>
     <string name="eq_spatial_high">Yüksək</string>
-    <string name="linked_always_intro">Cihazlarınız öz Flow sinxronlaşdırma serveriniz, WebDAV qovluğunuz və ya Wi-Fi şəbəkəniz vasitəsilə həmişə sinxron qalır. Hər şey ucdan-uca şifrələnib; heç bir server onu oxuya bilməz.</string>
+    <string name="linked_always_intro">Cihazlarınız öz GFlow sinxronlaşdırma serveriniz, WebDAV qovluğunuz və ya Wi-Fi şəbəkəniz vasitəsilə həmişə sinxron qalır. Hər şey ucdan-uca şifrələnib; heç bir server onu oxuya bilməz.</string>
     <string name="linked_login_change_title">Bu qovluğun şifrəsini dəyişin</string>
     <string name="linked_login_change_due">Sildiyiniz cihaz şifrəsi dəyişənə qədər hələ də bu qovluğa daxil ola bilər. Bunu onu sildiyiniz cihazda edin.</string>
     <string name="linked_login_change_first">Digər cihazlarınızın əvvəlcə əldə etməsi üçün provayderinizdə təyin etməzdən əvvəl yeni şifrəni bura daxil edin.</string>
@@ -4658,7 +4658,7 @@
     <string name="linked_replace_words">Bərpa sözlərini əvəz et</string>
     <string name="linked_replace_words_hint">Köhnələr itibsə və ya başqası görübsə yeni sözlər əldə edin</string>
     <string name="linked_replace_words_title">Bərpa sözləriniz əvəz edilsin?</string>
-    <string name="linked_replace_words_body">Flow cihazlarınız üçün yeni bərpa sözləri və yeni şifrələmə açarları yaradır. Köhnə sözlər işləməyi dayandırır: onlar bu qrupu bərpa edə və ya bundan sonra sinxronlaşdırılan heç nəyi oxuya bilməzlər. Göründükləri zaman yeni sözləri qeyd edin.</string>
+    <string name="linked_replace_words_body">GFlow cihazlarınız üçün yeni bərpa sözləri və yeni şifrələmə açarları yaradır. Köhnə sözlər işləməyi dayandırır: onlar bu qrupu bərpa edə və ya bundan sonra sinxronlaşdırılan heç nəyi oxuya bilməzlər. Göründükləri zaman yeni sözləri qeyd edin.</string>
     <string name="linked_replace">Əvəz et</string>
     <string name="linked_error_removal_unconfirmed">Bu cihaz artıq qrupun cihaz siyahısında yoxdur, lakin həmin siyahı onun əvvəllər gördüyü dəyişiklikləri əvəz etdi.</string>
     <string name="linked_error_contested">İki cihaz bir-birini sildi. Hansının saxlanılacağını seçin.</string>
@@ -4716,7 +4716,7 @@
     <string name="linked_restore_choose_title">Hələ də hansı cihazlar sizinkidir?</string>
     <string name="linked_restore_choose_body">Bərpa zamanı işarələnməyən hər bir cihazdan hesabı çıxarır. Yalnız yanınızda olan cihazı işarələyin, sadəcə adı düzgün görünür deyə deyil. Hələ də işlək bir cihazınız varsa, geri qayıdın və bunu həmin cihazdan əlaqələndirin.</string>
     <string name="linked_restore_unknown_device">Naməlum cihaz (%1$s)</string>
-    <string name="linked_error_restore_unfinished">Bərpa hələ bitməyib. Flow onu növbəti sinxronizasiyada qurtaracaq.</string>
+    <string name="linked_error_restore_unfinished">Bərpa hələ bitməyib. GFlow onu növbəti sinxronizasiyada qurtaracaq.</string>
     <string name="lyrics_on_demand">Yalnız açıldıqda mahnı sözlərin yüklə</string>
     <string name="lyrics_on_demand_summary">Oynadıcını və ya onun mahnı sözlərini açanda onları axtarır</string>
     <string name="settings_keywords_lyrics_on_demand">məxfilik, şəbəkə, arxa plan, məlumatlar</string>
@@ -4757,7 +4757,7 @@
     <string name="crossfade_chart_outgoing">Hazırkı mahnı</string>
     <string name="crossfade_chart_incoming">Növbəti mahnı</string>
     <string name="crossfade_pause">Çarpaz soldurmanı dayandır</string>
-    <string name="crossfade_pause_desc">Flow yenidən başlayana qədər</string>
+    <string name="crossfade_pause_desc">GFlow yenidən başlayana qədər</string>
     <string name="crossfade_resume">Çarpaz soldurmaya davam et</string>
     <string name="settings_security_title">Təhlükəsizlik</string>
     <string name="settings_security_summary">Tətbiq kilidi</string>
@@ -4765,9 +4765,9 @@
     <string name="app_lock_title">Tətbiq kilidi</string>
     <string name="app_lock_summary">Flow-u açmaq üçün telefonunuzun kilidinin açılmasını soruş</string>
     <string name="app_lock_needs_screen_lock">Əvvəlcə telefonunuzda ekran kilidi təyin edin</string>
-    <string name="app_lock_footer">Flow kilidlənsə belə, musiqi, media idarəetmələri və pəncərədə pəncərə işləməyə davam edir.</string>
+    <string name="app_lock_footer">GFlow kilidlənsə belə, musiqi, media idarəetmələri və pəncərədə pəncərə işləməyə davam edir.</string>
     <string name="app_lock_after_title">Sonra kilidlə</string>
-    <string name="app_lock_after_description">Flow təkrar soruşana qədər ekrandan nə qədər kənar ola bilər</string>
+    <string name="app_lock_after_description">GFlow təkrar soruşana qədər ekrandan nə qədər kənar ola bilər</string>
     <string name="app_lock_after_immediately">Dərhal</string>
     <plurals name="app_lock_after_minutes">
         <item quantity="one">%1$d dəqiqə sonra</item>
@@ -4777,7 +4777,7 @@
     <string name="app_lock_hide_in_recents_summary">Son tətbiqlərdə boş önizləmə göstərir</string>
     <string name="app_lock_hide_in_recents_summary_secure">Son tətbiqlərdə boş önizləmə göstərir və ekran görüntülərini bloklayır</string>
     <string name="app_lock_prompt_title">Flow-un Kilidini Aç</string>
-    <string name="app_lock_screen_title">Flow kilidlənib</string>
+    <string name="app_lock_screen_title">GFlow kilidlənib</string>
     <string name="app_lock_screen_body">Onu açmaq üçün barmaq izinizi, üzünüzü və ya ekran kilidinizi istifadə edin</string>
     <string name="app_lock_unlock">Kilidi aç</string>
     <string name="player_appearance_video_artwork_colors_title">Miniatürdən rənglər</string>
@@ -4914,7 +4914,7 @@
     <string name="settings_keywords_ai_list">süni intellekt, slop, yaradılan, AiSList, filtr, blok</string>
     <string name="ai_list_status_count_now">%1$s kanal, az əvvəl yeniləndi</string>
     <string name="ai_list_source_title">Siyahı mənbəyi</string>
-    <string name="ai_list_source_default">Flow</string>
+    <string name="ai_list_source_default">GFlow</string>
     <string name="ai_list_source_dialog_body">Siyahını dərc edən başqa bir serverdən (məsələn, sahiblik etdiyiniz) istifadə edin. Flow-un serverindən istifadə etmək üçün URL-i boş buraxın.</string>
     <string name="ai_list_source_url_hint">Server URL-i</string>
     <string name="ai_list_source_key_hint">İctimai açar (istəyə görə)</string>
@@ -5075,7 +5075,7 @@
     <string name="linked_intro_title">Cihazlarınızı sinxronlaşdırın</string>
     <string name="linked_intro_body">Tarixçə, pleylistlər, bəyənmələr və tənzimləmələr telefonunuzda, TV-nizdə və kompüterinizdə eyni qalır. Ucdan-uca şifrələnib.</string>
     <string name="linked_other_ways">Digər üsullar</string>
-    <string name="linked_store_server">Flow sinxronizasiya serveri</string>
+    <string name="linked_store_server">GFlow sinxronizasiya serveri</string>
     <string name="linked_store_webdav">WebDAV qovluğu</string>
     <string name="linked_store_lan">Bu şəbəkə</string>
     <string name="linked_synced_at">Sinxronlaşdırıldı: %1$s</string>
@@ -5114,7 +5114,7 @@
     <string name="ai_lists_status_count">%1$s kanal və %2$s ifaçı, yeniləndi: %3$s</string>
     <string name="ai_lists_status_count_now">%1$s kanal və %2$s ifaçı, indicə yeniləndi</string>
     <string name="ai_music_attribution_soul_title">Soul Over AI tərəfindən musiqi siyahısı</string>
-    <string name="ai_music_attribution_soul_summary">CC BY 4.0, Flow tərəfindən dəyişdirilib</string>
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, GFlow tərəfindən dəyişdirilib</string>
     <string name="ai_music_attribution_blocker_title">Spotify AI Blocker tərəfindən musiqi siyahısı</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_music_artist_listed">Bu sənətçi Sİ musiqi siyahısındadır</string>
@@ -5167,7 +5167,7 @@
     <string name="group_show_in_all">Hamısında Göstər</string>
     <string name="group_show_in_all_hidden">Gizli qruplar Hamısından kənarda qalır</string>
     <string name="downloads_folder_lost_title">Yükləmə qovluğunuzu təkrar seçin</string>
-    <string name="downloads_folder_lost_body">Flow yenidən quraşdırıldıqdan sonra olduğu kimi, yükləmələr üçün seçdiyiniz qovluğa girişi itirdi. Əvvəlki yükləmələrinizi tapmaq və orada saxlamağa davam etmək üçün onu yenidən seçin.</string>
+    <string name="downloads_folder_lost_body">GFlow yenidən quraşdırıldıqdan sonra olduğu kimi, yükləmələr üçün seçdiyiniz qovluğa girişi itirdi. Əvvəlki yükləmələrinizi tapmaq və orada saxlamağa davam etmək üçün onu yenidən seçin.</string>
     <string name="downloads_folder_lost_choose">Qovluq seç</string>
     <string name="content_settings_hide_watched_suggestions_title">İzlənmiş videoları təkliflərdən gizlət</string>
     <string name="content_settings_hide_watched_suggestions_subtitle">Onları Növbəti və avtomatik oynatmadan kənar tutun</string>
@@ -5198,7 +5198,7 @@
     <string name="translation_server_title">Tərcümə serveri</string>
     <string name="settings_translation_server_summary">Təyin edilməyib</string>
     <string name="translation_server_value">%1$s · %2$s</string>
-    <string name="translation_server_dialog_body">Flow tərcümə etdiyiniz mətni bu serverə göndərir. Flow-un öz serveri yoxdur.</string>
+    <string name="translation_server_dialog_body">GFlow tərcümə etdiyiniz mətni bu serverə göndərir. Flow-un öz serveri yoxdur.</string>
     <string name="translation_server_libretranslate">LibreTranslate</string>
     <string name="translation_server_lingva">Lingva</string>
     <string name="translation_server_url_hint">Server ünvanı</string>

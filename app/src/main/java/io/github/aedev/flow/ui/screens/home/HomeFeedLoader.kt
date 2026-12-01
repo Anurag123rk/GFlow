@@ -3,6 +3,7 @@ package io.github.aedev.flow.ui.screens.home
 import android.content.Context
 import android.util.Log
 import io.github.aedev.flow.R
+import io.github.aedev.flow.data.account.YouTubeAccountSync
 import io.github.aedev.flow.data.local.HomeFeedCacheRepository
 import io.github.aedev.flow.data.local.PlayerPreferences
 import io.github.aedev.flow.data.local.SubscriptionRepository
@@ -37,6 +38,7 @@ import kotlinx.coroutines.withTimeoutOrNull
 private data class Wave1FeedResults(
     val discovery: List<Pair<String, List<Video>>>,
     val related: RelatedGraphFetchResult,
+    val accountHome: List<Video>,
 )
 
 internal class HomeFeedLoader(
@@ -57,6 +59,7 @@ internal class HomeFeedLoader(
     private val wave2: HomeWave2Discovery,
     private val lateMerges: HomeLateMerges,
     private val firstRound: HomeFirstRound,
+    private val accountSync: YouTubeAccountSync,
     private val onRefreshFailed: () -> Unit,
 ) {
     private companion object {
@@ -166,6 +169,14 @@ internal class HomeFeedLoader(
                                             }.awaitAll()
                                     }
 
+                                // ── The signed-in account's YouTube home, fetched beside the other lanes ──
+                                val deferredAccount =
+                                    async {
+                                        runCatching {
+                                            withTimeoutOrNull(ACCOUNT_HOME_TIMEOUT_MS) { accountSync.homeRecommendations() }
+                                        }.getOrNull().orEmpty()
+                                    }
+
                                 // ── Related-graph lane: harvest /next neighbours of recent positives ──
                                 if (!firstRound.lanesTogether) deferredDiscovery.join()
                                 val deferredRelated =
@@ -184,6 +195,7 @@ internal class HomeFeedLoader(
                                 Wave1FeedResults(
                                     discovery = deferredDiscovery.await(),
                                     related = deferredRelated.await(),
+                                    accountHome = deferredAccount.await(),
                                 )
                             }
                         }
@@ -303,7 +315,13 @@ internal class HomeFeedLoader(
                         .filter { it.source == FeedSource.RELATED }
                         .mapTo(session.relatedPickIds) { it.video.id }
 
-                    if (finalMix.isEmpty()) {
+                    val accountHome =
+                        results.accountHome
+                            .filterWatched(session.watchedVideoIds.value)
+                            .filterNot(exclusions::hidesFromRecommendations)
+                    if (accountHome.isNotEmpty()) Log.d(HOME_LOG_TAG, "Account home: ${accountHome.size} YouTube picks")
+
+                    if (finalMix.isEmpty() && accountHome.isEmpty()) {
                         settleWithoutFeed(error = null)
                         return@launch
                     }
@@ -331,7 +349,7 @@ internal class HomeFeedLoader(
                     )
 
                     val sourceById = mix.sourceMix.items.associate { it.video.id to it.source }
-                    val spacedMix =
+                    val flowMix =
                         repository.enrichLikelyCollabAvatarStacks(
                             spaceByChannel(
                                 rhythmBySource(
@@ -346,6 +364,7 @@ internal class HomeFeedLoader(
                             ),
                             limit = 8,
                         )
+                    val spacedMix = blendAccountRecommendations(accountHome, flowMix)
                     val renderedIds = spacedMix.mapTo(HashSet()) { it.id }
                     val origins =
                         pageOrigins(

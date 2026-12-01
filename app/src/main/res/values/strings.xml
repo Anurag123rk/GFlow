@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
-    <string name="app_launcher_name" translatable="false">Flow</string>
+    <string name="app_name">GFlow</string>
+    <string name="app_launcher_name" translatable="false">GFlow</string>
     <string name="subscriptions_search_placeholder">Search subscriptions ...</string>
     <string name="subscriptions_sort_label">Sort channels</string>
     <string name="subscriptions_sort_default">Default</string>
@@ -52,7 +52,7 @@
     <string name="copy_logs">Copy logs</string>
     <string name="logs_copied">Logs copied</string>
     <string name="logs_copy_failed">Couldn\'t copy logs</string>
-    <string name="channel_error_log_clip_label">Flow channel error log</string>
+    <string name="channel_error_log_clip_label">GFlow channel error log</string>
     <string name="shorts">Shorts</string>
     <string name="failed_to_load_channel">Failed to load channel</string>
     <string name="subscribers">Subscribers</string>
@@ -83,7 +83,7 @@
     <string name="local_media_empty_title">No %1$s found</string>
     <string name="local_media_empty_body">Videos and music stored on this device will appear here.</string>
     <string name="local_media_permission_title">Permission needed</string>
-    <string name="local_media_permission_body">Allow access to your media so Flow can find and play local videos and music.</string>
+    <string name="local_media_permission_body">Allow access to your media so GFlow can find and play local videos and music.</string>
     <string name="local_media_grant">Grant access</string>
     <string name="library_settings_data_header"><![CDATA[Settings & Data]]></string>
     <string name="library_manage_data_label">Manage Data</string>
@@ -400,7 +400,7 @@
     <string name="check_out_video_template">Check out this video: %1$s\nhttps://youtube.com/watch?v=%2$s</string>
     <string name="share_link_only_template">https://youtube.com/watch?v=%1$s</string>
     <string name="check_out_short_template">Check out this short: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow can\'t open this kind of link</string>
+    <string name="link_not_supported">GFlow can\'t open this kind of link</string>
     <string name="content_settings_share_without_text_title">Share links without text</string>
     <string name="content_settings_share_without_text_subtitle">Share just the video link, without the “Check out this video” message</string>
     <string name="related_videos">Related Videos</string>
@@ -412,7 +412,7 @@
     <string name="play_mode_suggestion_body">This video is less than 2 minutes long. Would you like to switch to a specialized player?</string>
     <string name="shorts_player">Shorts Player</string>
     <string name="music_player">Music Player</string>
-    <string name="music_service_disabled">Music can\'t play. Flow\'s music service is turned off on this device.</string>
+    <string name="music_service_disabled">Music can\'t play. GFlow\'s music service is turned off on this device.</string>
     <plurals name="channels_count">
         <item quantity="one">%d channel</item>
         <item quantity="other">%d channels</item>
@@ -557,7 +557,7 @@
     <string name="new_update_available">New Update Available</string>
     <string name="update_available_template">%1$s is now available</string>
     <string name="release_notes">RELEASE NOTES</string>
-    <string name="update_flow">Update Flow</string>
+    <string name="update_flow">Update GFlow</string>
     <string name="maybe_later">Maybe later</string>
     <!-- Navigation -->
     <string name="nav_home">Home</string>
@@ -637,7 +637,7 @@
     <string name="channel_links">Links</string>
     <string name="artist">Artist</string>
     <string name="playlist">Playlist</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="personalized_feed">Your personalized feed</string>
     <plurals name="videos_curated_template">
@@ -697,11 +697,11 @@
     <string name="you">You</string>
     <string name="empty_downloads">No downloads yet</string>
     <string name="downloads_recover_title">Find downloads from an earlier install</string>
-    <string name="downloads_recover_body">Flow saves downloads in Download/Flow and Music/Flow. To list the files an earlier install saved there, allow access to videos and audio.</string>
+    <string name="downloads_recover_body">GFlow saves downloads in Download/Flow and Music/Flow. To list the files an earlier install saved there, allow access to videos and audio.</string>
     <string name="downloads_recover_allow">Allow access</string>
     <string name="downloads_recover_dismiss">Not now</string>
     <string name="downloads_folder_lost_title">Choose your download folder again</string>
-    <string name="downloads_folder_lost_body">Flow lost access to the folder you picked for downloads, as happens after a reinstall. Choose it again to find your earlier downloads and keep saving there.</string>
+    <string name="downloads_folder_lost_body">GFlow lost access to the folder you picked for downloads, as happens after a reinstall. Choose it again to find your earlier downloads and keep saving there.</string>
     <string name="downloads_folder_lost_choose">Choose folder</string>
     <plurals name="downloads_recovered_count">
         <item quantity="one">Found %d download from an earlier install</item>
@@ -924,15 +924,15 @@
     <string name="notifications_empty_body">You\'re all caught up! New updates from your subscriptions will appear here.</string>
     <!-- Settings Screen -->
     <string name="settings_title">Settings</string>
-    <string name="settings_flow_engine_header">Flow Engine</string>
+    <string name="settings_flow_engine_header">GFlow Engine</string>
     <string name="settings_active_learning">ACTIVE LEARNING</string>
-    <string name="settings_reset_brain_title">Reset Flow Personality?</string>
-    <string name="settings_reset_brain_body">This erases your Flow Brain profile.\n\n• Learned topics are forgotten.\n• Personality traits reset.\n• Recommendations go back to default.\n\nThis cannot be undone.</string>
+    <string name="settings_reset_brain_title">Reset GFlow Personality?</string>
+    <string name="settings_reset_brain_body">This erases your GFlow Brain profile.\n\n• Learned topics are forgotten.\n• Personality traits reset.\n• Recommendations go back to default.\n\nThis cannot be undone.</string>
     <string name="settings_reset_everything">Reset Everything</string>
     <string name="settings_analyzing_interactions">Analyzing your interactions...</string>
     <string name="settings_view_analytics">View Analytics</string>
     <!-- Deep Flow Mode -->
-    <string name="deep_flow_mode_title">Deep Flow Mode</string>
+    <string name="deep_flow_mode_title">Deep GFlow Mode</string>
     <string name="deep_flow_mode_subtitle">Pause learning and search history</string>
     <string name="deep_flow_learning_paused">LEARNING PAUSED</string>
     <string name="deep_flow_expires_in">Expires in %s</string>
@@ -940,18 +940,18 @@
     <string name="deep_flow_expire_duration_subtitle">Learning resumes automatically after %s</string>
     <string name="deep_flow_save_history_title">Save to watch history</string>
     <string name="deep_flow_save_history_subtitle">Keep watch history without teaching recommendations</string>
-    <string name="deep_flow_scrobble_title">Scrobble during Deep Flow</string>
-    <string name="taste_learning_paused">Deep Flow is on, learning is paused</string>
+    <string name="deep_flow_scrobble_title">Scrobble during Deep GFlow</string>
+    <string name="taste_learning_paused">Deep GFlow is on, learning is paused</string>
     <string name="deep_flow_scrobble_subtitle">Keep sending listens to Last.fm, Libre.fm and ListenBrainz</string>
     <string name="deep_flow_on_search_title">Show on search</string>
-    <string name="deep_flow_on_search_subtitle">A Deep Flow switch above recent searches</string>
-    <string name="deep_flow_long_press_hint">Long-press the Flow logo or name on Home to switch Deep Flow</string>
+    <string name="deep_flow_on_search_subtitle">A Deep GFlow switch above recent searches</string>
+    <string name="deep_flow_long_press_hint">Long-press the GFlow logo or name on Home to switch Deep GFlow</string>
     <string name="deep_flow_dialog_title">Pause Duration</string>
     <string name="deep_flow_dialog_body">How long should learning stay paused?</string>
-    <string name="deep_flow_enabled_message">Deep Flow enabled</string>
-    <string name="deep_flow_disabled_message">Deep Flow disabled</string>
-    <string name="deep_flow_expired_message">Deep Flow timer ended</string>
-    <string name="deep_flow_active_until_disabled">Deep Flow stays active until you turn it off</string>
+    <string name="deep_flow_enabled_message">Deep GFlow enabled</string>
+    <string name="deep_flow_disabled_message">Deep GFlow disabled</string>
+    <string name="deep_flow_expired_message">Deep GFlow timer ended</string>
+    <string name="deep_flow_active_until_disabled">Deep GFlow stays active until you turn it off</string>
     <string name="deep_flow_duration_never">Never</string>
     <string name="deep_flow_duration_1h">1 hour</string>
     <string name="deep_flow_duration_2h">2 hours</string>
@@ -970,7 +970,7 @@
     <string name="settings_header_about">About</string>
     <string name="settings_header_notifications">Notifications</string>
     <string name="settings_item_notifications">Notification Preferences</string>
-    <string name="settings_item_notifications_subtitle">Control which notifications Flow can send</string>
+    <string name="settings_item_notifications_subtitle">Control which notifications GFlow can send</string>
     <string name="notif_settings_title">Notification Preferences</string>
     <string name="notif_type_new_videos">New Videos</string>
     <string name="notif_type_new_videos_subtitle">Notify when subscribed channels upload new videos</string>
@@ -985,22 +985,22 @@
     <string name="notif_type_reminders">Screen Time Reminders</string>
     <string name="notif_type_reminders_subtitle">Bedtime and break reminders from Time Management</string>
     <string name="notif_type_updates">App Updates</string>
-    <string name="notif_type_updates_subtitle">Get notified when a new version of Flow is available</string>
+    <string name="notif_type_updates_subtitle">Get notified when a new version of GFlow is available</string>
     <string name="notif_type_general">General Notifications</string>
     <string name="notif_type_general_subtitle">Miscellaneous app alerts and announcements</string>
     <string name="notif_system_settings">System Notification Settings</string>
     <string name="notif_system_settings_subtitle">Open Android settings to manage per-channel permissions</string>
     <string name="notif_check_interval_section_header">Feed Check Schedule</string>
     <string name="notif_master_toggle">Enable notifications</string>
-    <string name="notif_master_toggle_subtitle">Let Flow check for new videos in the background</string>
+    <string name="notif_master_toggle_subtitle">Let GFlow check for new videos in the background</string>
     <string name="notif_background_restricted_title">Background checks are restricted</string>
-    <string name="notif_background_restricted_subtitle">Android blocks checks while Flow is closed. Tap to allow background activity.</string>
+    <string name="notif_background_restricted_subtitle">Android blocks checks while GFlow is closed. Tap to allow background activity.</string>
     <string name="notif_check_interval">New Video Check Interval</string>
     <string name="notif_check_interval_subtitle_template">Check every %s</string>
     <string name="notif_check_interval_disabled">Background notification checks are disabled</string>
     <string name="notif_check_interval_off_new_videos">Off while New Videos is off</string>
     <string name="notif_check_interval_dialog_title">Check Interval</string>
-    <string name="notif_check_interval_dialog_body">How often Flow checks your subscriptions for new videos.</string>
+    <string name="notif_check_interval_dialog_body">How often GFlow checks your subscriptions for new videos.</string>
     <string name="notif_interval_15m">15 minutes</string>
     <string name="notif_interval_30m">30 minutes</string>
     <string name="notif_interval_1h">1 hour</string>
@@ -1037,10 +1037,10 @@
     <string name="settings_item_export_data_subtitle">Backup your data</string>
     <string name="settings_item_import_data">Import Data</string>
     <string name="settings_item_import_data_subtitle">Restore from backup or import from other apps</string>
-    <string name="settings_item_about_flow">About Flow</string>
+    <string name="settings_item_about_flow">About GFlow</string>
     <string name="settings_item_about_flow_subtitle">Version, License, Contributors</string>
     <string name="settings_item_support">Support &amp; Donations</string>
-    <string name="settings_item_support_subtitle">Help support the development of Flow</string>
+    <string name="settings_item_support_subtitle">Help support the development of GFlow</string>
     <string name="settings_region_dialog_title">Select Region</string>
     <string name="settings_language_dialog_title">Select App Language</string>
     <string name="settings_language_system_default">System default</string>
@@ -1048,7 +1048,7 @@
     <string name="settings_export_failed">Export failed: %1$s</string>
     <!-- Appearance Screen -->
     <string name="appearance_title">Appearance</string>
-    <string name="appearance_subtitle">Personalize your Flow experience</string>
+    <string name="appearance_subtitle">Personalize your GFlow experience</string>
     <string name="appearance_current_theme">CURRENT THEME</string>
     <string name="appearance_category_all">All</string>
     <string name="appearance_category_light">Light</string>
@@ -1120,11 +1120,11 @@
     <string name="appearance_system_dark_theme">Dark mode theme</string>
     <!-- App Icon Picker -->
     <string name="app_icon_picker_subtitle">Choose a launcher icon style. The change takes effect immediately and the launcher will briefly refresh.</string>
-    <string name="app_icon_picker_warning">Changing the icon may remove Flow from your home screen for a moment. Add it back from the app drawer if needed.</string>
+    <string name="app_icon_picker_warning">Changing the icon may remove GFlow from your home screen for a moment. Add it back from the app drawer if needed.</string>
     <string name="app_icon_apply_toast">Icon updated - your launcher will refresh</string>
-    <string name="icon_name_flow_red">Flow Red</string>
-    <string name="icon_name_flow_light">Flow Light</string>
-    <string name="icon_name_flow_play">Flow Play</string>
+    <string name="icon_name_flow_red">GFlow Red</string>
+    <string name="icon_name_flow_light">GFlow Light</string>
+    <string name="icon_name_flow_play">GFlow Play</string>
     <string name="icon_name_amoled">AMOLED Dark</string>
     <string name="icon_name_monochrome">Monochrome</string>
     <string name="icon_name_ghost">Ghost</string>
@@ -1340,8 +1340,8 @@
     <string name="theme_desc_sky_blue">A light, airy palette with open sky blues.</string>
     <string name="theme_name_cream_paper">Cream Paper</string>
     <string name="theme_desc_cream_paper">Warm paper tones for cosy daytime reading.</string>
-    <string name="theme_name_classic_dark">Flow Default</string>
-    <string name="theme_desc_classic_dark">The original Flow palette with the YouTube red accent.</string>
+    <string name="theme_name_classic_dark">GFlow Default</string>
+    <string name="theme_desc_classic_dark">The original GFlow palette with the YouTube red accent.</string>
     <string name="theme_name_true_black">True Black</string>
     <string name="theme_desc_true_black">Pure OLED</string>
     <string name="theme_name_monochrome">Monochrome</string>
@@ -1491,9 +1491,9 @@
     <string name="content_settings_home_subscriptions_subtitle">Mix videos from channels you follow into Home</string>
     <string name="settings_section_watch_history">Watch history</string>
     <string name="pause_watch_history_title">Pause watch history</string>
-    <string name="pause_watch_history_subtitle">Stop saving what you watch. Deep Flow also pauses learning</string>
+    <string name="pause_watch_history_subtitle">Stop saving what you watch. Deep GFlow also pauses learning</string>
     <string name="content_settings_show_app_logo_title">Show app logo icon</string>
-    <string name="content_settings_show_app_logo_subtitle">Show the Flow logo in the Home top bar</string>
+    <string name="content_settings_show_app_logo_subtitle">Show the GFlow logo in the Home top bar</string>
     <string name="settings_top_bar_profile_title">Profile in the top bar</string>
     <string name="settings_top_bar_profile_summary">Switch profiles from every main tab</string>
     <string name="settings_profile_menu_settings_title">Settings in the profile menu</string>
@@ -1591,7 +1591,7 @@
     <string name="content_settings_subs_ungrouped_title">Ungrouped group</string>
     <string name="content_settings_subs_ungrouped_subtitle">A chip for channels in no group</string>
     <string name="content_settings_nav_order_title">Tab order and default</string>
-    <string name="content_settings_nav_order_subtitle">Drag to reorder. Choose the tab Flow opens on.</string>
+    <string name="content_settings_nav_order_subtitle">Drag to reorder. Choose the tab GFlow opens on.</string>
     <string name="settings_subs_shorts_shelf_title">Subscriptions shorts shelf</string>
     <string name="settings_subs_shorts_shelf_subtitle">Show a Shorts shelf in the subscription feed</string>
     <string name="settings_home_shorts_shelf_title">Home screen shorts shelf</string>
@@ -1662,8 +1662,8 @@
     <string name="player_settings_background_play">Background Play</string>
     <string name="pip_listen_in_background">Listen in background</string>
     <string name="player_settings_background_play_subtitle">Continue playing when app is in background</string>
-    <string name="player_settings_keep_playing_after_swipe">Keep playing after closing Flow</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">Playback continues when you swipe Flow away from recent apps</string>
+    <string name="player_settings_keep_playing_after_swipe">Keep playing after closing GFlow</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">Playback continues when you swipe GFlow away from recent apps</string>
     <string name="player_settings_shorts_background_play">Shorts Background Play</string>
     <string name="player_settings_shorts_background_play_subtitle">Continue playing Shorts when app is in background</string>
     <string name="player_settings_shorts_pip">Shorts Picture-in-Picture</string>
@@ -1853,14 +1853,14 @@
     <string name="player_settings_audio_original_desc">Uses the video\'s native audio track</string>
     <string name="player_settings_subtitle_language">Preferred Subtitle Language</string>
     <string name="player_settings_subtitle_language_dialog_title">Subtitle Language</string>
-    <string name="player_settings_subtitle_language_dialog_body">Captions open in this language when available. Otherwise Flow translates an existing track.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Captions open in this language when available. Otherwise GFlow translates an existing track.</string>
     <string name="player_settings_subtitle_language_none">No preference</string>
     <string name="player_settings_subtitle_language_none_desc">Use the first caption track the video offers</string>
     <string name="player_settings_auto_enable_subtitles">Turn Captions On Automatically</string>
     <string name="player_settings_auto_enable_subtitles_subtitle">Turn on captions in your preferred language</string>
     <string name="player_settings_video_codec">Default Video Codec</string>
     <string name="player_settings_video_codec_dialog_title">Default Video Codec</string>
-    <string name="player_settings_video_codec_dialog_body">The codec Flow picks first. You can still choose any codec from the quality menu. H.264 plays smoothest on most devices. AV1 and VP9 use less data but need more power.</string>
+    <string name="player_settings_video_codec_dialog_body">The codec GFlow picks first. You can still choose any codec from the quality menu. H.264 plays smoothest on most devices. AV1 and VP9 use less data but need more power.</string>
     <string name="player_settings_video_codec_auto_desc">Let the app choose (prefers H.264)</string>
     <string name="player_settings_video_codec_fallback">Fallback Codec</string>
     <string name="player_settings_video_codec_fallback_auto">Automatic</string>
@@ -1977,7 +1977,7 @@
     <string name="cache_videos_size_title">Video cache size</string>
     <string name="cache_songs_size_title">Song cache size</string>
     <string name="cache_artwork_size_title">Artwork cache size</string>
-    <string name="cache_size_applies_on_restart">Applies the next time Flow starts.</string>
+    <string name="cache_size_applies_on_restart">Applies the next time GFlow starts.</string>
     <string name="cache_size_custom">Custom…</string>
     <string name="cache_size_custom_field">Size</string>
     <string name="cache_size_custom_range">From 50 MB to 50 GB</string>
@@ -1986,7 +1986,7 @@
     <string name="cache_size_mb_value">%1$s MB</string>
     <string name="cache_size_gb_value">%1$s GB</string>
     <string name="buffer_cache_size_link">Cache size</string>
-    <string name="buffer_cache_size_link_summary">How much video and music Flow keeps on disk</string>
+    <string name="buffer_cache_size_link_summary">How much video and music GFlow keeps on disk</string>
     <string name="btn_back">Back</string>
     <string name="back">Back</string>
     <string name="btn_close">Close</string>
@@ -2054,7 +2054,7 @@
     <!-- Time Management Screen -->
     <string name="time_management_title">Time management</string>
     <string name="time_management_subtitle">Track and control your screen time</string>
-    <string name="stats_disclaimer">Based on your watch history in Flow. Actual use may differ.</string>
+    <string name="stats_disclaimer">Based on your watch history in GFlow. Actual use may differ.</string>
     <string name="tools_to_manage_time">Tools to manage your time</string>
     <string name="remind_bedtime">Remind me when it\'s bedtime</string>
     <string name="start_time">Start time</string>
@@ -2170,12 +2170,12 @@
     </plurals>
     <!-- Import Data Screen -->
     <string name="import_data_title">Import Data</string>
-    <string name="import_flow_backup_success">Flow backup imported successfully</string>
-    <string name="import_flow_backup_failed_template">Failed to import Flow backup: %1$s</string>
+    <string name="import_flow_backup_success">GFlow backup imported successfully</string>
+    <string name="import_flow_backup_failed_template">Failed to import GFlow backup: %1$s</string>
     <string name="import_newpipe_failed_template">Failed to import NewPipe backup: %1$s</string>
     <string name="import_youtube_failed_template">Failed to import YouTube backup: %1$s</string>
-    <string name="import_flow_backup_item_title">Import Flow Backup</string>
-    <string name="import_flow_backup_desc">Restore your history, settings, and subscriptions from a Flow backup file.</string>
+    <string name="import_flow_backup_item_title">Import GFlow Backup</string>
+    <string name="import_flow_backup_desc">Restore your history, settings, and subscriptions from a GFlow backup file.</string>
     <string name="import_from_newpipe">Import from NewPipe</string>
     <string name="import_from_newpipe_desc">Import subscriptions from a NewPipe export file (JSON).</string>
     <string name="import_from_libretube">Import from LibreTube</string>
@@ -2306,10 +2306,10 @@
     <string name="location_dialog_subtitle">Choose where downloaded files are saved on your device.</string>
     <string name="location_preset_header">Preset Locations</string>
     <string name="location_custom_header">Custom Location</string>
-    <string name="location_downloads_label">Downloads / Flow</string>
-    <string name="location_movies_label">Movies / Flow</string>
+    <string name="location_downloads_label">Downloads / GFlow</string>
+    <string name="location_movies_label">Movies / GFlow</string>
     <string name="location_internal_app_label">Internal App Storage</string>
-    <string name="location_internal_app_desc">Private to Flow. Removed if you uninstall.</string>
+    <string name="location_internal_app_desc">Private to GFlow. Removed if you uninstall.</string>
     <string name="location_custom_saf_label">Browse…</string>
     <string name="backup_no_file_picker">This TV has no file picker, so backups can\'t be saved or restored here.</string>
     <string name="location_custom_saf_desc">Pick any folder using the system file picker</string>
@@ -2328,16 +2328,16 @@
     </plurals>
     <!-- Donations Screen -->
     <string name="support_donations_title">Support &amp; Donations</string>
-    <string name="support_flow_dev_title">Support Flow Development</string>
-    <string name="support_flow_dev_desc">If Flow is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
-    <string name="support_flow_open_collective">Support Flow on Open Collective</string>
-    <string name="support_flow_patreon">Support Flow on Patreon</string>
+    <string name="support_flow_dev_title">Support GFlow Development</string>
+    <string name="support_flow_dev_desc">If GFlow is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
+    <string name="support_flow_open_collective">Support GFlow on Open Collective</string>
+    <string name="support_flow_patreon">Support GFlow on Patreon</string>
     <string name="thank_you_support_message">Thank you for your support! ❤️</string>
     <string name="address_copied_toast">Address copied to clipboard</string>
     <string name="donation_address_clip_label">Donation Address</string>
     <!-- One-time support prompt -->
-    <string name="donation_prompt_title">Enjoying Flow?</string>
-    <string name="donation_prompt_message">Flow is free, open source and ad-free. If it earned a spot on your phone, a little support keeps it going.</string>
+    <string name="donation_prompt_title">Enjoying GFlow?</string>
+    <string name="donation_prompt_message">GFlow is free, open source and ad-free. If it earned a spot on your phone, a little support keeps it going.</string>
     <string name="donation_method_open_collective" translatable="false">Open Collective</string>
     <string name="donation_method_patreon" translatable="false">Patreon</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
@@ -2353,13 +2353,13 @@
     <string name="about_reddit_subtitle">r/Flow_Official</string>
     <string name="github_subtitle">Source code &amp; Issues</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
-    <string name="newpipe_extractor_credit">Where Flow\'s YouTube extraction began</string>
+    <string name="newpipe_extractor_credit">Where GFlow\'s YouTube extraction began</string>
     <string name="about_license">License</string>
     <string name="about_notices">Open source notices</string>
     <string name="about_notices_summary">Word lists and code from other projects</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Changelog</string>
-    <string name="whats_new_in_flow">What\'s new in Flow</string>
+    <string name="whats_new_in_flow">What\'s new in GFlow</string>
     <string name="about_device_info">Device Info</string>
     <string name="gnu_license_full_title">GNU General Public License</string>
     <string name="loading_ellipsis">Loading...</string>
@@ -2416,7 +2416,7 @@
     <string name="remove_selected_playlist_text">They will be removed from this playlist.</string>
     <string name="remove_selected_watch_later_text">They will be removed from Watch later.</string>
     <!-- Onboarding -->
-    <string name="welcome_to_flow">Welcome to Flow</string>
+    <string name="welcome_to_flow">Welcome to GFlow</string>
     <string name="onboarding_subtitle">Tell us what you\'re interested in</string>
     <string name="onboarding_instructions">Select at least 3 topics to personalize your experience</string>
     <string name="onboarding_interests_title">What do you enjoy?</string>
@@ -2455,7 +2455,7 @@
     <string name="onboarding_step_interests">Interests</string>
     <string name="onboarding_step_channels">Channels</string>
     <string name="onboarding_step_import">Import</string>
-    <string name="onboarding_import_source_flow">Flow backup</string>
+    <string name="onboarding_import_source_flow">GFlow backup</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Everything here is optional. Settings has the same imports.</string>
     <string name="onboarding_import_done">Imported</string>
@@ -2479,7 +2479,7 @@
         <item quantity="one">Pick %d more</item>
         <item quantity="other">Pick %d more</item>
     </plurals>
-    <string name="onboarding_welcome_title">Make Flow yours</string>
+    <string name="onboarding_welcome_title">Make GFlow yours</string>
     <string name="onboarding_welcome_subtitle">Videos and music around what you love. Setup takes a minute.</string>
     <string name="onboarding_alerts_title">Never miss an upload</string>
     <string name="onboarding_alerts_subtitle">Get a heads up when your channels post.</string>
@@ -2519,7 +2519,7 @@
     <string name="category_science_nature">Science &amp; Nature</string>
     <string name="category_news_current_events">News &amp; Current Events</string>
     <!-- Flow Personality Screen -->
-    <string name="flow_control_center">Flow Control Center</string>
+    <string name="flow_control_center">GFlow Control Center</string>
     <string name="action_refresh">Refresh</string>
     <string name="loading_neural_matrix">Loading Neural Matrix...</string>
     <string name="neural_interest_map_subtitle">Your neural interest map</string>
@@ -2534,7 +2534,7 @@
     <string name="persona_initiate_title">The Initiate</string>
     <string name="persona_initiate_description">Just getting started. Your profile is still forming.</string>
     <string name="persona_audiophile_title">The Audiophile</string>
-    <string name="persona_audiophile_description">You use Flow mostly for Music. The vibe is everything.</string>
+    <string name="persona_audiophile_description">You use GFlow mostly for Music. The vibe is everything.</string>
     <string name="persona_livewire_title">The Livewire</string>
     <string name="persona_livewire_description">You love the raw energy of Livestreams and premieres.</string>
     <string name="persona_night_owl_title">The Night Owl</string>
@@ -2563,7 +2563,7 @@
     <string name="stats_topics">Topics</string>
     <string name="empty_bubble_cloud_message">Watch some videos to populate your interest nebula!</string>
     <string name="export_profile_data">Export Profile Data</string>
-    <string name="flow_neural_profile_export_subject">Flow Neural Profile Export</string>
+    <string name="flow_neural_profile_export_subject">GFlow Neural Profile Export</string>
     <!-- Music Playlists Screen -->
     <string name="screen_title_music_library">Music Library</string>
     <string name="header_your_collection">Your Collection</string>
@@ -2666,7 +2666,7 @@
     <string name="settings_resume_from_headphones_title">Resume from headphones</string>
     <string name="settings_resume_from_headphones_summary">A Play button on headphones restarts your last songs</string>
     <string name="playback_background_restricted_title">Background activity is restricted</string>
-    <string name="playback_background_restricted_subtitle">Your phone may stop Flow when you swipe it away. Tap to allow it.</string>
+    <string name="playback_background_restricted_subtitle">Your phone may stop GFlow when you swipe it away. Tap to allow it.</string>
     <string name="settings_music_side_swipes_title">Speed and volume swipes</string>
     <string name="settings_music_side_swipes_summary">Swipe the left side for speed, the right for volume</string>
     <string name="settings_music_speed_swipe_title">Speed swipe</string>
@@ -2863,7 +2863,7 @@
     <string name="eq_spatial_high">High</string>
     <string name="eq_edit">Edit equalizer</string>
     <string name="eq_system">System equalizer</string>
-    <string name="eq_system_desc">Adds to Flow\'s own equalizer</string>
+    <string name="eq_system_desc">Adds to GFlow\'s own equalizer</string>
     <string name="eq_graph_description">Response curve, %1$d bands. Drag a point to change it.</string>
     <string name="eq_graph_hint">Tap the curve to add a band</string>
     <string name="eq_name">Name</string>
@@ -3004,7 +3004,7 @@
     <string name="download_menu_style_compact_desc">Editable title, dropdowns and thread count</string>
     <string name="download_ask_every_time_title">Ask every time</string>
     <string name="download_ask_every_time_summary">When off, Download uses your download quality</string>
-    <string name="share_download_with_flow">Download with Flow</string>
+    <string name="share_download_with_flow">Download with GFlow</string>
     <string name="share_download_not_a_video">Only videos can be downloaded from a shared link</string>
     <string name="downloads_storage_card_title">Storage summary</string>
     <string name="downloads_storage_card_summary">Show the space used and free at the top of Downloads</string>
@@ -3071,7 +3071,7 @@
     <string name="subtitle_timing_step_template">%1$s s</string>
     <string name="download_subtitle_file">Subtitle file</string>
     <string name="download_subtitle_file_subtitle">Save captions in your subtitle language beside videos downloaded without the menu</string>
-    <string name="subtitle_add_file_failed">Flow can’t read that file as subtitles</string>
+    <string name="subtitle_add_file_failed">GFlow can’t read that file as subtitles</string>
     <string name="off">Off</string>
     <string name="on">On</string>
     <string name="player_settings">Player Settings</string>
@@ -3124,14 +3124,14 @@
     <string name="check_for_updates">Check for Updates</string>
     <string name="check_for_updates_subtitle">Tap to check for the latest version</string>
     <string name="checking_for_updates">Checking for updates…</string>
-    <string name="flow_is_up_to_date">Flow is up to date!</string>
+    <string name="flow_is_up_to_date">GFlow is up to date!</string>
     <string name="update_check_failed">Couldn\'t check for updates. Check your connection.</string>
     <!-- Export / Import Flow Engine data (Settings + ImportDataScreen) -->
     <string name="export_engine_data">Export Engine Profile</string>
     <string name="export_engine_data_subtitle">Back up your AI personality &amp; learning data</string>
     <string name="export_engine_success">Engine profile exported successfully</string>
     <string name="export_engine_failed">Failed to export engine profile</string>
-    <string name="import_engine_data">Import Flow Engine Data</string>
+    <string name="import_engine_data">Import GFlow Engine Data</string>
     <string name="import_engine_data_desc">Restore your AI personality profile from a backup file</string>
     <string name="import_engine_success">Engine profile restored successfully</string>
     <string name="import_engine_failed">Failed to import engine profile</string>
@@ -3183,14 +3183,14 @@
     <string name="linked_consent_allowed">Allowed</string>
     <string name="linked_consent_declined">Not allowed</string>
     <string name="linked_create_title">Create a group</string>
-    <string name="linked_create_body">Start linking on a Flow sync server, in a WebDAV folder, or on this network</string>
+    <string name="linked_create_body">Start linking on a GFlow sync server, in a WebDAV folder, or on this network</string>
     <string name="linked_where_title">Where should your devices sync?</string>
     <string name="linked_restore_where_title">Where is the group?</string>
-    <string name="linked_where_server">A Flow sync server</string>
+    <string name="linked_where_server">A GFlow sync server</string>
     <string name="linked_where_server_body">Your own server: live updates and the fastest sync. Needs its address and admin token</string>
     <string name="linked_where_webdav">A WebDAV folder</string>
     <string name="linked_where_webdav_body">Nextcloud or another WebDAV server. Needs the folder\'s address, user name and password</string>
-    <string name="linked_webdav_body">Use an empty folder just for Flow. The login is kept only in this device\'s secure storage, and is handed to devices you link.</string>
+    <string name="linked_webdav_body">Use an empty folder just for GFlow. The login is kept only in this device\'s secure storage, and is handed to devices you link.</string>
     <string name="linked_webdav_url">Folder address</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">User name</string>
@@ -3263,7 +3263,7 @@
     <string name="linked_recovery_notice_not_mine">It wasn\'t me</string>
     <string name="linked_recovery_due_title">Make new recovery words</string>
     <string name="linked_recovery_due_body">The device that set your recovery key has left the group. Until you make new words on one of your devices, this one receives changes but doesn\'t send any.</string>
-    <string name="linked_error_restore_unfinished">The restore isn\'t finished yet. Flow will finish it on the next sync.</string>
+    <string name="linked_error_restore_unfinished">The restore isn\'t finished yet. GFlow will finish it on the next sync.</string>
     <string name="linked_error_recovery_due">Make new recovery words first. The device that set them has left the group.</string>
     <string name="linked_leave_stops_others">This device set your current recovery words, so your other devices will stop sending changes until you make new words on one of them.</string>
     <string name="linked_remove_also">%1$s added these devices. Tick any you don\'t recognise to remove them too.</string>
@@ -3285,7 +3285,7 @@
     <string name="linked_intro_title">Keep your devices in sync</string>
     <string name="linked_intro_body">History, playlists, likes and settings stay the same on your phone, TV and computer. End-to-end encrypted.</string>
     <string name="linked_other_ways">Other ways in</string>
-    <string name="linked_store_server">Flow sync server</string>
+    <string name="linked_store_server">GFlow sync server</string>
     <string name="linked_store_webdav">WebDAV folder</string>
     <string name="linked_store_lan">This network</string>
     <string name="linked_synced_at">Synced %1$s</string>
@@ -3321,7 +3321,7 @@
     <string name="linked_replace_words">Replace recovery words</string>
     <string name="linked_replace_words_hint">Get new words if the old ones were lost or someone else saw them</string>
     <string name="linked_replace_words_title">Replace your recovery words?</string>
-    <string name="linked_replace_words_body">Flow makes new recovery words and new encryption keys for your devices. The old words stop working: they can\'t restore this group or read anything synced from now on. Write the new words down when they appear.</string>
+    <string name="linked_replace_words_body">GFlow makes new recovery words and new encryption keys for your devices. The old words stop working: they can\'t restore this group or read anything synced from now on. Write the new words down when they appear.</string>
     <string name="linked_replace">Replace</string>
     <string name="linked_words_title">Write down your recovery words</string>
     <string name="linked_words_body">They are the only way back in if you lose every device. They are shown once; keep them somewhere safe and offline.</string>
@@ -3398,7 +3398,7 @@
     <string name="linked_profile_add_body">A new profile on this device syncs with it.</string>
     <string name="linked_profile_add">Add</string>
     <string name="linked_profile_limit">This device already has %1$d profiles.</string>
-    <string name="linked_profile_switch_body">Only the profile in use can start syncing, so Flow restarts in it first. Then turn on syncing there.</string>
+    <string name="linked_profile_switch_body">Only the profile in use can start syncing, so GFlow restarts in it first. Then turn on syncing there.</string>
     <string name="linked_profile_switch">Switch to sync</string>
     <string name="sync_default_only_title">Switch to %1$s to sync</string>
     <string name="sync_devices_summary">Keep library, history &amp; profile in sync across your devices, end-to-end encrypted</string>
@@ -3469,12 +3469,12 @@
     <string name="sync_error_peer_also_receive">The other device is also set to Receive. Set it to Send, then try again.</string>
     <string name="sync_error_qr_expired">This code has expired. Ask the other device to create a fresh one. If codes keep expiring right away, check that the date and time are correct on both devices.</string>
     <string name="sync_error_qr_wrong_version">Incompatible app version on the other device.</string>
-    <string name="sync_error_qr_not_flow">That doesn\'t look like valid Flow connection data.</string>
+    <string name="sync_error_qr_not_flow">That doesn\'t look like valid GFlow connection data.</string>
     <string name="sync_error_qr_bad_address">The connection data is missing a valid network address.</string>
-    <string name="sync_error_qr_not_local">This code points outside your local network, so Flow won\'t connect to it. Only use codes shown by your own devices.</string>
+    <string name="sync_error_qr_not_local">This code points outside your local network, so GFlow won\'t connect to it. Only use codes shown by your own devices.</string>
     <string name="sync_error_no_peer">No device connected before the code expired. Check that both devices are on the same Wi-Fi, then try again.</string>
     <string name="sync_error_unreachable">Couldn\'t reach the other device. Check that both devices are on the same Wi-Fi and that a VPN or firewall isn\'t blocking the connection.</string>
-    <string name="sync_error_timeout">The other device stopped responding. Keep Flow open on both devices and try again.</string>
+    <string name="sync_error_timeout">The other device stopped responding. Keep GFlow open on both devices and try again.</string>
     <string name="sync_error_peer_closed">The other device closed the connection. Check it for a message, then try again.</string>
     <string name="sync_error_corrupted">The data was damaged on the way. Try again.</string>
     <string name="sync_error_apply_failed">The data arrived but couldn\'t be saved. Nothing on this device was changed.</string>
@@ -3482,7 +3482,7 @@
     <string name="sync_error_code_not_confirmed">The verification codes weren\'t confirmed, so nothing was transferred.</string>
     <string name="sync_error_code_rejected">The other device didn\'t confirm the verification code, so nothing was transferred.</string>
     <string name="sync_error_declined">The merge was declined. Nothing was transferred.</string>
-    <string name="sync_error_protocol">The two devices couldn\'t agree on the sync steps. Update Flow on both devices and try again.</string>
+    <string name="sync_error_protocol">The two devices couldn\'t agree on the sync steps. Update GFlow on both devices and try again.</string>
     <string name="sync_error_peer">The other device reported a problem: %1$s</string>
     <string name="sync_step_title_send">Send</string>
     <string name="sync_step_title_receive">Receive</string>
@@ -3506,8 +3506,8 @@
     <string name="sync_collection_likes_body">Liked and disliked videos and music.</string>
     <string name="sync_collection_subscriptions_body">The channels you follow.</string>
     <string name="sync_collection_settings_body">Playback, appearance and download preferences.</string>
-    <string name="sync_collection_recommendation_profile_body">What Flow has learned about what you watch.</string>
-    <string name="sync_collection_music_profile_body">What Flow has learned about what you listen to.</string>
+    <string name="sync_collection_recommendation_profile_body">What GFlow has learned about what you watch.</string>
+    <string name="sync_collection_music_profile_body">What GFlow has learned about what you listen to.</string>
     <string name="sync_waiting_for_peer">Waiting for the other device to connect…</string>
     <string name="sync_cancel_session">Cancel sync</string>
     <string name="sync_expires_label">QR code expires</string>
@@ -3595,7 +3595,7 @@
     <string name="error_not_available">Video not available</string>
     <string name="error_not_available_hint">This video may have been deleted, made private, or removed by YouTube.</string>
     <string name="error_not_supported">Content type not supported</string>
-    <string name="error_not_supported_hint">This format or content type cannot be played in Flow.</string>
+    <string name="error_not_supported_hint">This format or content type cannot be played in GFlow.</string>
     <string name="error_no_internet">No internet connection</string>
     <string name="error_no_internet_hint">Check your Wi-Fi or mobile data and try again.</string>
     <string name="error_timeout">Connection timed out</string>
@@ -3613,7 +3613,7 @@
     <string name="error_playback_failed">Playback failed</string>
     <string name="error_playback_failed_hint">An unexpected player error occurred. Please try again.</string>
     <string name="error_extraction_failed">Failed to parse video data</string>
-    <string name="error_extraction_failed_hint">YouTube may have updated its format. Flow will be updated soon — please try again later.</string>
+    <string name="error_extraction_failed_hint">YouTube may have updated its format. GFlow will be updated soon — please try again later.</string>
     <string name="error_generic">Failed to load video</string>
     <string name="error_generic_hint">An unknown error occurred. Please try again.</string>
     <string name="music_playback_warning_forbidden">Music stream access was denied. YouTube may be limiting this IP; try reloading or switching network/VPN.</string>
@@ -3671,7 +3671,7 @@
     <string name="settings_item_diagnostics">Diagnostics</string>
     <string name="settings_item_diagnostics_subtitle">View error logs and crash reports</string>
     <string name="diagnostics_title">Diagnostics</string>
-    <string name="diagnostics_report_subject">Flow Diagnostics Report</string>
+    <string name="diagnostics_report_subject">GFlow Diagnostics Report</string>
     <string name="diagnostics_tab_session">Session Logs</string>
     <string name="diagnostics_tab_crashes">Crash Reports</string>
     <string name="diagnostics_copy">Copy report</string>
@@ -3681,7 +3681,7 @@
     <string name="diagnostics_clear_confirm_body">All saved crash reports will be deleted. This cannot be undone.</string>
     <string name="diagnostics_reset_session">Reset YouTube session</string>
     <string name="diagnostics_reset_session_confirm_title">Reset YouTube session?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow will build a new playback identity. Try this if videos stop after a minute or won\'t play.\n\nPlayback may be rough for a minute or two. Your saved data is not affected.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow will build a new playback identity. Try this if videos stop after a minute or won\'t play.\n\nPlayback may be rough for a minute or two. Your saved data is not affected.</string>
     <string name="diagnostics_reset_session_done">YouTube session reset. Reopen the video to try again.</string>
     <string name="diagnostics_profiles_section">Profiles (debug)</string>
     <string name="diagnostics_profiles_footer">Debug builds only. Switching restarts the app.</string>
@@ -3750,7 +3750,7 @@
     <string name="profiles_copy_subscriptions">Subscriptions</string>
     <string name="profiles_copy_subscriptions_summary">Channels and channel groups</string>
     <string name="profiles_copy_recommendations">Recommendations</string>
-    <string name="profiles_copy_recommendations_summary">What Flow has learned about your taste</string>
+    <string name="profiles_copy_recommendations_summary">What GFlow has learned about your taste</string>
     <string name="profiles_create_and_switch">Create and switch</string>
     <string name="profiles_create">Create profile</string>
     <string name="profiles_save">Save</string>
@@ -3932,9 +3932,9 @@
     <string name="speed_normal">Normal</string>
     <!-- Export / delete watch history (#507) -->
     <string name="export_watch_history_title">Watch history</string>
-    <string name="export_watch_history_desc">Export as YouTube-history JSON (imports into LibreTube and Flow)</string>
+    <string name="export_watch_history_desc">Export as YouTube-history JSON (imports into LibreTube and GFlow)</string>
     <string name="export_playlists_title">Playlists</string>
-    <string name="export_playlists_desc">Your playlists, Watch later, likes and Saved Shorts in one file Flow can import</string>
+    <string name="export_playlists_desc">Your playlists, Watch later, likes and Saved Shorts in one file GFlow can import</string>
     <string name="history_export_failed">Failed to export watch history</string>
     <string name="history_delete_shorts">Delete Shorts from history</string>
     <string name="history_delete_shorts_title">Delete Shorts?</string>
@@ -3948,7 +3948,7 @@
     <string name="no_match_found">No match found</string>
     <string name="recognition_error">Recognition failed</string>
     <string name="try_again">Try again</string>
-    <string name="search_in_flow">Search in Flow</string>
+    <string name="search_in_flow">Search in GFlow</string>
     <string name="recognition_search_history">Search recognized songs</string>
     <string name="recognition_history_empty">Recognized songs will appear here</string>
     <string name="recognition_clear_history">Clear history?</string>
@@ -3981,15 +3981,15 @@
     <string name="discord_presence_account">Discord account</string>
     <string name="discord_presence_privacy_section">Privacy and account risk</string>
     <string name="discord_presence_privacy_title">Privacy</string>
-    <string name="discord_presence_privacy_body">Flow shares the title, creator, artwork and progress of what you play. Off by default. Your Discord token is encrypted and never logged.</string>
+    <string name="discord_presence_privacy_body">GFlow shares the title, creator, artwork and progress of what you play. Off by default. Your Discord token is encrypted and never logged.</string>
     <string name="discord_presence_gateway_warning">This signs in with your Discord token instead of an official login. It breaks Discord\'s Terms of Service and can get your account limited or banned.</string>
     <string name="discord_presence_risk_dialog_title">Accept Discord account risk?</string>
-    <string name="discord_presence_risk_dialog_body">Connecting gives Flow your Discord token. It stays encrypted on this device and is only sent to Discord. This method breaks Discord\'s Terms of Service, so your account could be limited or banned.</string>
+    <string name="discord_presence_risk_dialog_body">Connecting gives GFlow your Discord token. It stays encrypted on this device and is only sent to Discord. This method breaks Discord\'s Terms of Service, so your account could be limited or banned.</string>
     <string name="discord_presence_risk_accept">I understand, connect</string>
     <string name="discord_error_not_initialized">Discord Rich Presence has not initialized.</string>
     <string name="discord_error_enable_before_connect">Enable Discord Rich Presence before connecting an account.</string>
     <string name="discord_error_unavailable">Discord Rich Presence is unavailable in this build.</string>
-    <string name="discord_error_open_flow">Open Flow before connecting Discord.</string>
+    <string name="discord_error_open_flow">Open GFlow before connecting Discord.</string>
     <string name="discord_error_connection_in_progress">A Discord connection is already in progress.</string>
     <string name="discord_error_login_timeout">Discord sign-in timed out.</string>
     <string name="discord_error_login_cancelled">Discord connection was cancelled.</string>
@@ -4003,7 +4003,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Discord Gateway heartbeat was not acknowledged.</string>
     <string name="discord_error_heartbeat_failed">Discord Gateway heartbeat failed.</string>
     <string name="discord_account_fallback">Discord user</string>
-    <string name="discord_presence_playing_fallback">Playing in Flow</string>
+    <string name="discord_presence_playing_fallback">Playing in GFlow</string>
     <string name="discord_presence_by_creator">by %1$s</string>
     <!-- Android TV -->
     <string name="settings_item_interface_mode">Interface mode</string>
@@ -4017,7 +4017,7 @@
     <string name="interface_mode_tv_summary">Always use the remote-friendly television interface</string>
     <string name="tv_player_queue">Queue</string>
     <string name="tv_remote_guide_title">Remote &amp; keypad guide</string>
-    <string name="tv_remote_guide_subtitle">A quick reference for navigating Flow from the couch</string>
+    <string name="tv_remote_guide_subtitle">A quick reference for navigating GFlow from the couch</string>
     <string name="tv_guide_navigation_title">Navigation</string>
     <string name="tv_guide_search_title">Search &amp; browse</string>
     <string name="tv_guide_playback_title">Playback</string>
@@ -4053,9 +4053,9 @@
     <string name="tv_rail_playing_on_description">Playing on %1$s: %2$s</string>
     <!-- Home-screen widgets -->
     <string name="widget_now_playing_label">Now Playing</string>
-    <string name="widget_now_playing_description">Control the music that\'s playing in Flow</string>
+    <string name="widget_now_playing_description">Control the music that\'s playing in GFlow</string>
     <string name="widget_quick_actions_label">Quick actions</string>
-    <string name="widget_quick_actions_description">Search Flow and jump to downloads, history, or recognition</string>
+    <string name="widget_quick_actions_description">Search GFlow and jump to downloads, history, or recognition</string>
     <string name="widget_recognize_label">Recognize music</string>
     <string name="widget_recognize_description">Identify the song playing around you with one tap</string>
     <string name="widget_turntable_label">Turntable</string>
@@ -4117,7 +4117,7 @@
     <string name="widget_week_title">Last 7 days</string>
     <string name="widget_week_top_artist">Top artist this month</string>
     <string name="settings_widgets_title">Widgets</string>
-    <string name="settings_widgets_summary">Put Flow on your home screen</string>
+    <string name="settings_widgets_summary">Put GFlow on your home screen</string>
     <string name="settings_widgets_add_header">Add to home screen</string>
     <string name="settings_widgets_footer">Tap one to place it, or long-press your home screen.</string>
     <string name="settings_widgets_unsupported">Your launcher can\'t add widgets for apps. Long-press your home screen to add one.</string>
@@ -4134,7 +4134,7 @@
     <string name="ui_navigate">Navigate</string>
     <string name="ui_options">Options</string>
     <string name="ui_selected">Selected</string>
-    <string name="ui_flow_logo">Flow logo</string>
+    <string name="ui_flow_logo">GFlow logo</string>
     <string name="ui_list_view">List view</string>
     <string name="ui_grid_view">Grid view</string>
     <string name="ui_back">Back</string>
@@ -4157,7 +4157,7 @@
     <string name="ui_no_crash_logs">No crash logs</string>
     <string name="ui_copy_log">Copy Log</string>
     <string name="ui_clear_and_continue">Clear &amp; Continue</string>
-    <string name="crash_title">Flow closed unexpectedly</string>
+    <string name="crash_title">GFlow closed unexpectedly</string>
     <string name="crash_subtitle">This report stays on your device until you share it.</string>
     <string name="crash_summary_error">Error</string>
     <string name="crash_summary_message">Message</string>
@@ -4170,7 +4170,7 @@
     <string name="crash_report">Report</string>
     <string name="crash_continue">Continue</string>
     <string name="crash_report_copied">Full report copied. Paste it into the Logs field.</string>
-    <string name="ui_crashed_last_session">Flow crashed last session</string>
+    <string name="ui_crashed_last_session">GFlow crashed last session</string>
     <string name="ui_copy_log_description">Copy the log below and paste it into a GitHub issue so it can be fixed.</string>
     <string name="ui_search_settings">Search settings…</string>
     <string name="ui_custom_interest_title">Add Custom Interest</string>
@@ -4178,7 +4178,7 @@
     <string name="ui_custom_interest_hint">Custom interest (e.g. Jazz, Astrophysics)</string>
     <string name="ui_add_interest">Add interest</string>
     <string name="ui_version">Version %1$s</string>
-    <string name="update_download_prompt">A new version of Flow is available (%1$s). Download the latest APK?</string>
+    <string name="update_download_prompt">A new version of GFlow is available (%1$s). Download the latest APK?</string>
     <string name="ui_instrumental">I N S T R U M E N T A L</string>
     <string name="ui_playlist_empty">Playlist is empty</string>
     <plurals name="ui_downloading_videos">
@@ -4248,7 +4248,7 @@
     <string name="notification_downloading">Downloading: %1$s</string>
     <string name="notification_download_complete">Download complete</string>
     <string name="notification_download_failed">Download failed</string>
-    <string name="notification_channel_downloads_name">Flow Downloads</string>
+    <string name="notification_channel_downloads_name">GFlow Downloads</string>
     <!-- Download notification subtitle while paused; %1$s is the reason or a hint -->
     <string name="notification_download_paused">Paused — %1$s</string>
     <string name="notification_download_paused_hint">tap to resume</string>
@@ -4274,10 +4274,10 @@
     </plurals>
     <string name="notification_update_available">Update Available: %1$s</string>
     <string name="notification_tap_to_update">Tap to update to the latest version.</string>
-    <string name="update_downloading_notification">Downloading Flow %1$s</string>
-    <string name="update_ready_notification">Flow %1$s is ready</string>
+    <string name="update_downloading_notification">Downloading GFlow %1$s</string>
+    <string name="update_ready_notification">GFlow %1$s is ready</string>
     <string name="update_ready_notification_text">Verified. Tap to install.</string>
-    <string name="update_title">Flow %1$s is here</string>
+    <string name="update_title">GFlow %1$s is here</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Not now</string>
     <string name="update_skip_version">Skip this version</string>
@@ -4289,11 +4289,11 @@
     <string name="update_action_allow">Allow installs</string>
     <string name="update_action_install">Install update</string>
     <string name="update_action_installing">Installing</string>
-    <string name="update_permission_notice">Allow Flow to install updates. Android asks for this once.</string>
+    <string name="update_permission_notice">Allow GFlow to install updates. Android asks for this once.</string>
     <string name="update_failed_network">The download stopped. Check your connection and try again.</string>
     <string name="update_failed_storage">There is not enough space for the update.</string>
     <string name="update_failed_checksum">The file did not match the release, so it was deleted. Try again.</string>
-    <string name="update_failed_package">The file was not a Flow update, so it was deleted.</string>
+    <string name="update_failed_package">The file was not a GFlow update, so it was deleted.</string>
     <string name="update_failed_install">Android could not install the update. Try again.</string>
     <string name="notification_watch_later_reminder">Watch Later Reminder</string>
     <string name="notification_video_live">Video is live</string>
@@ -4315,7 +4315,7 @@
     <string name="notification_channel_reminders">Reminders</string>
     <string name="notification_channel_updates">App Updates</string>
     <string name="notification_channel_new_version">New versions</string>
-    <string name="notification_channel_new_version_description">Tells you when a new version of Flow is out</string>
+    <string name="notification_channel_new_version_description">Tells you when a new version of GFlow is out</string>
     <string name="notification_channel_imports">Data Import</string>
     <!-- Localization follow-up: errors and import screens (#738) -->
     <string name="error_no_internet_found">No internet connection found</string>
@@ -4371,7 +4371,7 @@
         <item quantity="other">%1$d files hidden</item>
     </plurals>
     <string name="local_manage">Manage</string>
-    <string name="local_partial_access_title">Flow can see only the videos you picked</string>
+    <string name="local_partial_access_title">GFlow can see only the videos you picked</string>
     <string name="local_partial_access_body">Allow access to all videos to see the rest.</string>
     <string name="local_open_settings">Open settings</string>
     <string name="local_permission_denied_body">Allow access to videos and music in the app settings to see them here.</string>
@@ -4432,7 +4432,7 @@
     <string name="downloads_sort_largest">Largest</string>
     <string name="downloads_sort_title">Title</string>
     <string name="downloads_sort_channel">Channel</string>
-    <string name="downloads_storage_used">%1$s in Flow</string>
+    <string name="downloads_storage_used">%1$s in GFlow</string>
     <string name="downloads_storage_free">%1$s free</string>
     <string name="downloads_storage_videos">Videos %1$s</string>
     <string name="downloads_storage_music">Music %1$s</string>
@@ -4491,9 +4491,9 @@
     <string name="download_failed_audio_length">Failed to get audio content length</string>
     <string name="download_workers_failed">One or more workers failed</string>
     <string name="download_block_failed">Block %1$s failed: %2$s</string>
-    <string name="import_migrate_description">Migrate your subscriptions and history from other platforms to Flow seamlessly.</string>
+    <string name="import_migrate_description">Migrate your subscriptions and history from other platforms to GFlow seamlessly.</string>
     <string name="import_backup_restore">Backup &amp; Restore</string>
-    <string name="import_manage_backups">Manage your Flow backups</string>
+    <string name="import_manage_backups">Manage your GFlow backups</string>
     <string name="import_external_services">External Services</string>
     <string name="import_other_youtube_clients">Import from other YouTube clients</string>
     <string name="imported_successfully">%1$s imported successfully</string>
@@ -4586,7 +4586,7 @@
     <string name="settings_about_summary">Version, licence and links</string>
     <string name="settings_theme_summary">Palette and light or dark style</string>
     <string name="settings_font_title">Font</string>
-    <string name="settings_font_summary">The typeface used across Flow</string>
+    <string name="settings_font_summary">The typeface used across GFlow</string>
     <string name="settings_keywords_font">typeface, text, letters, ttf, otf</string>
     <string name="font_system_default">System default</string>
     <string name="font_condensed">Condensed</string>
@@ -4696,7 +4696,7 @@
     <string name="translation_server_title">Translation server</string>
     <string name="settings_translation_server_summary">Not set</string>
     <string name="translation_server_value">%1$s · %2$s</string>
-    <string name="translation_server_dialog_body">Flow sends the text you translate to this server. Flow has no server of its own.</string>
+    <string name="translation_server_dialog_body">GFlow sends the text you translate to this server. GFlow has no server of its own.</string>
     <string name="translation_server_libretranslate">LibreTranslate</string>
     <string name="translation_server_lingva">Lingva</string>
     <string name="translation_server_url_hint">Server address</string>
@@ -4755,7 +4755,7 @@
     <string name="crossfade_chart_outgoing">Current song</string>
     <string name="crossfade_chart_incoming">Next song</string>
     <string name="crossfade_pause">Pause crossfade</string>
-    <string name="crossfade_pause_desc">Until Flow restarts</string>
+    <string name="crossfade_pause_desc">Until GFlow restarts</string>
     <string name="crossfade_resume">Resume crossfade</string>
     <string name="settings_quality_tab_video">Video</string>
     <string name="settings_quality_tab_shorts">Shorts</string>
@@ -4792,14 +4792,14 @@
     <string name="settings_section_sharing">Sharing</string>
     <string name="settings_section_links">Links</string>
     <string name="settings_section_channels">Channels</string>
-    <string name="content_settings_open_links_title">Open YouTube links in Flow</string>
+    <string name="content_settings_open_links_title">Open YouTube links in GFlow</string>
     <string name="content_settings_open_links_subtitle">Choose which links open here</string>
     <string name="content_settings_open_links_all">On for every YouTube address</string>
     <string name="content_settings_open_links_some">On for %1$d of %2$d addresses</string>
     <string name="content_settings_open_links_off">Off. Links open in another app</string>
     <string name="content_settings_open_links_system_asks">Android asks which app to use</string>
     <string name="content_settings_shared_links_title">Shared links</string>
-    <string name="content_settings_shared_links_subtitle">What a video shared to Flow does</string>
+    <string name="content_settings_shared_links_subtitle">What a video shared to GFlow does</string>
     <string name="content_settings_search_keyboard_title">Open keyboard on search</string>
     <string name="content_settings_search_keyboard_subtitle">Focus the search field as soon as search opens</string>
     <string name="content_settings_explore_start_title">Open Explore on</string>
@@ -4841,7 +4841,7 @@
     <string name="settings_backup_tab_auto">Automatic</string>
     <string name="settings_backup_full">Full backup</string>
     <string name="settings_backup_individual">Individual exports</string>
-    <string name="settings_backup_restore_flow">Restore from Flow</string>
+    <string name="settings_backup_restore_flow">Restore from GFlow</string>
     <string name="settings_backup_source_youtube">YouTube and Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -4863,7 +4863,7 @@
     <string name="settings_storage_access_summary">Also lets Local media list files saved by other apps</string>
     <string name="settings_storage_usage">%1$s free of %2$s</string>
     <string name="settings_location_default">Default</string>
-    <string name="settings_music_folder_label">Music / Flow</string>
+    <string name="settings_music_folder_label">Music / GFlow</string>
     <string name="settings_keywords_downloads">save offline, folder, storage, sd card</string>
     <string name="settings_keywords_cache">cache size, cache limit, media cache, storage, disk space</string>
     <string name="settings_section_notification_types">Notify me about</string>
@@ -4909,7 +4909,7 @@
     <string name="settings_changelog_all_releases">All releases on GitHub</string>
     <string name="settings_changelog_expand">Show changes</string>
     <string name="settings_changelog_collapse">Hide changes</string>
-    <string name="settings_creator_role">Creator and developer of Flow</string>
+    <string name="settings_creator_role">Creator and developer of GFlow</string>
     <string name="device_info_section_device">Device</string>
     <string name="device_info_section_system">System</string>
     <string name="device_info_section_display">Display</string>
@@ -4961,7 +4961,7 @@
     <string name="settings_custom_theme_start_from">Start from</string>
     <string name="settings_custom_theme_count">%1$d of %2$d themes</string>
     <string name="settings_custom_theme_empty">No custom themes yet</string>
-    <string name="settings_custom_theme_empty_body">Start from any palette, or import one made in Flow Desktop.</string>
+    <string name="settings_custom_theme_empty_body">Start from any palette, or import one made in GFlow Desktop.</string>
     <string name="settings_custom_theme_import_failed">No valid themes in that file</string>
     <string name="settings_custom_theme_limit">You can keep up to %1$d themes</string>
     <string name="settings_custom_theme_exported">Theme exported</string>
@@ -4994,9 +4994,9 @@
     <string name="settings_custom_theme_export_failed">The theme could not be saved</string>
     <!-- Your taste -->
     <string name="taste_title">Your taste</string>
-    <string name="taste_summary">How Flow sees you, and what shapes your feed</string>
+    <string name="taste_summary">How GFlow sees you, and what shapes your feed</string>
     <string name="taste_keywords">persona, profile, algorithm, recommendations, interests, brain, engine, control center</string>
-    <string name="taste_card_hint">See how Flow sees you</string>
+    <string name="taste_card_hint">See how GFlow sees you</string>
     <string name="taste_card_loading">Reading your profile</string>
     <string name="taste_shape_header">Taste shape</string>
     <string name="taste_shape_description">Your profile against what you watch at this time of day</string>
@@ -5040,17 +5040,17 @@
     <string name="taste_export_music">Export music profile</string>
     <string name="taste_import_music">Import music profile</string>
     <string name="taste_reset_music">Reset music profile</string>
-    <string name="taste_reset_video_body">Flow forgets what it learned from your videos and searches. History, likes, playlists and hidden items stay, and Home still uses them.</string>
+    <string name="taste_reset_video_body">GFlow forgets what it learned from your videos and searches. History, likes, playlists and hidden items stay, and Home still uses them.</string>
     <string name="taste_reset_music_title">Reset music profile?</string>
-    <string name="taste_reset_music_body">This clears what Flow learned from your music and starts again from zero. Your recap stays.</string>
+    <string name="taste_reset_music_body">This clears what GFlow learned from your music and starts again from zero. Your recap stays.</string>
     <string name="taste_trait_now">Now %1$s</string>
     <string name="taste_reset_done">Profile reset</string>
     <string name="diagnostics_engine_header">Engine details</string>
     <string name="diagnostics_engine_queries_none">None yet</string>
     <string name="taste_starter_searches">Starter searches</string>
-    <string name="taste_starter_searches_detail">%1$s. Used until Flow learns what you watch.</string>
+    <string name="taste_starter_searches_detail">%1$s. Used until GFlow learns what you watch.</string>
     <!-- Flow Recap -->
-    <string name="recap_title">Flow Recap</string>
+    <string name="recap_title">GFlow Recap</string>
     <string name="recap_summary">What you watched and listened to, month by month</string>
     <string name="recap_keywords">wrapped, stats, statistics, recap, year in review, watch time, listening time, most watched, top artists</string>
     <string name="recap_period_month">Month</string>
@@ -5059,7 +5059,7 @@
     <string name="recap_source_all">Everything</string>
     <string name="recap_source_video">Videos</string>
     <string name="recap_source_music">Music</string>
-    <string name="recap_total_time">Time in Flow</string>
+    <string name="recap_total_time">Time in GFlow</string>
     <string name="recap_delta_up">%1$s more than the time before</string>
     <string name="recap_delta_down">%1$s less than the time before</string>
     <string name="recap_delta_same">About the same as the time before</string>
@@ -5137,7 +5137,7 @@
         <item quantity="other">%d videos</item>
     </plurals>
     <string name="recap_empty_title">Your recap starts now</string>
-    <string name="recap_empty_body">Flow keeps these stats on this device only. Watch and listen for a while and they fill in.</string>
+    <string name="recap_empty_body">GFlow keeps these stats on this device only. Watch and listen for a while and they fill in.</string>
     <string name="recap_period_empty">Nothing recorded for this period</string>
     <string name="recap_insights_title">What stood out</string>
     <string name="recap_insight_night_owl">Night owl</string>
@@ -5159,7 +5159,7 @@
     <string name="recap_ready_body">See what you watched and listened to, and share it if you like</string>
     <string name="recap_ready_open">Open</string>
     <string name="recap_ready_dismiss">Not now</string>
-    <string name="recap_story_intro">Your %1$s in Flow</string>
+    <string name="recap_story_intro">Your %1$s in GFlow</string>
     <plurals name="recap_story_intro_body">
         <item quantity="one">Spread over %d day</item>
         <item quantity="other">Spread over %d days</item>
@@ -5182,12 +5182,12 @@
     <string name="recap_story_summary">Your %1$s, in one card</string>
     <string name="recap_story_share">Share</string>
     <string name="recap_story_share_title">Share your recap</string>
-    <string name="recap_story_share_text">My %1$s in Flow: %2$s</string>
+    <string name="recap_story_share_text">My %1$s in GFlow: %2$s</string>
     <string name="recap_story_close">Close</string>
     <string name="recap_story_next">Next</string>
     <string name="recap_story_previous">Previous</string>
     <string name="recap_story_page">Page %1$d of %2$d</string>
-    <string name="recap_story_made_with">Made with Flow</string>
+    <string name="recap_story_made_with">Made with GFlow</string>
     <string name="recap_story_pause">Pause</string>
     <string name="recap_story_play">Play</string>
     <string name="recap_summary_top_channel">Top channel</string>
@@ -5212,8 +5212,8 @@
         <item quantity="other">Imported %d playlists</item>
     </plurals>
     <string name="playlist_share_failed">Couldn\'t share the playlist</string>
-    <string name="playlist_import_not_a_playlist">This file isn\'t a Flow playlist</string>
-    <string name="playlist_import_too_new">This playlist needs a newer version of Flow</string>
+    <string name="playlist_import_not_a_playlist">This file isn\'t a GFlow playlist</string>
+    <string name="playlist_import_too_new">This playlist needs a newer version of GFlow</string>
     <string name="playlist_import_empty">This playlist has no videos to import</string>
     <string name="playlist_import_unreadable">Couldn\'t read this file</string>
     <plurals name="playlist_imported">
@@ -5400,20 +5400,28 @@
     <string name="youtube_account_summary">Sign in with Google for your own home feed, likes, library and history</string>
     <string name="youtube_account_keywords">google, sign in, login, account, youtube, subscriptions, personalize</string>
     <string name="youtube_account_sign_in">Sign in with Google</string>
-    <string name="youtube_account_sign_in_summary">Use your YouTube account in Flow</string>
+    <string name="youtube_account_sign_in_summary">Use your YouTube account in GFlow</string>
     <string name="youtube_account_signed_in">Signed in</string>
     <string name="youtube_account_personalize">Personalize with my account</string>
     <string name="youtube_account_personalize_summary">Home, search, related videos and music use your YouTube account, like the official app</string>
     <string name="youtube_account_refresh">Refresh account</string>
     <string name="youtube_account_sign_out">Sign out</string>
     <string name="youtube_account_sign_out_title">Sign out of YouTube?</string>
-    <string name="youtube_account_sign_out_body">Flow forgets this account and goes back to anonymous browsing. Your local history and recommendations stay on this device.</string>
-    <string name="youtube_account_footer">Sign-in happens on Google\'s own page. Flow keeps the session encrypted on this device only; it is never backed up or sent anywhere except YouTube.</string>
+    <string name="youtube_account_sign_out_body">GFlow forgets this account and goes back to anonymous browsing. Your local history and recommendations stay on this device.</string>
+    <string name="youtube_account_footer">Sign-in happens on Google\'s own page. GFlow keeps the session encrypted on this device only; it is never backed up or sent anywhere except YouTube.</string>
     <string name="youtube_account_signing_in">Finishing sign-in…</string>
     <string name="youtube_account_sign_in_done">Signed in as %1$s</string>
     <string name="youtube_account_sign_in_failed">Sign-in did not finish. Try again.</string>
     <string name="youtube_account_refresh_failed">Could not reach your account</string>
     <string name="youtube_account_close">Close sign-in</string>
+    <string name="youtube_account_sync_subscriptions">Sync subscriptions now</string>
+    <string name="youtube_account_sync_subscriptions_summary">Add the channels you follow on YouTube. Runs on sign-in and once a day</string>
+    <string name="youtube_account_syncing">Syncing…</string>
+    <string name="youtube_account_subscriptions_failed">Could not load your YouTube subscriptions</string>
+    <plurals name="youtube_account_subscriptions_synced">
+        <item quantity="one">Added %1$d channel (%2$d on YouTube)</item>
+        <item quantity="other">Added %1$d channels (%2$d on YouTube)</item>
+    </plurals>
     <string name="scrobbling_title">Scrobbling</string>
     <string name="scrobbling_summary">Send what you listen to Last.fm, Libre.fm or ListenBrainz</string>
     <string name="settings_keywords_scrobbling">scrobble scrobbling last.fm lastfm libre.fm librefm listenbrainz webhook web scrobbler</string>
@@ -5461,7 +5469,7 @@
     <string name="scrobbling_import">Import your top artists</string>
     <string name="scrobbling_import_summary">Adds your most played artists to your favourites</string>
     <string name="scrobbling_import_offer_title">Shape your music with %1$s?</string>
-    <string name="scrobbling_import_offer_body">Flow adds your 20 most played artists of the past year to your favourite artists. You can remove any of them later.</string>
+    <string name="scrobbling_import_offer_body">GFlow adds your 20 most played artists of the past year to your favourite artists. You can remove any of them later.</string>
     <string name="scrobbling_import_action">Import</string>
     <string name="scrobbling_import_later">Not now</string>
     <plurals name="scrobbling_import_done">
@@ -5496,11 +5504,11 @@
     <string name="settings_security_summary">App lock</string>
     <string name="settings_keywords_security">app lock, privacy, password, PIN, pattern, fingerprint, face, biometric, recent apps</string>
     <string name="app_lock_title">App lock</string>
-    <string name="app_lock_summary">Ask for your phone\'s unlock to open Flow</string>
+    <string name="app_lock_summary">Ask for your phone\'s unlock to open GFlow</string>
     <string name="app_lock_needs_screen_lock">Set a screen lock on your phone first</string>
-    <string name="app_lock_footer">Music, the media controls and picture-in-picture keep working while Flow is locked.</string>
+    <string name="app_lock_footer">Music, the media controls and picture-in-picture keep working while GFlow is locked.</string>
     <string name="app_lock_after_title">Lock after</string>
-    <string name="app_lock_after_description">How long Flow can be off the screen before it asks again</string>
+    <string name="app_lock_after_description">How long GFlow can be off the screen before it asks again</string>
     <string name="app_lock_after_immediately">Immediately</string>
     <plurals name="app_lock_after_minutes">
         <item quantity="one">After %1$d minute</item>
@@ -5509,8 +5517,8 @@
     <string name="app_lock_hide_in_recents_title">Hide in recent apps</string>
     <string name="app_lock_hide_in_recents_summary">Shows a blank preview in recent apps</string>
     <string name="app_lock_hide_in_recents_summary_secure">Shows a blank preview in recent apps and blocks screenshots</string>
-    <string name="app_lock_prompt_title">Unlock Flow</string>
-    <string name="app_lock_screen_title">Flow is locked</string>
+    <string name="app_lock_prompt_title">Unlock GFlow</string>
+    <string name="app_lock_screen_title">GFlow is locked</string>
     <string name="app_lock_screen_body">Use your fingerprint, face or screen lock to open it</string>
     <string name="app_lock_unlock">Unlock</string>
     <string name="ai_list_title">AI content</string>
@@ -5542,18 +5550,18 @@
     <string name="ai_lists_status_count">%1$s channels and %2$s artists, updated %3$s</string>
     <string name="ai_lists_status_count_now">%1$s channels and %2$s artists, updated just now</string>
     <string name="ai_music_attribution_soul_title">Music list by Soul Over AI</string>
-    <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by Flow</string>
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by GFlow</string>
     <string name="ai_music_attribution_blocker_title">Music list by Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_list_source_title">List source</string>
-    <string name="ai_list_source_default">Flow</string>
-    <string name="ai_list_source_dialog_body">Use another server that publishes the list, such as one you host. Leave the URL empty to use Flow\'s.</string>
+    <string name="ai_list_source_default">GFlow</string>
+    <string name="ai_list_source_dialog_body">Use another server that publishes the list, such as one you host. Leave the URL empty to use GFlow\'s.</string>
     <string name="ai_list_source_url_hint">Server URL</string>
     <string name="ai_list_source_url_placeholder" translatable="false">https://</string>
     <string name="ai_list_source_key_hint">Public key (optional)</string>
     <string name="ai_list_source_key_help">Only needed when the server signs the list with its own key</string>
     <string name="ai_list_source_invalid">Enter an https URL and, if given, a valid Ed25519 public key</string>
-    <string name="ai_list_source_reset">Use Flow\'s</string>
+    <string name="ai_list_source_reset">Use GFlow\'s</string>
     <string name="ai_hidden_title">Hidden for you</string>
     <string name="ai_hidden_summary">How many AI channels and artists were hidden</string>
     <string name="ai_hidden_none">Nothing hidden yet</string>

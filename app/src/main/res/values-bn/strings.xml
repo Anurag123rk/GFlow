@@ -51,7 +51,7 @@
     <string name="copy_logs">লগ কপি করুন</string>
     <string name="logs_copied">লগ কপি হয়েছে</string>
     <string name="logs_copy_failed">লগ কপি করা সম্ভব হয়নি</string>
-    <string name="channel_error_log_clip_label">Flow চ্যানেলের ত্রুটি লগ</string>
+    <string name="channel_error_log_clip_label">GFlow চ্যানেলের ত্রুটি লগ</string>
     <string name="shorts">শর্টস</string>
     <string name="failed_to_load_channel">চ্যানেল লোড করা সম্ভব হয়নি</string>
     <string name="subscribers">সাবস্ক্রাইবার</string>
@@ -74,7 +74,7 @@
     <string name="local_media_empty_title">কোনো %1$s পাওয়া যায়নি</string>
     <string name="local_media_empty_body">এই ডিভাইসে সংরক্ষিত ভিডিও ও গান এখানে দেখা যাবে।</string>
     <string name="local_media_permission_title">অনুমতি প্রয়োজন</string>
-    <string name="local_media_permission_body">Flow যেন আপনার ডিভাইসে থাকা ভিডিও ও গান খুঁজে বের করে চালাতে পারে, সে জন্য মিডিয়া অ্যাক্সেসের অনুমতি দিন।</string>
+    <string name="local_media_permission_body">GFlow যেন আপনার ডিভাইসে থাকা ভিডিও ও গান খুঁজে বের করে চালাতে পারে, সে জন্য মিডিয়া অ্যাক্সেসের অনুমতি দিন।</string>
     <string name="local_media_grant">অনুমতি দিন</string>
     <string name="library_settings_data_header"><![CDATA[সেটিংস ও ডেটা]]></string>
     <string name="library_manage_data_label">ডেটা ম্যানেজ করুন</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="subscriptions_search_placeholder">Pesquisar Inscrições...</string>
     <string name="top_bar_subscriptions_title">Inscrições</string>
     <string name="view_all_button_label">Todos</string>
@@ -143,7 +143,7 @@
     <string name="new_update_available">Nova atualização disponível</string>
     <string name="update_available_template">%1$s já está disponível</string>
     <string name="release_notes">NOTAS DE LANÇAMENTO</string>
-    <string name="update_flow">Atualizar Flow</string>
+    <string name="update_flow">Atualizar GFlow</string>
     <string name="maybe_later">Talvez mais tarde</string>
     <string name="nav_home">Início</string>
     <string name="nav_music">Música</string>
@@ -237,7 +237,7 @@
     <string name="settings_header_about">Sobre</string>
     <string name="settings_header_notifications">Notificações</string>
     <string name="settings_item_notifications">Preferências de notificação</string>
-    <string name="settings_item_notifications_subtitle">Controlo quais notificações o Flow pode enviar</string>
+    <string name="settings_item_notifications_subtitle">Controlo quais notificações o GFlow pode enviar</string>
     <string name="notif_settings_title">Preferências de notificação</string>
     <string name="notif_type_new_videos">Novos vídeos</string>
     <string name="notif_type_new_videos_subtitle">Receba notificações quando os canais inscritos publicarem novos vídeos</string>
@@ -245,7 +245,7 @@
     <string name="notif_type_downloads_subtitle">Alertas de progresso, conclusão e falha</string>
     <string name="notif_type_reminders">Lembretes de tempo de ecrã</string>
     <string name="notif_type_updates">Atualizações da App</string>
-    <string name="notif_type_updates_subtitle">Receba notificações quando uma nova versão do Flow estiver disponível</string>
+    <string name="notif_type_updates_subtitle">Receba notificações quando uma nova versão do GFlow estiver disponível</string>
     <string name="notif_type_general">Notificações gerais</string>
     <string name="notif_type_general_subtitle">Alertas e anúncios diversos da app</string>
     <string name="notif_system_settings">Configurações de notificação do sistema</string>
@@ -253,7 +253,7 @@
     <string name="notif_check_interval">Novo intervalo de verificação por vídeo</string>
     <string name="notif_check_interval_subtitle_template">Verifique cada %s</string>
     <string name="notif_check_interval_dialog_title">Intervalo de verificação</string>
-    <string name="notif_check_interval_dialog_body">Com que frequência o Flow verifica se há novos vídeos nos canais em que está inscrito.</string>
+    <string name="notif_check_interval_dialog_body">Com que frequência o GFlow verifica se há novos vídeos nos canais em que está inscrito.</string>
     <string name="notif_interval_15m">15 minutos</string>
     <string name="notif_interval_30m">30 minutos</string>
     <string name="notif_interval_1h">1 hora</string>
@@ -282,7 +282,7 @@
     <string name="local_media_empty_title">Nenhum %1$s encontrado</string>
     <string name="local_media_empty_body">Vídeos e músicas armazenados neste dispositivos aparecerão aqui.</string>
     <string name="local_media_permission_title">Permissão necessária</string>
-    <string name="local_media_permission_body">Permita acesso às suas mídias para que Flow possa encontrar e repoduzir vídeos e músicas locais.</string>
+    <string name="local_media_permission_body">Permita acesso às suas mídias para que GFlow possa encontrar e repoduzir vídeos e músicas locais.</string>
     <string name="local_media_grant">Garantir acesso</string>
     <string name="search_watch_history">Pesquisar histórico de exibição</string>
     <string name="history_filter_all_years">Todos os anos</string>
@@ -401,7 +401,7 @@
     <string name="live_chat_hide">Esconder chat</string>
     <string name="live_chat_jump_to_latest">Pular para última mensagem do chat</string>
     <string name="filter_oldest">Mais antigo</string>
-    <string name="widget_quick_actions_description">Pesquise no Flow e pule para downloads, histórico ou reconhecimento</string>
+    <string name="widget_quick_actions_description">Pesquise no GFlow e pule para downloads, histórico ou reconhecimento</string>
     <string name="subscriptions_sort_label">Classificar canais</string>
     <string name="comment_hearted_by_creator">Amado pelo criador</string>
     <string name="verified">Verificado</string>
@@ -443,7 +443,7 @@
     <string name="transcript_no_matches">Nenhuma linha corresponde à sua pesquisa</string>
     <string name="channel_links">Links</string>
     <string name="playlist">Playlist</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="player_time_separator">/</string>
     <string name="you">Você</string>
     <string name="play_all">Reproduzir tudo</string>
@@ -511,7 +511,7 @@
     <string name="content_settings_channel_group_badge_title">Mostrar grupo nos avatares do canal</string>
     <string name="content_settings_channel_group_badge_subtitle">Rotular avatares com o seu grupo de assinaturas</string>
     <string name="subscriptions_failed_channels_body">Os vídeos mais recentes estão em falta neste feed: %1$s</string>
-    <string name="channel_error_log_clip_label">Registo de erros do canal Flow</string>
+    <string name="channel_error_log_clip_label">Registo de erros do canal GFlow</string>
     <string name="music_player_tab_up_next">A seguir</string>
     <string name="music_player_tab_lyrics">Letra da música</string>
     <string name="music_player_lyrics_full_screen">Letras em ecrã inteiro</string>
@@ -540,8 +540,8 @@
     <string name="lyrics_source_local_file">Arquivo de letras</string>
     <string name="lyrics_source_embedded">Letras incorporadas</string>
     <string name="check_out_short_template">Espreitem esta curta: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow não consegue abrir este tipo de ligação</string>
-    <string name="music_service_disabled">A música não pode tocar. O serviço de música do Flow está desativado neste dispositivo.</string>
+    <string name="link_not_supported">GFlow não consegue abrir este tipo de ligação</string>
+    <string name="music_service_disabled">A música não pode tocar. O serviço de música do GFlow está desativado neste dispositivo.</string>
     <string name="watch_later_unsave">Cancelar guardar assistir mais tarde</string>
     <string name="quick_action_watched">Assistido</string>
     <string name="quick_action_go_to">Vá para</string>
@@ -617,7 +617,7 @@
     <string name="metadata_separator">·</string>
     <string name="list_separator_dot">" \" · \" "</string>
     <string name="downloads_recover_title">Encontre os downloads de uma instalação anterior</string>
-    <string name="downloads_recover_body">Flow guarda os downloads em Download/Flow e Music/Flow. Para listar os ficheiros de uma instalação anterior guardada aí, permita o acesso a vídeos e áudio.</string>
+    <string name="downloads_recover_body">GFlow guarda os downloads em Download/Flow e Music/Flow. Para listar os ficheiros de uma instalação anterior guardada aí, permita o acesso a vídeos e áudio.</string>
     <string name="downloads_recover_allow">Permitir o acesso</string>
     <string name="downloads_recover_dismiss">Agora não</string>
     <plurals name="downloads_recovered_count">
@@ -722,10 +722,10 @@
     <string name="dismiss">Dispensar</string>
     <string name="peace_and_quiet">Paz e sossego</string>
     <string name="notifications_empty_body">Estão todos atualizados! Novas atualizações das suas assinaturas aparecerão aqui.</string>
-    <string name="settings_flow_engine_header">Motor Flow</string>
-    <string name="settings_reset_brain_title">Repor a personalidade Flow?</string>
-    <string name="settings_reset_brain_body">Isto apaga o seu perfil Flow Brain.\n\n• Os tópicos aprendidos são esquecidos.\n• Redefinição dos traços de personalidade.\n• As recomendações voltam ao padrão.\n\nIsto não pode ser desfeito.</string>
-    <string name="deep_flow_mode_title">Modo Flow Profundo</string>
+    <string name="settings_flow_engine_header">Motor GFlow</string>
+    <string name="settings_reset_brain_title">Repor a personalidade GFlow?</string>
+    <string name="settings_reset_brain_body">Isto apaga o seu perfil GFlow Brain.\n\n• Os tópicos aprendidos são esquecidos.\n• Redefinição dos traços de personalidade.\n• As recomendações voltam ao padrão.\n\nIsto não pode ser desfeito.</string>
+    <string name="deep_flow_mode_title">Modo GFlow Profundo</string>
     <string name="deep_flow_mode_subtitle">Pause a aprendizagem enquanto navega</string>
     <string name="deep_flow_learning_paused">APRENDIZAGEM PAUSADA</string>
     <string name="deep_flow_expires_in">Expira em %s</string>
@@ -733,18 +733,18 @@
     <string name="deep_flow_expire_duration_subtitle">A aprendizagem é retomada automaticamente após %s</string>
     <string name="deep_flow_save_history_title">Guarde para assistir ao histórico</string>
     <string name="deep_flow_save_history_subtitle">Mantenha o histórico de visualização sem recomendações de ensino</string>
-    <string name="deep_flow_scrobble_title">Scrobble durante o Deep Flow</string>
-    <string name="taste_learning_paused">Deep Flow está ativado, a aprendizagem está em pausa</string>
+    <string name="deep_flow_scrobble_title">Scrobble durante o Deep GFlow</string>
+    <string name="taste_learning_paused">Deep GFlow está ativado, a aprendizagem está em pausa</string>
     <string name="deep_flow_scrobble_subtitle">Continue a enviar escutas para Last.fm, Libre.fm e ListenBrainz</string>
     <string name="deep_flow_on_search_title">Mostrar na pesquisa</string>
-    <string name="deep_flow_on_search_subtitle">Uma mudança Deep Flow acima das pesquisas recentes</string>
-    <string name="deep_flow_long_press_hint">Pressione longamente o logótipo ou o nome Flow em Home para alternar Deep Flow</string>
+    <string name="deep_flow_on_search_subtitle">Uma mudança Deep GFlow acima das pesquisas recentes</string>
+    <string name="deep_flow_long_press_hint">Pressione longamente o logótipo ou o nome GFlow em Home para alternar Deep GFlow</string>
     <string name="deep_flow_dialog_title">Duração da pausa</string>
     <string name="deep_flow_dialog_body">Por quanto tempo deve a aprendizagem permanecer pausada?</string>
-    <string name="deep_flow_enabled_message">Profundo Flow ativado</string>
-    <string name="deep_flow_disabled_message">Profundo Flow desativado</string>
-    <string name="deep_flow_expired_message">O temporizador profundo Flow terminou</string>
-    <string name="deep_flow_active_until_disabled">Deep Flow permanece ativo até que o desligue</string>
+    <string name="deep_flow_enabled_message">Profundo GFlow ativado</string>
+    <string name="deep_flow_disabled_message">Profundo GFlow desativado</string>
+    <string name="deep_flow_expired_message">O temporizador profundo GFlow terminou</string>
+    <string name="deep_flow_active_until_disabled">Deep GFlow permanece ativo até que o desligue</string>
     <string name="deep_flow_duration_never">Nunca</string>
     <string name="deep_flow_duration_1h">1 hora</string>
     <string name="deep_flow_duration_2h">2 horas</string>
@@ -764,9 +764,9 @@
     <string name="notif_type_reminders_subtitle">Lembretes de hora de dormir e intervalo do Time Management</string>
     <string name="notif_check_interval_section_header">Programação de verificação de feeds</string>
     <string name="notif_master_toggle">Ativar notificações</string>
-    <string name="notif_master_toggle_subtitle">Deixe o Flow verificar se há novos vídeos em segundo plano</string>
+    <string name="notif_master_toggle_subtitle">Deixe o GFlow verificar se há novos vídeos em segundo plano</string>
     <string name="notif_background_restricted_title">As verificações de antecedentes são restritas</string>
-    <string name="notif_background_restricted_subtitle">Android bloqueia as verificações enquanto Flow está fechado. Toque para permitir atividades em segundo plano.</string>
+    <string name="notif_background_restricted_subtitle">Android bloqueia as verificações enquanto GFlow está fechado. Toque para permitir atividades em segundo plano.</string>
     <string name="notif_check_interval_disabled">As verificações de notificação em segundo plano estão desativadas</string>
     <string name="notif_check_interval_off_new_videos">Desativado enquanto novos vídeos estão desativados</string>
     <string name="notif_interval_3h">3 horas</string>
@@ -801,17 +801,17 @@
     <string name="settings_item_export_data_subtitle">Faça cópias de segurança dos seus dados</string>
     <string name="settings_item_import_data">Importar dados</string>
     <string name="settings_item_import_data_subtitle">Restaure a partir do backup ou importe de outras aplicações</string>
-    <string name="settings_item_about_flow">Sobre Flow</string>
+    <string name="settings_item_about_flow">Sobre GFlow</string>
     <string name="settings_item_about_flow_subtitle">Versão, Licença, Colaboradores</string>
     <string name="settings_item_support">Apoio e Donativos</string>
-    <string name="settings_item_support_subtitle">Ajude a apoiar o desenvolvimento do Flow</string>
+    <string name="settings_item_support_subtitle">Ajude a apoiar o desenvolvimento do GFlow</string>
     <string name="settings_region_dialog_title">Selecione a região</string>
     <string name="settings_language_dialog_title">Selecione o idioma da aplicação</string>
     <string name="settings_language_system_default">Padrão do sistema</string>
     <string name="settings_export_success">Dados exportados com sucesso</string>
     <string name="settings_export_failed">Falha na exportação: %1$s</string>
     <string name="appearance_title">Aspeto</string>
-    <string name="appearance_subtitle">Personalize a sua experiência Flow</string>
+    <string name="appearance_subtitle">Personalize a sua experiência GFlow</string>
     <string name="appearance_current_theme">TEMA ATUAL</string>
     <string name="appearance_category_all">Tudo</string>
     <string name="appearance_category_light">Luz</string>
@@ -883,11 +883,11 @@
     <string name="appearance_system_light_theme">Tema do modo claro</string>
     <string name="appearance_system_dark_theme">Tema do modo escuro</string>
     <string name="app_icon_picker_subtitle">Escolha um estilo de ícone do iniciador. A alteração entra em vigor imediatamente e o iniciador será atualizado brevemente.</string>
-    <string name="app_icon_picker_warning">Alterar o ícone pode remover Flow do ecrã inicial por um momento. Adicione-o novamente a partir da gaveta de aplicações, se necessário.</string>
+    <string name="app_icon_picker_warning">Alterar o ícone pode remover GFlow do ecrã inicial por um momento. Adicione-o novamente a partir da gaveta de aplicações, se necessário.</string>
     <string name="app_icon_apply_toast">Ícone atualizado - o seu iniciador será atualizado</string>
-    <string name="icon_name_flow_red">Flow Vermelho</string>
-    <string name="icon_name_flow_light">Luz Flow</string>
-    <string name="icon_name_flow_play">Flow Reproduzir</string>
+    <string name="icon_name_flow_red">GFlow Vermelho</string>
+    <string name="icon_name_flow_light">Luz GFlow</string>
+    <string name="icon_name_flow_play">GFlow Reproduzir</string>
     <string name="icon_name_amoled">AMOLED Escuro</string>
     <string name="icon_name_monochrome">Monocromático</string>
     <string name="icon_name_ghost">Fantasma</string>
@@ -1040,8 +1040,8 @@
     <string name="theme_desc_sky_blue">Uma paleta leve e arejada com azuis de céu aberto.</string>
     <string name="theme_name_cream_paper">Papel Creme</string>
     <string name="theme_desc_cream_paper">Tons de papel quentes para uma leitura aconchegante durante o dia.</string>
-    <string name="theme_name_classic_dark">Flow Padrão</string>
-    <string name="theme_desc_classic_dark">A paleta Flow original com detalhes em vermelho YouTube.</string>
+    <string name="theme_name_classic_dark">GFlow Padrão</string>
+    <string name="theme_desc_classic_dark">A paleta GFlow original com detalhes em vermelho YouTube.</string>
     <string name="theme_name_true_black">Verdadeiro Preto</string>
     <string name="theme_desc_true_black">OLED puro</string>
     <string name="theme_name_monochrome">Monocromático</string>
@@ -1157,9 +1157,9 @@
     <string name="content_settings_home_subscriptions_subtitle">Misture vídeos de canais que segue na página inicial</string>
     <string name="settings_section_watch_history">Assistir histórico</string>
     <string name="pause_watch_history_title">Pausar histórico de exibição</string>
-    <string name="pause_watch_history_subtitle">Pare de guardar o que assiste. Deep Flow também pausa a aprendizagem</string>
+    <string name="pause_watch_history_subtitle">Pare de guardar o que assiste. Deep GFlow também pausa a aprendizagem</string>
     <string name="content_settings_show_app_logo_title">Mostrar ícone do logótipo da aplicação</string>
-    <string name="content_settings_show_app_logo_subtitle">Mostrar o logótipo Flow na barra superior da página inicial</string>
+    <string name="content_settings_show_app_logo_subtitle">Mostrar o logótipo GFlow na barra superior da página inicial</string>
     <string name="content_settings_header_shorts">Shorts</string>
     <string name="content_settings_shorts_content_title">Mostrar Shorts</string>
     <string name="content_settings_shorts_content_subtitle">Esconda Shorts em todos os lugares. O Shorts guardado e o histórico são mantidos.</string>
@@ -1213,7 +1213,7 @@
     <string name="content_settings_subs_collaborations_title">Colaborações</string>
     <string name="content_settings_subs_collaborations_subtitle">Vídeos feitos com canais que segue</string>
     <string name="content_settings_nav_order_title">Ordem de guias e padrão</string>
-    <string name="content_settings_nav_order_subtitle">Arraste para reordenar. Escolha o separador em que Flow abre.</string>
+    <string name="content_settings_nav_order_subtitle">Arraste para reordenar. Escolha o separador em que GFlow abre.</string>
     <string name="settings_subs_shorts_shelf_title">Prateleira de calções de assinaturas</string>
     <string name="settings_subs_shorts_shelf_subtitle">Mostrar uma estante Shorts no feed de subscrições</string>
     <string name="settings_home_shorts_shelf_title">Prateleira de calções da tela inicial</string>
@@ -1278,8 +1278,8 @@
     <string name="player_settings_background_play">Reprodução em segundo plano</string>
     <string name="pip_listen_in_background">Ouça em segundo plano</string>
     <string name="player_settings_background_play_subtitle">Continue a jogar quando a aplicação estiver em segundo plano</string>
-    <string name="player_settings_keep_playing_after_swipe">Continuar a jogar depois de fechar Flow</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">A reprodução continua quando desliza Flow para fora das aplicações recentes</string>
+    <string name="player_settings_keep_playing_after_swipe">Continuar a jogar depois de fechar GFlow</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">A reprodução continua quando desliza GFlow para fora das aplicações recentes</string>
     <string name="player_settings_shorts_background_play">Shorts Reprodução em segundo plano</string>
     <string name="player_settings_shorts_background_play_subtitle">Continue a jogar Shorts quando a aplicação estiver em segundo plano</string>
     <string name="player_settings_shorts_pip">Imagem em imagem Shorts</string>
@@ -1422,14 +1422,14 @@
     <string name="player_settings_audio_original_desc">Utiliza a faixa de áudio nativa do vídeo</string>
     <string name="player_settings_subtitle_language">Idioma de legenda preferido</string>
     <string name="player_settings_subtitle_language_dialog_title">Idioma da legenda</string>
-    <string name="player_settings_subtitle_language_dialog_body">As legendas abrem neste idioma quando disponíveis. Caso contrário, Flow traduz uma faixa existente.</string>
+    <string name="player_settings_subtitle_language_dialog_body">As legendas abrem neste idioma quando disponíveis. Caso contrário, GFlow traduz uma faixa existente.</string>
     <string name="player_settings_subtitle_language_none">Sem preferência</string>
     <string name="player_settings_subtitle_language_none_desc">Utilize a primeira faixa de legendas que o vídeo oferece</string>
     <string name="player_settings_auto_enable_subtitles">Ativar legendas automaticamente</string>
     <string name="player_settings_auto_enable_subtitles_subtitle">Ative as legendas no seu idioma preferido</string>
     <string name="player_settings_video_codec">Codec de vídeo padrão</string>
     <string name="player_settings_video_codec_dialog_title">Codec de vídeo padrão</string>
-    <string name="player_settings_video_codec_dialog_body">O codec Flow é selecionado em primeiro lugar. Pode ainda escolher qualquer codec no menu de qualidade. O H. 264 funciona melhor na maioria dos dispositivos. AV1 e VP9 utilizam menos dados, mas necessitam de mais energia.</string>
+    <string name="player_settings_video_codec_dialog_body">O codec GFlow é selecionado em primeiro lugar. Pode ainda escolher qualquer codec no menu de qualidade. O H. 264 funciona melhor na maioria dos dispositivos. AV1 e VP9 utilizam menos dados, mas necessitam de mais energia.</string>
     <string name="player_settings_video_codec_auto_desc">Deixe a aplicação escolher (prefere H. 264)</string>
     <string name="player_settings_video_codec_fallback">Codec substituto</string>
     <string name="player_settings_video_codec_fallback_auto">Automático</string>
@@ -1525,7 +1525,7 @@
     <string name="cache_videos_size_title">Tamanho da cache de vídeo</string>
     <string name="cache_songs_size_title">Tamanho da cache de músicas</string>
     <string name="cache_artwork_size_title">Tamanho da cache de arte</string>
-    <string name="cache_size_applies_on_restart">Aplica-se na próxima vez que o Flow for iniciado.</string>
+    <string name="cache_size_applies_on_restart">Aplica-se na próxima vez que o GFlow for iniciado.</string>
     <string name="btn_back">Costas</string>
     <string name="back">Costas</string>
     <string name="btn_close">Perto</string>
@@ -1593,7 +1593,7 @@
     <string name="delete_selected">Apagar selecionado</string>
     <string name="time_management_title">Gestão de tempo</string>
     <string name="time_management_subtitle">Acompanhe e controle o seu tempo de ecrã</string>
-    <string name="stats_disclaimer">Com base no seu histórico de exibição em Flow. O uso real pode ser diferente.</string>
+    <string name="stats_disclaimer">Com base no seu histórico de exibição em GFlow. O uso real pode ser diferente.</string>
     <string name="tools_to_manage_time">Ferramentas para gerir o seu tempo</string>
     <string name="remind_bedtime">Lembra-me quando for hora de dormir</string>
     <string name="start_time">Hora de início</string>
@@ -1696,12 +1696,12 @@
         <item quantity="other">%1$d dias</item>
     </plurals>
     <string name="import_data_title">Importar dados</string>
-    <string name="import_flow_backup_success">Backup Flow importado com sucesso</string>
-    <string name="import_flow_backup_failed_template">Falha ao importar o backup Flow: %1$s</string>
+    <string name="import_flow_backup_success">Backup GFlow importado com sucesso</string>
+    <string name="import_flow_backup_failed_template">Falha ao importar o backup GFlow: %1$s</string>
     <string name="import_newpipe_failed_template">Falha ao importar o backup do NewPipe: %1$s</string>
     <string name="import_youtube_failed_template">Falha ao importar o backup YouTube: %1$s</string>
-    <string name="import_flow_backup_item_title">Importar backup Flow</string>
-    <string name="import_flow_backup_desc">Restaure o seu histórico, definições e assinaturas a partir de um ficheiro de cópia de segurança Flow.</string>
+    <string name="import_flow_backup_item_title">Importar backup GFlow</string>
+    <string name="import_flow_backup_desc">Restaure o seu histórico, definições e assinaturas a partir de um ficheiro de cópia de segurança GFlow.</string>
     <string name="import_from_newpipe">Importar do NewPipe</string>
     <string name="import_from_newpipe_desc">Importe assinaturas de um ficheiro de exportação NewPipe (JSON).</string>
     <string name="import_from_libretube">Importar do LibreTube</string>
@@ -1834,9 +1834,9 @@
     <string name="location_preset_header">Locais predefinidos</string>
     <string name="location_custom_header">Localização personalizada</string>
     <string name="location_downloads_label">Downloads/Flow</string>
-    <string name="location_movies_label">Filmes / Flow</string>
+    <string name="location_movies_label">Filmes / GFlow</string>
     <string name="location_internal_app_label">Armazenamento interno de aplicações</string>
-    <string name="location_internal_app_desc">Privado para Flow. Removido se desinstalar.</string>
+    <string name="location_internal_app_desc">Privado para GFlow. Removido se desinstalar.</string>
     <string name="location_custom_saf_label">Navegar…</string>
     <string name="location_custom_saf_desc">Escolha qualquer pasta utilizando o seletor de ficheiros do sistema</string>
     <string name="download_location_not_writable">Não é possível guardar lá. Utilizando %1$s</string>
@@ -1854,15 +1854,15 @@
         <item quantity="other">Tópicos %1$d</item>
     </plurals>
     <string name="support_donations_title">Apoio e Donativos</string>
-    <string name="support_flow_dev_title">Suporte ao desenvolvimento Flow</string>
-    <string name="support_flow_dev_desc">Se Flow for útil para si, pode apoiá-lo em Open Collective, Patreon ou com encriptação abaixo. Obrigado!</string>
-    <string name="support_flow_open_collective">Suporte Flow em Open Collective</string>
-    <string name="support_flow_patreon">Suporte Flow em Patreon</string>
+    <string name="support_flow_dev_title">Suporte ao desenvolvimento GFlow</string>
+    <string name="support_flow_dev_desc">Se GFlow for útil para si, pode apoiá-lo em Open Collective, Patreon ou com encriptação abaixo. Obrigado!</string>
+    <string name="support_flow_open_collective">Suporte GFlow em Open Collective</string>
+    <string name="support_flow_patreon">Suporte GFlow em Patreon</string>
     <string name="thank_you_support_message">Obrigado pelo seu apoio! ❤️</string>
     <string name="address_copied_toast">Endereço copiado para a área de transferência</string>
     <string name="donation_address_clip_label">Endereço de doação</string>
-    <string name="donation_prompt_title">Gosta de Flow?</string>
-    <string name="donation_prompt_message">Flow é gratuito, de código aberto e sem anúncios. Se ganhou um lugar no seu telefone, um pouco de apoio mantém-no a funcionar.</string>
+    <string name="donation_prompt_title">Gosta de GFlow?</string>
+    <string name="donation_prompt_message">GFlow é gratuito, de código aberto e sem anúncios. Se ganhou um lugar no seu telefone, um pouco de apoio mantém-no a funcionar.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">Apoiar o desenvolvimento</string>
     <string name="donation_prompt_later">Talvez mais tarde</string>
@@ -1881,7 +1881,7 @@
     <string name="about_notices_summary">Listas de palavras e códigos de outros projetos</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Registo de alterações</string>
-    <string name="whats_new_in_flow">O que há de novo em Flow</string>
+    <string name="whats_new_in_flow">O que há de novo em GFlow</string>
     <string name="about_device_info">Informações do dispositivo</string>
     <string name="gnu_license_full_title">Licença Pública Geral GNU</string>
     <string name="loading_ellipsis">Carregando...</string>
@@ -1937,7 +1937,7 @@
     </plurals>
     <string name="remove_selected_playlist_text">Serão removidos desta playlist.</string>
     <string name="remove_selected_watch_later_text">Serão removidos do Watch posteriormente.</string>
-    <string name="welcome_to_flow">Bem-vindo ao Flow</string>
+    <string name="welcome_to_flow">Bem-vindo ao GFlow</string>
     <string name="onboarding_subtitle">Diga-nos no que está interessado</string>
     <string name="onboarding_instructions">Selecione pelo menos três tópicos para personalizar a sua experiência</string>
     <string name="onboarding_interests_title">O que gosta?</string>
@@ -1978,7 +1978,7 @@
     <string name="onboarding_step_interests">Interesses</string>
     <string name="onboarding_step_channels">Canais</string>
     <string name="onboarding_step_import">Importação</string>
-    <string name="onboarding_import_source_flow">Backup Flow</string>
+    <string name="onboarding_import_source_flow">Backup GFlow</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Tudo aqui é opcional. As configurações têm as mesmas importações.</string>
     <string name="onboarding_import_done">Importado</string>
@@ -2004,7 +2004,7 @@
         <item quantity="many">Escolha mais %d</item>
         <item quantity="other">Escolha mais %d</item>
     </plurals>
-    <string name="onboarding_welcome_title">Faça do Flow o seu</string>
+    <string name="onboarding_welcome_title">Faça do GFlow o seu</string>
     <string name="onboarding_welcome_subtitle">Vídeos e músicas sobre o que adora. A configuração demora um minuto.</string>
     <string name="onboarding_alerts_title">Nunca perca um upload</string>
     <string name="onboarding_alerts_subtitle">Fique atento quando os seus canais publicam.</string>
@@ -2045,7 +2045,7 @@
     <string name="category_creative">Criativo</string>
     <string name="category_science_nature">Ciência e Natureza</string>
     <string name="category_news_current_events">Notícias e eventos atuais</string>
-    <string name="flow_control_center">Centro de Controlo Flow</string>
+    <string name="flow_control_center">Centro de Controlo GFlow</string>
     <string name="action_refresh">Atualizar</string>
     <string name="loading_neural_matrix">Carregamento Matriz Neural...</string>
     <string name="neural_interest_map_subtitle">O seu mapa de interesse neural</string>
@@ -2060,7 +2060,7 @@
     <string name="persona_initiate_title">O Iniciado</string>
     <string name="persona_initiate_description">Apenas a começar. O seu perfil ainda está se formando.</string>
     <string name="persona_audiophile_title">O Audiófilo</string>
-    <string name="persona_audiophile_description">Utiliza o Flow principalmente para música. A vibração é tudo.</string>
+    <string name="persona_audiophile_description">Utiliza o GFlow principalmente para música. A vibração é tudo.</string>
     <string name="persona_livewire_title">O Livewire</string>
     <string name="persona_livewire_description">Adora a energia bruta das transmissões em direto e das estreias.</string>
     <string name="persona_night_owl_title">A coruja noturna</string>
@@ -2089,7 +2089,7 @@
     <string name="stats_topics">Tópicos</string>
     <string name="empty_bubble_cloud_message">Veja alguns vídeos para preencher a sua nebulosa de interesse!</string>
     <string name="export_profile_data">Exportar dados de perfil</string>
-    <string name="flow_neural_profile_export_subject">Exportação de perfil neural Flow</string>
+    <string name="flow_neural_profile_export_subject">Exportação de perfil neural GFlow</string>
     <string name="screen_title_music_library">Biblioteca de música</string>
     <string name="header_your_collection">A sua coleção</string>
     <string name="subtitle_liked_music">As suas músicas favoritas</string>
@@ -2184,7 +2184,7 @@
     <string name="settings_resume_from_headphones_title">Retomar com auscultadores</string>
     <string name="settings_resume_from_headphones_summary">Um botão Play nos auscultadores reinicia as suas últimas músicas</string>
     <string name="playback_background_restricted_title">A atividade em segundo plano é restrita</string>
-    <string name="playback_background_restricted_subtitle">O seu telefone pode parar de Flow quando o desliza. Toque para permitir.</string>
+    <string name="playback_background_restricted_subtitle">O seu telefone pode parar de GFlow quando o desliza. Toque para permitir.</string>
     <string name="settings_music_side_swipes_title">Deslizamentos de velocidade e volume</string>
     <string name="settings_music_side_swipes_summary">Deslize o lado esquerdo para a velocidade, o direito para o volume</string>
     <string name="music_watch_video_desc">Abra o videoclipe no leitor de vídeo</string>
@@ -2358,7 +2358,7 @@
     <string name="eq_bass_boost">Aumento de graves</string>
     <string name="eq_edit">Editar equalizador</string>
     <string name="eq_system">Equalizador do sistema</string>
-    <string name="eq_system_desc">Adicionado ao próprio equalizador do Flow</string>
+    <string name="eq_system_desc">Adicionado ao próprio equalizador do GFlow</string>
     <string name="eq_graph_description">Curva de resposta, %1$d bandas. Arraste um ponto para o alterar.</string>
     <string name="eq_graph_hint">Toque na curva para adicionar uma banda</string>
     <string name="eq_name">Nome</string>
@@ -2485,7 +2485,7 @@
     <string name="download_menu_style_compact_desc">Título editável, menus suspensos e contagem de tópicos</string>
     <string name="download_ask_every_time_title">Pergunte sempre</string>
     <string name="download_ask_every_time_summary">Quando desativado, o Download utiliza a sua qualidade de download</string>
-    <string name="share_download_with_flow">Descarregue com Flow</string>
+    <string name="share_download_with_flow">Descarregue com GFlow</string>
     <string name="share_download_not_a_video">Apenas os vídeos podem ser descarregados de um link partilhado</string>
     <string name="downloads_storage_card_title">Resumo de armazenamento</string>
     <string name="downloads_storage_card_summary">Mostrar o espaço utilizado e livre no topo de Downloads</string>
@@ -2544,7 +2544,7 @@
     <string name="subtitle_timing_step_template">%1$ss</string>
     <string name="download_subtitle_file">Ficheiro de legenda</string>
     <string name="download_subtitle_file_subtitle">Guarde as legendas no seu idioma de legendas ao lado dos vídeos descarregados sem o menu</string>
-    <string name="subtitle_add_file_failed">Flow não consegue ler este ficheiro como legenda</string>
+    <string name="subtitle_add_file_failed">GFlow não consegue ler este ficheiro como legenda</string>
     <string name="off">Desligado</string>
     <string name="on">Em</string>
     <string name="player_settings">Configurações do jogador</string>
@@ -2589,13 +2589,13 @@
     <string name="check_for_updates">Verifique se existem atualizações</string>
     <string name="check_for_updates_subtitle">Toque para verificar a versão mais recente</string>
     <string name="checking_for_updates">A verificar atualizações…</string>
-    <string name="flow_is_up_to_date">Flow está atualizado!</string>
+    <string name="flow_is_up_to_date">GFlow está atualizado!</string>
     <string name="update_check_failed">Não foi possível verificar se existem atualizações. Verifique a sua ligação.</string>
     <string name="export_engine_data">Exportar perfil do motor</string>
     <string name="export_engine_data_subtitle">Faça cópias de segurança da sua personalidade de IA e dos dados de aprendizagem</string>
     <string name="export_engine_success">Perfil do motor exportado com sucesso</string>
     <string name="export_engine_failed">Falha ao exportar o perfil do motor</string>
-    <string name="import_engine_data">Importar dados do motor Flow</string>
+    <string name="import_engine_data">Importar dados do motor GFlow</string>
     <string name="import_engine_data_desc">Restaure o seu perfil de personalidade de IA a partir de um ficheiro de cópia de segurança</string>
     <string name="import_engine_success">Perfil do mecanismo restaurado com sucesso</string>
     <string name="import_engine_failed">Falha ao importar o perfil do motor</string>
@@ -2640,16 +2640,16 @@
     <string name="linked_consent_ask">Pergunte sempre</string>
     <string name="linked_consent_allowed">Permitido</string>
     <string name="linked_consent_declined">Não permitido</string>
-    <string name="linked_intro">Mantenha este dispositivo sincronizado com os seus outros dispositivos através do seu próprio servidor de sincronização Flow, de uma pasta WebDAV ou da sua rede Wi-Fi. Tudo é encriptado nos seus dispositivos; nenhum servidor o pode ler.</string>
+    <string name="linked_intro">Mantenha este dispositivo sincronizado com os seus outros dispositivos através do seu próprio servidor de sincronização GFlow, de uma pasta WebDAV ou da sua rede Wi-Fi. Tudo é encriptado nos seus dispositivos; nenhum servidor o pode ler.</string>
     <string name="linked_create_title">Crie um grupo</string>
-    <string name="linked_create_body">Comece a ligar num servidor de sincronização Flow, numa pasta WebDAV ou nesta rede</string>
+    <string name="linked_create_body">Comece a ligar num servidor de sincronização GFlow, numa pasta WebDAV ou nesta rede</string>
     <string name="linked_where_title">Onde devem os seus dispositivos ser sincronizados?</string>
     <string name="linked_restore_where_title">Onde está o grupo?</string>
-    <string name="linked_where_server">Um servidor de sincronização Flow</string>
+    <string name="linked_where_server">Um servidor de sincronização GFlow</string>
     <string name="linked_where_server_body">O seu próprio servidor: atualizações ao vivo e sincronização mais rápida. Precisa do seu endereço e token de administrador</string>
     <string name="linked_where_webdav">Uma pasta WebDAV</string>
     <string name="linked_where_webdav_body">Nextcloud ou outro servidor WebDAV. Necessita do endereço da pasta, nome de utilizador e palavra-passe</string>
-    <string name="linked_webdav_body">Utilize uma pasta vazia apenas para Flow. O login é mantido apenas no armazenamento seguro deste dispositivo e é entregue aos dispositivos vinculados.</string>
+    <string name="linked_webdav_body">Utilize uma pasta vazia apenas para GFlow. O login é mantido apenas no armazenamento seguro deste dispositivo e é entregue aos dispositivos vinculados.</string>
     <string name="linked_webdav_url">Endereço da pasta</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">Nome de utilizador</string>
@@ -2786,7 +2786,7 @@
     <string name="linked_profile_add_body">Um novo perfil neste dispositivo será sincronizado com o mesmo.</string>
     <string name="linked_profile_add">Adicionar</string>
     <string name="linked_profile_limit">Este dispositivo já possui perfis %1$d.</string>
-    <string name="linked_profile_switch_body">Apenas o perfil em utilização pode iniciar a sincronização, pelo que Flow é reiniciado nele primeiro. Em seguida, ative a sincronização aí.</string>
+    <string name="linked_profile_switch_body">Apenas o perfil em utilização pode iniciar a sincronização, pelo que GFlow é reiniciado nele primeiro. Em seguida, ative a sincronização aí.</string>
     <string name="linked_profile_switch">Mudar para sincronizar</string>
     <string name="sync_default_only_title">Mude para %1$s para sincronizar</string>
     <string name="sync_devices_subtitle">Sincronizar biblioteca, histórico e perfil por Wi-Fi local</string>
@@ -2857,12 +2857,12 @@
     <string name="sync_error_peer_also_receive">O outro dispositivo também está configurado para Receber. Defina-o para Enviar e tente novamente.</string>
     <string name="sync_error_qr_expired">Este código expirou. Peça ao outro dispositivo para criar um novo. Se os códigos expirarem imediatamente, verifique se a data e a hora estão corretas em ambos os dispositivos.</string>
     <string name="sync_error_qr_wrong_version">Versão da aplicação incompatível no outro dispositivo.</string>
-    <string name="sync_error_qr_not_flow">Isto não parece ser dados de ligação Flow válidos.</string>
+    <string name="sync_error_qr_not_flow">Isto não parece ser dados de ligação GFlow válidos.</string>
     <string name="sync_error_qr_bad_address">Os dados de ligação não têm um endereço de rede válido.</string>
-    <string name="sync_error_qr_not_local">Este código aponta para fora da sua rede local, pelo que Flow não se ligará a esta. Utilize apenas códigos mostrados pelos seus próprios dispositivos.</string>
+    <string name="sync_error_qr_not_local">Este código aponta para fora da sua rede local, pelo que GFlow não se ligará a esta. Utilize apenas códigos mostrados pelos seus próprios dispositivos.</string>
     <string name="sync_error_no_peer">Nenhum dispositivo ligado antes do código expirar. Verifique se ambos os dispositivos estão no mesmo Wi-Fi e tente novamente.</string>
     <string name="sync_error_unreachable">Não foi possível aceder ao outro dispositivo. Verifique se ambos os dispositivos estão no mesmo Wi-Fi e se uma VPN ou firewall não está a bloquear a ligação.</string>
-    <string name="sync_error_timeout">O outro dispositivo deixou de responder. Mantenha o Flow aberto em ambos os dispositivos e tente novamente.</string>
+    <string name="sync_error_timeout">O outro dispositivo deixou de responder. Mantenha o GFlow aberto em ambos os dispositivos e tente novamente.</string>
     <string name="sync_error_peer_closed">O outro dispositivo fechou a ligação. Verifique se existe uma mensagem e tente novamente.</string>
     <string name="sync_error_corrupted">Os dados foram danificados no caminho. Tente novamente.</string>
     <string name="sync_error_apply_failed">Os dados chegaram, mas não puderam ser guardados. Nada neste dispositivo foi alterado.</string>
@@ -2870,7 +2870,7 @@
     <string name="sync_error_code_not_confirmed">Os códigos de verificação não foram confirmados, pelo que nada foi transferido.</string>
     <string name="sync_error_code_rejected">O outro dispositivo não confirmou o código de verificação, pelo que nada foi transferido.</string>
     <string name="sync_error_declined">A fusão foi recusada. Nada foi transferido.</string>
-    <string name="sync_error_protocol">Os dois dispositivos não chegaram a acordo sobre as etapas de sincronização. Atualize Flow em ambos os dispositivos e tente novamente.</string>
+    <string name="sync_error_protocol">Os dois dispositivos não chegaram a acordo sobre as etapas de sincronização. Atualize GFlow em ambos os dispositivos e tente novamente.</string>
     <string name="sync_error_peer">O outro dispositivo reportou um problema: %1$s</string>
     <string name="sync_step_title_send">Enviar</string>
     <string name="sync_step_title_receive">Receber</string>
@@ -2895,8 +2895,8 @@
     <string name="sync_collection_likes_body">Gostou e não gostou de vídeos e músicas.</string>
     <string name="sync_collection_subscriptions_body">Os canais que segue.</string>
     <string name="sync_collection_settings_body">Preferências de reprodução, aparência e download.</string>
-    <string name="sync_collection_recommendation_profile_body">O que Flow aprendeu sobre o que vê.</string>
-    <string name="sync_collection_music_profile_body">O que Flow aprendeu sobre o que ouve.</string>
+    <string name="sync_collection_recommendation_profile_body">O que GFlow aprendeu sobre o que vê.</string>
+    <string name="sync_collection_music_profile_body">O que GFlow aprendeu sobre o que ouve.</string>
     <string name="sync_waiting_for_peer">Aguarda a ligação do outro dispositivo…</string>
     <string name="sync_cancel_session">Cancelar sincronização</string>
     <string name="sync_expires_label">O código QR expira</string>
@@ -2970,7 +2970,7 @@
     <string name="error_not_available">Vídeo não disponível</string>
     <string name="error_not_available_hint">Este vídeo pode ter sido eliminado, tornado privado ou removido por YouTube.</string>
     <string name="error_not_supported">Tipo de conteúdo não suportado</string>
-    <string name="error_not_supported_hint">Este formato ou tipo de conteúdo não pode ser reproduzido em Flow.</string>
+    <string name="error_not_supported_hint">Este formato ou tipo de conteúdo não pode ser reproduzido em GFlow.</string>
     <string name="error_no_internet">Sem ligação à internet</string>
     <string name="error_no_internet_hint">Verifique o seu Wi-Fi ou dados móveis e tente novamente.</string>
     <string name="error_timeout">A ligação expirou</string>
@@ -2987,7 +2987,7 @@
     <string name="error_playback_failed">Falha na reprodução</string>
     <string name="error_playback_failed_hint">Ocorreu um erro inesperado do jogador. Por favor, tente novamente.</string>
     <string name="error_extraction_failed">Falha ao analisar dados de vídeo</string>
-    <string name="error_extraction_failed_hint">YouTube pode ter atualizado o seu formato. Flow será atualizado em breve – tente mais tarde.</string>
+    <string name="error_extraction_failed_hint">YouTube pode ter atualizado o seu formato. GFlow será atualizado em breve – tente mais tarde.</string>
     <string name="error_generic">Falha ao carregar o vídeo</string>
     <string name="error_generic_hint">Ocorreu um erro desconhecido. Por favor, tente novamente.</string>
     <string name="music_playback_warning_forbidden">O acesso ao stream de música foi negado. YouTube pode estar a limitar este IP; tente recarregar ou mudar de rede/VPN.</string>
@@ -3039,7 +3039,7 @@
     <string name="settings_item_diagnostics">Diagnóstico</string>
     <string name="settings_item_diagnostics_subtitle">Ver registos de erros e relatórios de falhas</string>
     <string name="diagnostics_title">Diagnóstico</string>
-    <string name="diagnostics_report_subject">Relatório de diagnóstico Flow</string>
+    <string name="diagnostics_report_subject">Relatório de diagnóstico GFlow</string>
     <string name="diagnostics_tab_session">Registos de sessão</string>
     <string name="diagnostics_tab_crashes">Relatórios de avarias</string>
     <string name="diagnostics_copy">Copiar relatório</string>
@@ -3049,7 +3049,7 @@
     <string name="diagnostics_clear_confirm_body">Todos os relatórios de avarias guardados serão eliminados. Isto não pode ser desfeito.</string>
     <string name="diagnostics_reset_session">Repor sessão YouTube</string>
     <string name="diagnostics_reset_session_confirm_title">Repor sessão YouTube?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow irá construir uma nova identidade de reprodução. Tente fazer isto se os vídeos pararem após um minuto ou não forem reproduzidos.\n\nA reprodução pode ser difícil durante um ou dois minutos. Os seus dados guardados não são afetados.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow irá construir uma nova identidade de reprodução. Tente fazer isto se os vídeos pararem após um minuto ou não forem reproduzidos.\n\nA reprodução pode ser difícil durante um ou dois minutos. Os seus dados guardados não são afetados.</string>
     <string name="diagnostics_reset_session_done">Reinício da sessão YouTube. Volte a abrir o vídeo para tentar novamente.</string>
     <string name="diagnostics_profiles_section">Perfis (depuração)</string>
     <string name="diagnostics_profiles_footer">Apenas compilações de depuração. A troca reinicia a aplicação.</string>
@@ -3116,7 +3116,7 @@
     <string name="profiles_copy_subscriptions">Assinaturas</string>
     <string name="profiles_copy_subscriptions_summary">Canais e grupos de canais</string>
     <string name="profiles_copy_recommendations">Recomendações</string>
-    <string name="profiles_copy_recommendations_summary">O que Flow aprendeu sobre o seu gosto</string>
+    <string name="profiles_copy_recommendations_summary">O que GFlow aprendeu sobre o seu gosto</string>
     <string name="profiles_create_and_switch">Criar e mudar</string>
     <string name="profiles_create">Criar perfil</string>
     <string name="profiles_save">Guardar</string>
@@ -3268,7 +3268,7 @@
     <string name="shorts_playback_speed">Velocidade de reprodução</string>
     <string name="speed_normal">Normal</string>
     <string name="export_watch_history_title">Assistir histórico</string>
-    <string name="export_watch_history_desc">Exportar como JSON do histórico YouTube (importações para LibreTube e Flow)</string>
+    <string name="export_watch_history_desc">Exportar como JSON do histórico YouTube (importações para LibreTube e GFlow)</string>
     <string name="history_export_failed">Falha ao exportar o histórico de visualização</string>
     <string name="history_delete_shorts">Apagar Shorts do histórico</string>
     <string name="history_delete_shorts_title">Apagar Shorts?</string>
@@ -3281,7 +3281,7 @@
     <string name="no_match_found">Nenhuma correspondência encontrada</string>
     <string name="recognition_error">Falha no reconhecimento</string>
     <string name="try_again">Tente novamente</string>
-    <string name="search_in_flow">Pesquisar em Flow</string>
+    <string name="search_in_flow">Pesquisar em GFlow</string>
     <string name="recognition_search_history">Pesquise músicas reconhecidas</string>
     <string name="recognition_history_empty">As músicas reconhecidas aparecerão aqui</string>
     <string name="recognition_clear_history">Limpar histórico?</string>
@@ -3311,15 +3311,15 @@
     <string name="discord_presence_account">Conta de Discord</string>
     <string name="discord_presence_privacy_section">Risco de privacidade e conta</string>
     <string name="discord_presence_privacy_title">Privacidade</string>
-    <string name="discord_presence_privacy_body">Flow partilha o título, o criador, a arte e o progresso do que toca. Desativado por defeito. O seu token Discord é encriptado e nunca registado.</string>
+    <string name="discord_presence_privacy_body">GFlow partilha o título, o criador, a arte e o progresso do que toca. Desativado por defeito. O seu token Discord é encriptado e nunca registado.</string>
     <string name="discord_presence_gateway_warning">Isto faz login com o seu token Discord em vez de um login oficial. Isto viola os Termos de Serviço do Discord e pode limitar ou banir a sua conta.</string>
     <string name="discord_presence_risk_dialog_title">Aceitar o risco da conta Discord?</string>
-    <string name="discord_presence_risk_dialog_body">A ligação fornece ao Flow o seu token Discord. Permanece encriptado neste dispositivo e só é enviado para o Discord. Este método viola os Termos de Serviço do Discord, pelo que a sua conta pode ser limitada ou banida.</string>
+    <string name="discord_presence_risk_dialog_body">A ligação fornece ao GFlow o seu token Discord. Permanece encriptado neste dispositivo e só é enviado para o Discord. Este método viola os Termos de Serviço do Discord, pelo que a sua conta pode ser limitada ou banida.</string>
     <string name="discord_presence_risk_accept">eu entendo, ligue</string>
     <string name="discord_error_not_initialized">O Discord Rich Presence não foi inicializado.</string>
     <string name="discord_error_enable_before_connect">Active o Discord Rich Presence antes de ligar uma conta.</string>
     <string name="discord_error_unavailable">O Discord Rich Presence não está disponível nesta versão.</string>
-    <string name="discord_error_open_flow">Abra o Flow antes de ligar o Discord.</string>
+    <string name="discord_error_open_flow">Abra o GFlow antes de ligar o Discord.</string>
     <string name="discord_error_connection_in_progress">Uma ligação do Discord já está em curso.</string>
     <string name="discord_error_login_timeout">O tempo de início de sessão do Discord expirou.</string>
     <string name="discord_error_login_cancelled">A ligação do Discord foi cancelada.</string>
@@ -3333,7 +3333,7 @@
     <string name="discord_error_heartbeat_unacknowledged">A pulsação do Discord Gateway não foi reconhecida.</string>
     <string name="discord_error_heartbeat_failed">A pulsação do Discord Gateway falhou.</string>
     <string name="discord_account_fallback">Utilizador Discord</string>
-    <string name="discord_presence_playing_fallback">A jogar em Flow</string>
+    <string name="discord_presence_playing_fallback">A jogar em GFlow</string>
     <string name="discord_presence_by_creator">por %1$s</string>
     <string name="settings_item_interface_mode">Modo de interface</string>
     <string name="settings_item_interface_mode_subtitle">Escolha layout automático, móvel ou TV</string>
@@ -3346,7 +3346,7 @@
     <string name="interface_mode_tv_summary">Utilize sempre a interface de televisão compatível com o controlo remoto</string>
     <string name="tv_player_queue">Fila</string>
     <string name="tv_remote_guide_title">Guia do telecomando e do teclado</string>
-    <string name="tv_remote_guide_subtitle">Uma referência rápida para navegar no Flow a partir do sofá</string>
+    <string name="tv_remote_guide_subtitle">Uma referência rápida para navegar no GFlow a partir do sofá</string>
     <string name="tv_guide_navigation_title">Navegação</string>
     <string name="tv_guide_search_title">Pesquise e navegue</string>
     <string name="tv_guide_playback_title">Reprodução</string>
@@ -3378,7 +3378,7 @@
     <string name="tv_guide_player_media">As teclas Reproduzir, Pausar, Anterior, Seguinte, Retroceder, Seguinte e Legendas funcionam diretamente.</string>
     <string name="tv_guide_player_back">Feche primeiro um painel ou os comandos; pressione novamente para sair do leitor.</string>
     <string name="widget_now_playing_label">Agora jogando</string>
-    <string name="widget_now_playing_description">Controle a música que está a tocar em Flow</string>
+    <string name="widget_now_playing_description">Controle a música que está a tocar em GFlow</string>
     <string name="widget_quick_actions_label">Ações rápidas</string>
     <string name="widget_recognize_label">Reconhecer música</string>
     <string name="widget_recognize_description">Identifique a música que está a tocar à sua volta com um toque</string>
@@ -3445,7 +3445,7 @@
     <string name="widget_week_title">Últimos 7 dias</string>
     <string name="widget_week_top_artist">Melhor artista deste mês</string>
     <string name="settings_widgets_title">Widgets</string>
-    <string name="settings_widgets_summary">Coloque Flow no ecrã inicial</string>
+    <string name="settings_widgets_summary">Coloque GFlow no ecrã inicial</string>
     <string name="settings_widgets_add_header">Adicionar à tela inicial</string>
     <string name="settings_widgets_footer">Toque num para o posicionar ou mantenha pressionado a tela inicial.</string>
     <string name="settings_widgets_unsupported">O seu inicializador não pode adicionar widgets para aplicações. Mantenha pressionada a tela inicial para adicionar uma.</string>
@@ -3461,7 +3461,7 @@
     <string name="ui_navigate">Navegar</string>
     <string name="ui_options">Opções</string>
     <string name="ui_selected">Selecionado</string>
-    <string name="ui_flow_logo">Logótipo Flow</string>
+    <string name="ui_flow_logo">Logótipo GFlow</string>
     <string name="ui_list_view">Visualização de lista</string>
     <string name="ui_grid_view">Visualização em grelha</string>
     <string name="ui_back">Costas</string>
@@ -3484,7 +3484,7 @@
     <string name="ui_no_crash_logs">Sem registo de falhas</string>
     <string name="ui_copy_log">Copiar registo</string>
     <string name="ui_clear_and_continue">Limpar e continuar</string>
-    <string name="crash_title">Flow fechou inesperadamente</string>
+    <string name="crash_title">GFlow fechou inesperadamente</string>
     <string name="crash_subtitle">Este relatório permanece no seu dispositivo até o partilhar.</string>
     <string name="crash_summary_error">Erro</string>
     <string name="crash_summary_message">Mensagem</string>
@@ -3497,7 +3497,7 @@
     <string name="crash_report">Relatório</string>
     <string name="crash_continue">Continuar</string>
     <string name="crash_report_copied">Relatório completo copiado. Cole-o no campo Registos.</string>
-    <string name="ui_crashed_last_session">Flow bloqueou na última sessão</string>
+    <string name="ui_crashed_last_session">GFlow bloqueou na última sessão</string>
     <string name="ui_copy_log_description">Copie o registo abaixo e cole-o num problema GitHub para que possa ser corrigido.</string>
     <string name="ui_search_settings">Configurações de pesquisa…</string>
     <string name="ui_custom_interest_title">Adicionar interesse personalizado</string>
@@ -3505,7 +3505,7 @@
     <string name="ui_custom_interest_hint">Interesse personalizado (por exemplo, Jazz, Astrofísica)</string>
     <string name="ui_add_interest">Adicionar interesse</string>
     <string name="ui_version">Versão %1$s</string>
-    <string name="update_download_prompt">Está disponível uma nova versão do Flow (%1$s). Download do APK mais recente?</string>
+    <string name="update_download_prompt">Está disponível uma nova versão do GFlow (%1$s). Download do APK mais recente?</string>
     <string name="ui_instrumental">I N S T R U M E N T A L</string>
     <string name="ui_playlist_empty">A lista de reprodução está vazia</string>
     <plurals name="ui_downloading_videos">
@@ -3576,7 +3576,7 @@
     <string name="notification_downloading">A descarregar: %1$s</string>
     <string name="notification_download_complete">Download concluído</string>
     <string name="notification_download_failed">Falha no download</string>
-    <string name="notification_channel_downloads_name">Downloads Flow</string>
+    <string name="notification_channel_downloads_name">Downloads GFlow</string>
     <string name="notification_download_paused">Pausado — %1$s</string>
     <string name="notification_download_paused_hint">toque para retomar</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3599,10 +3599,10 @@
     </plurals>
     <string name="notification_update_available">Atualização disponível: %1$s</string>
     <string name="notification_tap_to_update">Toque em para atualizar para a versão mais recente.</string>
-    <string name="update_downloading_notification">A descarregar Flow %1$s</string>
-    <string name="update_ready_notification">Flow %1$s está pronto</string>
+    <string name="update_downloading_notification">A descarregar GFlow %1$s</string>
+    <string name="update_ready_notification">GFlow %1$s está pronto</string>
     <string name="update_ready_notification_text">Verificado. Toque em para instalar.</string>
-    <string name="update_title">Flow %1$s está aqui</string>
+    <string name="update_title">GFlow %1$s está aqui</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Agora não</string>
     <string name="update_skip_version">Saltar esta versão</string>
@@ -3614,11 +3614,11 @@
     <string name="update_action_allow">Permitir instalações</string>
     <string name="update_action_install">Instalar atualização</string>
     <string name="update_action_installing">Instalando</string>
-    <string name="update_permission_notice">Permita que o Flow instale atualizações. Android pede isso uma vez.</string>
+    <string name="update_permission_notice">Permita que o GFlow instale atualizações. Android pede isso uma vez.</string>
     <string name="update_failed_network">O download parou. Verifique a sua ligação e tente novamente.</string>
     <string name="update_failed_storage">Não há espaço suficiente para a atualização.</string>
     <string name="update_failed_checksum">O ficheiro não correspondia ao lançamento, por isso foi eliminado. Tente novamente.</string>
-    <string name="update_failed_package">O ficheiro não era uma atualização Flow, por isso foi eliminado.</string>
+    <string name="update_failed_package">O ficheiro não era uma atualização GFlow, por isso foi eliminado.</string>
     <string name="update_failed_install">Android não conseguiu instalar a atualização. Tente novamente.</string>
     <string name="notification_watch_later_reminder">Assistir lembrete mais tarde</string>
     <string name="notification_video_live">O vídeo está em direto</string>
@@ -3694,7 +3694,7 @@
         <item quantity="other">%1$d ficheiros ocultos</item>
     </plurals>
     <string name="local_manage">Gerir</string>
-    <string name="local_partial_access_title">Flow só pode ver os vídeos que escolheu</string>
+    <string name="local_partial_access_title">GFlow só pode ver os vídeos que escolheu</string>
     <string name="local_partial_access_body">Permita o acesso a todos os vídeos para ver os restantes.</string>
     <string name="local_open_settings">Abrir definições</string>
     <string name="local_permission_denied_body">Permita o acesso a vídeos e música nas definições da aplicação para os ver aqui.</string>
@@ -3762,7 +3762,7 @@
     <string name="downloads_sort_largest">Maior</string>
     <string name="downloads_sort_title">Título</string>
     <string name="downloads_sort_channel">Canal</string>
-    <string name="downloads_storage_used">%1$s em Flow</string>
+    <string name="downloads_storage_used">%1$s em GFlow</string>
     <string name="downloads_storage_free">%1$s grátis</string>
     <string name="downloads_storage_videos">Vídeos %1$s</string>
     <string name="downloads_storage_music">Música %1$s</string>
@@ -3816,9 +3816,9 @@
     <string name="download_failed_audio_length">Falha ao obter a duração do conteúdo áudio</string>
     <string name="download_workers_failed">Um ou mais trabalhadores falharam</string>
     <string name="download_block_failed">Bloqueio %1$s falhou: %2$s</string>
-    <string name="import_migrate_description">Migre as suas subscrições e histórico de outras plataformas para Flow sem problemas.</string>
+    <string name="import_migrate_description">Migre as suas subscrições e histórico de outras plataformas para GFlow sem problemas.</string>
     <string name="import_backup_restore">Backup e restauro</string>
-    <string name="import_manage_backups">Gira os seus backups Flow</string>
+    <string name="import_manage_backups">Gira os seus backups GFlow</string>
     <string name="import_external_services">Serviços Externos</string>
     <string name="import_other_youtube_clients">Importar de outros clientes YouTube</string>
     <string name="imported_successfully">%1$s importado com sucesso</string>
@@ -3900,7 +3900,7 @@
     <string name="settings_about_summary">Versão, licença e links</string>
     <string name="settings_theme_summary">Paleta e estilo claro ou escuro</string>
     <string name="settings_font_title">Fonte</string>
-    <string name="settings_font_summary">O tipo de letra utilizado em Flow</string>
+    <string name="settings_font_summary">O tipo de letra utilizado em GFlow</string>
     <string name="settings_keywords_font">tipo de letra, texto, letras, ttf, otf</string>
     <string name="font_system_default">Padrão do sistema</string>
     <string name="font_condensed">Condensado</string>
@@ -4007,14 +4007,14 @@
     <string name="settings_section_watched">Vídeos assistidos</string>
     <string name="settings_section_sharing">Compartilhamento</string>
     <string name="settings_section_links">Ligações</string>
-    <string name="content_settings_open_links_title">Abrir ligações YouTube em Flow</string>
+    <string name="content_settings_open_links_title">Abrir ligações YouTube em GFlow</string>
     <string name="content_settings_open_links_subtitle">Escolha quais os links a abrir aqui</string>
     <string name="content_settings_open_links_all">Ativado para cada endereço YouTube</string>
     <string name="content_settings_open_links_some">Ativado para %1$d de %2$d endereços</string>
     <string name="content_settings_open_links_off">Desligado. Links abertos noutra aplicação</string>
     <string name="content_settings_open_links_system_asks">Android pergunta qual a aplicação a utilizar</string>
     <string name="content_settings_shared_links_title">Links partilhados</string>
-    <string name="content_settings_shared_links_subtitle">O que faz um vídeo partilhado em Flow</string>
+    <string name="content_settings_shared_links_subtitle">O que faz um vídeo partilhado em GFlow</string>
     <string name="content_settings_shared_links_dialog_body">Os links que toca noutras aplicações são sempre reproduzidos.</string>
     <string name="content_settings_shared_links_play">Jogue agora mesmo</string>
     <string name="content_settings_shared_links_ask_while_playing">Pergunte enquanto algo toca</string>
@@ -4037,7 +4037,7 @@
     <string name="settings_backup_tab_auto">Automático</string>
     <string name="settings_backup_full">Backup completo</string>
     <string name="settings_backup_individual">Exportações individuais</string>
-    <string name="settings_backup_restore_flow">Restaurar a partir de Flow</string>
+    <string name="settings_backup_restore_flow">Restaurar a partir de GFlow</string>
     <string name="settings_backup_source_youtube">YouTube e Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -4059,7 +4059,7 @@
     <string name="settings_storage_access_summary">Também permite que os meios de comunicação locais listem arquivos salvos por outros aplicativos</string>
     <string name="settings_storage_usage">%1$s livre de %2$s</string>
     <string name="settings_location_default">Predefinição</string>
-    <string name="settings_music_folder_label">Música / Flow</string>
+    <string name="settings_music_folder_label">Música / GFlow</string>
     <string name="settings_keywords_downloads">guardar offline, pasta, armazenamento, cartão SD</string>
     <string name="settings_section_notification_types">Avise-me sobre</string>
     <string name="settings_keywords_notifications">alertas, push, novos uploads, verificações de antecedentes, calções</string>
@@ -4099,7 +4099,7 @@
     <string name="settings_changelog_all_releases">Todos os lançamentos em GitHub</string>
     <string name="settings_changelog_expand">Mostrar alterações</string>
     <string name="settings_changelog_collapse">Ocultar alterações</string>
-    <string name="settings_creator_role">Criador e desenvolvedor de Flow</string>
+    <string name="settings_creator_role">Criador e desenvolvedor de GFlow</string>
     <string name="device_info_section_device">Dispositivo</string>
     <string name="device_info_section_system">Sistema</string>
     <string name="device_info_section_display">Ecrã</string>
@@ -4150,7 +4150,7 @@
     <string name="settings_custom_theme_start_from">Começar de</string>
     <string name="settings_custom_theme_count">%1$d de %2$d temas</string>
     <string name="settings_custom_theme_empty">Ainda não há temas personalizados</string>
-    <string name="settings_custom_theme_empty_body">Comece em qualquer paleta ou importe uma criada no Flow Desktop.</string>
+    <string name="settings_custom_theme_empty_body">Comece em qualquer paleta ou importe uma criada no GFlow Desktop.</string>
     <string name="settings_custom_theme_import_failed">Não existem temas válidos nesse ficheiro</string>
     <string name="settings_custom_theme_limit">Pode manter até %1$d temas</string>
     <string name="settings_custom_theme_exported">Tema exportado</string>
@@ -4183,9 +4183,9 @@
     <string name="settings_custom_theme_in_use">Em uso</string>
     <string name="settings_custom_theme_export_failed">Não foi possível guardar o tema</string>
     <string name="taste_title">O seu gosto</string>
-    <string name="taste_summary">Como o Flow o vê e o que molda o seu feed</string>
+    <string name="taste_summary">Como o GFlow o vê e o que molda o seu feed</string>
     <string name="taste_keywords">persona, perfil, algoritmo, recomendações, interesses, cérebro, motor, centro de controlo</string>
-    <string name="taste_card_hint">Veja como Flow o vê</string>
+    <string name="taste_card_hint">Veja como GFlow o vê</string>
     <string name="taste_card_loading">Lendo o seu perfil</string>
     <string name="taste_shape_header">Forma de sabor</string>
     <string name="taste_shape_description">O seu perfil em relação ao que assiste a esta hora do dia</string>
@@ -4230,16 +4230,16 @@
     <string name="taste_export_music">Exportar perfil musical</string>
     <string name="taste_import_music">Importar perfil musical</string>
     <string name="taste_reset_music">Redefinir perfil musical</string>
-    <string name="taste_reset_video_body">Flow esquece o que aprendeu com os seus vídeos e pesquisas. O histórico, os gostos, as playlists e os itens ocultos permanecem, e o Home ainda os utiliza.</string>
+    <string name="taste_reset_video_body">GFlow esquece o que aprendeu com os seus vídeos e pesquisas. O histórico, os gostos, as playlists e os itens ocultos permanecem, e o Home ainda os utiliza.</string>
     <string name="taste_reset_music_title">Repor perfil de música?</string>
-    <string name="taste_reset_music_body">Isto limpa o que Flow aprendeu com a sua música e começa novamente do zero. A sua recapitulação fica.</string>
+    <string name="taste_reset_music_body">Isto limpa o que GFlow aprendeu com a sua música e começa novamente do zero. A sua recapitulação fica.</string>
     <string name="taste_trait_now">Agora %1$s</string>
     <string name="taste_reset_done">Redefinir perfil</string>
     <string name="diagnostics_engine_header">Detalhes do motor</string>
     <string name="diagnostics_engine_queries_none">Nenhum ainda</string>
     <string name="taste_starter_searches">Pesquisas iniciais</string>
-    <string name="taste_starter_searches_detail">%1$s. Utilizado até que o Flow aprenda o que vê.</string>
-    <string name="recap_title">Recapitulação Flow</string>
+    <string name="taste_starter_searches_detail">%1$s. Utilizado até que o GFlow aprenda o que vê.</string>
+    <string name="recap_title">Recapitulação GFlow</string>
     <string name="recap_summary">O que assistiu e ouviu, mês a mês</string>
     <string name="recap_keywords">finalizado, estatísticas, estatísticas, recapitulação, análise do ano, tempo de exibição, tempo de audição, mais vistos, principais artistas</string>
     <string name="recap_period_month">Mês</string>
@@ -4248,7 +4248,7 @@
     <string name="recap_source_all">Tudo</string>
     <string name="recap_source_video">Vídeos</string>
     <string name="recap_source_music">Música</string>
-    <string name="recap_total_time">Hora em Flow</string>
+    <string name="recap_total_time">Hora em GFlow</string>
     <string name="recap_delta_up">%1$s mais do que antes</string>
     <string name="recap_delta_down">%1$s menos do que antes</string>
     <string name="recap_delta_same">Quase o mesmo que antes</string>
@@ -4333,7 +4333,7 @@
         <item quantity="other">%d vídeos</item>
     </plurals>
     <string name="recap_empty_title">A sua recapitulação começa agora</string>
-    <string name="recap_empty_body">Flow mantém estas estatísticas apenas neste dispositivo. Observe e ouça um pouco e eles preenchem.</string>
+    <string name="recap_empty_body">GFlow mantém estas estatísticas apenas neste dispositivo. Observe e ouça um pouco e eles preenchem.</string>
     <string name="recap_period_empty">Nada registado neste período</string>
     <string name="recap_insights_title">O que se destacou</string>
     <string name="recap_insight_night_owl">Coruja noturna</string>
@@ -4355,7 +4355,7 @@
     <string name="recap_ready_body">Veja o que assistiu e ouviu e partilhe se quiser</string>
     <string name="recap_ready_open">Aberto</string>
     <string name="recap_ready_dismiss">Agora não</string>
-    <string name="recap_story_intro">O seu %1$s em Flow</string>
+    <string name="recap_story_intro">O seu %1$s em GFlow</string>
     <plurals name="recap_story_intro_body">
         <item quantity="one">Distribuído por %d dia</item>
         <item quantity="many">Distribuído por %d dias</item>
@@ -4379,12 +4379,12 @@
     <string name="recap_story_summary">O seu %1$s, num cartão</string>
     <string name="recap_story_share">Partilhar</string>
     <string name="recap_story_share_title">Partilhe a sua recapitulação</string>
-    <string name="recap_story_share_text">O meu %1$s em Flow: %2$s</string>
+    <string name="recap_story_share_text">O meu %1$s em GFlow: %2$s</string>
     <string name="recap_story_close">Perto</string>
     <string name="recap_story_next">Seguinte</string>
     <string name="recap_story_previous">Anterior</string>
     <string name="recap_story_page">Página %1$d de %2$d</string>
-    <string name="recap_story_made_with">Fabricado com Flow</string>
+    <string name="recap_story_made_with">Fabricado com GFlow</string>
     <string name="recap_story_pause">Pausa</string>
     <string name="recap_story_play">Brincadeira</string>
     <string name="recap_summary_top_channel">Canal principal</string>
@@ -4398,8 +4398,8 @@
     <string name="playlist_exported">Lista de reprodução guardada</string>
     <string name="playlist_export_failed">Não foi possível guardar a playlist</string>
     <string name="playlist_share_failed">Não foi possível partilhar a playlist</string>
-    <string name="playlist_import_not_a_playlist">Este ficheiro não é uma lista de reprodução Flow</string>
-    <string name="playlist_import_too_new">Esta playlist necessita de uma versão mais recente do Flow</string>
+    <string name="playlist_import_not_a_playlist">Este ficheiro não é uma lista de reprodução GFlow</string>
+    <string name="playlist_import_too_new">Esta playlist necessita de uma versão mais recente do GFlow</string>
     <string name="playlist_import_empty">Esta playlist não tem vídeos para importar</string>
     <string name="playlist_import_unreadable">Não foi possível ler este ficheiro</string>
     <plurals name="playlist_imported">
@@ -4612,7 +4612,7 @@
     <string name="scrobbling_import">Importe os seus principais artistas</string>
     <string name="scrobbling_import_summary">Adiciona os seus artistas mais tocados aos seus favoritos</string>
     <string name="scrobbling_import_offer_title">Dê forma à sua música com %1$s?</string>
-    <string name="scrobbling_import_offer_body">Flow adiciona os seus 20 artistas mais tocados do ano passado aos seus artistas favoritos. Pode remover qualquer um deles mais tarde.</string>
+    <string name="scrobbling_import_offer_body">GFlow adiciona os seus 20 artistas mais tocados do ano passado aos seus artistas favoritos. Pode remover qualquer um deles mais tarde.</string>
     <string name="scrobbling_import_action">Importação</string>
     <string name="scrobbling_import_later">Agora não</string>
     <plurals name="scrobbling_import_done">

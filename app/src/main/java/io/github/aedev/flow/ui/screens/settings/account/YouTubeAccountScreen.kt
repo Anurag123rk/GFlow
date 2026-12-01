@@ -8,6 +8,7 @@ import androidx.compose.material.icons.automirrored.outlined.Logout
 import androidx.compose.material.icons.outlined.AccountCircle
 import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material.icons.outlined.Refresh
+import androidx.compose.material.icons.outlined.Subscriptions
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -44,6 +45,8 @@ internal fun YouTubeAccountScreen(
 ) {
     val account by viewModel.account.collectAsStateWithLifecycle()
     val working by viewModel.working.collectAsStateWithLifecycle()
+    val syncing by viewModel.syncing.collectAsStateWithLifecycle()
+    val syncingLabel = stringResource(R.string.youtube_account_syncing)
     val snackbarHostState = remember { SnackbarHostState() }
     var showSignIn by rememberSaveable { mutableStateOf(false) }
     var confirmSignOut by rememberSaveable { mutableStateOf(false) }
@@ -77,6 +80,14 @@ internal fun YouTubeAccountScreen(
                     current.personalize,
                     viewModel::setPersonalize,
                     icon = Icons.Outlined.AccountCircle,
+                )
+                nav(
+                    YouTubeAccountIndex.syncSubscriptions,
+                    icon = Icons.Outlined.Subscriptions,
+                    value = if (syncing) syncingLabel else null,
+                    enabled = !working,
+                    showChevron = false,
+                    onClick = viewModel::syncSubscriptions,
                 )
                 nav(
                     YouTubeAccountIndex.refresh,

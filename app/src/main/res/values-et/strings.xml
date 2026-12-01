@@ -51,7 +51,7 @@
     <string name="kbps">kbps</string>
     <string name="filter_discover">Otsi ja avasta</string>
     <string name="filter_popular">Populaarsed</string>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="library_manage_data_subtitle">Kustuta puhverdatud andmed ja ajalugu</string>
     <string name="empty_description">Kirjeldust pole saadaval</string>
     <string name="clear_all">Eemalda kõik</string>
@@ -113,7 +113,7 @@
     <string name="chapters">Peatükid</string>
     <string name="artist">Esitaja</string>
     <string name="playlist">Esitusloend</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="liked_music">Meeldivaks märgitud muusika</string>
     <string name="liked_videos">Meeldivaks märgitud videod</string>
@@ -196,7 +196,7 @@
     <string name="tap_to_close">Sulgemiseks klõpsa</string>
     <string name="new_update_available">Saadaval on rakenduse uuendus</string>
     <string name="update_available_template">%1$s on nüüd saadaval</string>
-    <string name="update_flow">Uuenda rakendust Flow</string>
+    <string name="update_flow">Uuenda rakendust GFlow</string>
     <string name="maybe_later">Võib-olla hiljem</string>
     <string name="select_artist">Vali esitaja</string>
     <string name="copy_description">Kopeeri kirjeldus</string>
@@ -298,10 +298,10 @@
     <string name="settings_item_diagnostics">Diagnostika</string>
     <string name="no_groups_yet">Gruppe veel pole. Oma sisuvoo filtreerimiseks loo mõni.</string>
     <string name="settings_title">Seadistused</string>
-    <string name="settings_flow_engine_header">Flow sisumootor</string>
+    <string name="settings_flow_engine_header">GFlow sisumootor</string>
     <string name="settings_active_learning">AKTIIVÕPE</string>
-    <string name="settings_reset_brain_title">Kas lähtestad Flow isiksuse?</string>
-    <string name="settings_reset_brain_body">Järgnevaga kustutad täielikult su „Flow Brain“ huvide profiili.\n\n• Kõik õpitud teemad ununevad.\n• Isiksuseomadused taastuvad neutraalsele tasemele.\n• Soovitused taastuvad vaikimisi valikuteks.\n\nSeda toimingut ei saa tagasi võtta.</string>
+    <string name="settings_reset_brain_title">Kas lähtestad GFlow isiksuse?</string>
+    <string name="settings_reset_brain_body">Järgnevaga kustutad täielikult su „GFlow Brain“ huvide profiili.\n\n• Kõik õpitud teemad ununevad.\n• Isiksuseomadused taastuvad neutraalsele tasemele.\n• Soovitused taastuvad vaikimisi valikuteks.\n\nSeda toimingut ei saa tagasi võtta.</string>
     <string name="settings_reset_everything">Lähtesta kõik</string>
     <string name="settings_analyzing_interactions">Analüüsin sinu suhestumisi…</string>
     <string name="settings_view_analytics">Vaata analüüsi tulemusi</string>
@@ -311,7 +311,7 @@
     <string name="settings_header_about">Rakenduse teave</string>
     <string name="settings_header_notifications">Teavitused</string>
     <string name="settings_item_notifications">Teavituste eelistused</string>
-    <string name="settings_item_notifications_subtitle">Halda Flow saadetavaid teavitusi</string>
+    <string name="settings_item_notifications_subtitle">Halda GFlow saadetavaid teavitusi</string>
     <string name="notif_settings_title">Teavituste eelistused</string>
     <string name="notif_type_new_videos">Uued videod</string>
     <string name="notif_type_new_videos_subtitle">Teavita, kui tellitud kanalitesse laaditakse üles uusi videoid</string>
@@ -351,7 +351,7 @@
     <string name="copy_logs">Kopeeri logid</string>
     <string name="logs_copied">Logid kopeeritud</string>
     <string name="logs_copy_failed">Logisid ei saanud kopeerida</string>
-    <string name="channel_error_log_clip_label">Flow kanali vealogi</string>
+    <string name="channel_error_log_clip_label">GFlow kanali vealogi</string>
     <string name="collaborators">Kaastöölised</string>
     <string name="collaborator">Kaastööline</string>
     <string name="conjunction_and">ja</string>
@@ -365,7 +365,7 @@
     <string name="local_media_empty_title">%1$s ei leitud</string>
     <string name="local_media_empty_body">Siin kuvatakse sellesse seadmesse salvestatud videod ja muusika.</string>
     <string name="local_media_permission_title">Vajalik luba</string>
-    <string name="local_media_permission_body">Lubage juurdepääs oma meediale, et Flow saaks leida ja esitada kohalikke videoid ja muusikat.</string>
+    <string name="local_media_permission_body">Lubage juurdepääs oma meediale, et GFlow saaks leida ja esitada kohalikke videoid ja muusikat.</string>
     <string name="local_media_grant">Andke juurdepääs</string>
     <string name="search_watch_history">Otsige vaatamiste ajaloost</string>
     <string name="history_filter_all_years">Kõik aastad</string>
@@ -447,10 +447,10 @@
     <string name="explicit_badge">E</string>
     <string name="share_link_only_template">https://youtube.com/watch?v=%1$s</string>
     <string name="check_out_short_template">Vaadake seda lühidalt: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow ei saa seda tüüpi linki avada</string>
+    <string name="link_not_supported">GFlow ei saa seda tüüpi linki avada</string>
     <string name="content_settings_share_without_text_title">Jagage linke ilma tekstita</string>
     <string name="content_settings_share_without_text_subtitle">Jagage ainult video linki ilma sõnumita „Vaata seda videot”.</string>
-    <string name="music_service_disabled">Muusikat ei saa mängida. Flow muusikateenus on selles seadmes välja lülitatud.</string>
+    <string name="music_service_disabled">Muusikat ei saa mängida. GFlow muusikateenus on selles seadmes välja lülitatud.</string>
     <string name="empty_offline_body">Teie allalaaditud %1$s kuvatakse siin.\nNautige oma sisu isegi ilma Internetita.</string>
     <string name="watch_later_unsave">Tühista salvestamine Vaata hiljem</string>
     <string name="not_interested_toast">Selge! Näete vähem sellist sisu.</string>
@@ -567,7 +567,7 @@
     <string name="player_time_separator">/</string>
     <string name="you">Sina</string>
     <string name="downloads_recover_title">Otsige allalaadimisi varasemast installist</string>
-    <string name="downloads_recover_body">Flow salvestab allalaaditavad failid kaustadesse Download/Flow ja Music/Flow. Sinna varem installitud failide loetlemiseks lubage juurdepääs videotele ja helile.</string>
+    <string name="downloads_recover_body">GFlow salvestab allalaaditavad failid kaustadesse Download/Flow ja Music/Flow. Sinna varem installitud failide loetlemiseks lubage juurdepääs videotele ja helile.</string>
     <string name="downloads_recover_allow">Luba juurdepääs</string>
     <string name="downloads_recover_dismiss">Mitte praegu</string>
     <plurals name="downloads_recovered_count">
@@ -704,7 +704,7 @@
     </plurals>
     <string name="notifications_clear_confirm">Tühjenda kõik</string>
     <string name="notifications_empty_body">Olete kõik kinni! Siin kuvatakse teie tellimuste uued värskendused.</string>
-    <string name="deep_flow_mode_title">Sügav Flow režiim</string>
+    <string name="deep_flow_mode_title">Sügav GFlow režiim</string>
     <string name="deep_flow_mode_subtitle">Peata õppimise ja otsinguajaloo salvestamine</string>
     <string name="deep_flow_learning_paused">ÕPPIMINE PEATETUD</string>
     <string name="deep_flow_expires_in">Aegub %s pärast</string>
@@ -712,18 +712,18 @@
     <string name="deep_flow_expire_duration_subtitle">Õppimine jätkub automaatselt pärast %s</string>
     <string name="deep_flow_save_history_title">Salvestage vaatamisajaloo vaatamiseks</string>
     <string name="deep_flow_save_history_subtitle">Hoidke vaatamiste ajalugu ilma soovitusi õpetamata</string>
-    <string name="deep_flow_scrobble_title">Scrobble Deep Flow ajal</string>
-    <string name="taste_learning_paused">Deep Flow on sisse lülitatud, õppimine on peatatud</string>
+    <string name="deep_flow_scrobble_title">Scrobble Deep GFlow ajal</string>
+    <string name="taste_learning_paused">Deep GFlow on sisse lülitatud, õppimine on peatatud</string>
     <string name="deep_flow_scrobble_subtitle">Jätkake kuulamiste saatmist saidile Last.fm, Libre.fm ja ListenBrainz</string>
     <string name="deep_flow_on_search_title">Näita otsingus</string>
-    <string name="deep_flow_on_search_subtitle">Deep Flow lüliti viimaste otsingute kohal</string>
-    <string name="deep_flow_long_press_hint">Deep Flow vahetamiseks vajutage pikalt Flow logo või nime avalehel</string>
+    <string name="deep_flow_on_search_subtitle">Deep GFlow lüliti viimaste otsingute kohal</string>
+    <string name="deep_flow_long_press_hint">Deep GFlow vahetamiseks vajutage pikalt GFlow logo või nime avalehel</string>
     <string name="deep_flow_dialog_title">Pausi kestus</string>
     <string name="deep_flow_dialog_body">Kui kaua peaks õppimine seisma jääma?</string>
-    <string name="deep_flow_enabled_message">Sügav Flow on lubatud</string>
-    <string name="deep_flow_disabled_message">Sügav Flow on keelatud</string>
-    <string name="deep_flow_expired_message">Deep Flow taimer lõppes</string>
-    <string name="deep_flow_active_until_disabled">Deep Flow jääb aktiivseks, kuni selle välja lülitate</string>
+    <string name="deep_flow_enabled_message">Sügav GFlow on lubatud</string>
+    <string name="deep_flow_disabled_message">Sügav GFlow on keelatud</string>
+    <string name="deep_flow_expired_message">Deep GFlow taimer lõppes</string>
+    <string name="deep_flow_active_until_disabled">Deep GFlow jääb aktiivseks, kuni selle välja lülitate</string>
     <string name="deep_flow_duration_never">Mitte kunagi</string>
     <string name="deep_flow_duration_1h">1 tund</string>
     <string name="deep_flow_duration_2h">2 tundi</string>
@@ -743,7 +743,7 @@
     <string name="notif_type_reminders">Ekraaniaja meeldetuletused</string>
     <string name="notif_type_reminders_subtitle">Magamamineku ja vaheaegade meeldetuletused ajahalduselt</string>
     <string name="notif_type_updates">Rakenduste värskendused</string>
-    <string name="notif_type_updates_subtitle">Saate teate, kui Flow uus versioon on saadaval</string>
+    <string name="notif_type_updates_subtitle">Saate teate, kui GFlow uus versioon on saadaval</string>
     <string name="notif_type_general">Üldised teated</string>
     <string name="notif_type_general_subtitle">Erinevad rakenduste märguanded ja teadaanded</string>
     <string name="notif_system_settings">Süsteemi teavitusseaded</string>
@@ -752,13 +752,13 @@
     <string name="notif_master_toggle">Luba märguanded</string>
     <string name="notif_master_toggle_subtitle">Laske Flow-l otsida taustal uusi videoid</string>
     <string name="notif_background_restricted_title">Taustakontrollid on piiratud</string>
-    <string name="notif_background_restricted_subtitle">Android blokeerib kontrollid, kui Flow on suletud. Puudutage taustategevuse lubamiseks.</string>
+    <string name="notif_background_restricted_subtitle">Android blokeerib kontrollid, kui GFlow on suletud. Puudutage taustategevuse lubamiseks.</string>
     <string name="notif_check_interval">Uus videokontrolli intervall</string>
     <string name="notif_check_interval_subtitle_template">Kontrollige iga %s</string>
     <string name="notif_check_interval_disabled">Taustamärguannete kontrollimine on keelatud</string>
     <string name="notif_check_interval_off_new_videos">Väljas, kui uued videod on välja lülitatud</string>
     <string name="notif_check_interval_dialog_title">Kontrollige intervalli</string>
-    <string name="notif_check_interval_dialog_body">Kui sageli kontrollib Flow teie tellimusi uute videote leidmiseks.</string>
+    <string name="notif_check_interval_dialog_body">Kui sageli kontrollib GFlow teie tellimusi uute videote leidmiseks.</string>
     <string name="notif_interval_15m">15 minutit</string>
     <string name="notif_interval_30m">30 minutit</string>
     <string name="notif_interval_1h">1 tund</string>
@@ -795,17 +795,17 @@
     <string name="settings_item_export_data_subtitle">Varundage oma andmed</string>
     <string name="settings_item_import_data">Impordi andmed</string>
     <string name="settings_item_import_data_subtitle">Taastage varukoopiast või importige teistest rakendustest</string>
-    <string name="settings_item_about_flow">Umbes Flow</string>
+    <string name="settings_item_about_flow">Umbes GFlow</string>
     <string name="settings_item_about_flow_subtitle">Versioon, litsents, kaasautorid</string>
     <string name="settings_item_support">Toetus ja annetused</string>
-    <string name="settings_item_support_subtitle">Aidake toetada Flow arendamist</string>
+    <string name="settings_item_support_subtitle">Aidake toetada GFlow arendamist</string>
     <string name="settings_region_dialog_title">Valige piirkond</string>
     <string name="settings_language_dialog_title">Valige Rakenduse keel</string>
     <string name="settings_language_system_default">Süsteemi vaikeseade</string>
     <string name="settings_export_success">Andmete eksportimine õnnestus</string>
     <string name="settings_export_failed">Eksport ebaõnnestus: %1$s</string>
     <string name="appearance_title">Välimus</string>
-    <string name="appearance_subtitle">Isikupärastage oma Flow kogemus</string>
+    <string name="appearance_subtitle">Isikupärastage oma GFlow kogemus</string>
     <string name="appearance_current_theme">PRAEGUNE TEEMA</string>
     <string name="appearance_category_all">Kõik</string>
     <string name="appearance_category_light">Valgus</string>
@@ -876,11 +876,11 @@
     <string name="appearance_system_light_theme">Valgusrežiimi teema</string>
     <string name="appearance_system_dark_theme">Tumeda režiimi teema</string>
     <string name="app_icon_picker_subtitle">Valige käivitiikooni stiil. Muudatus jõustub kohe ja käivitajat värskendatakse korraks.</string>
-    <string name="app_icon_picker_warning">Ikooni muutmine võib Flow hetkeks teie avaekraanilt eemaldada. Vajadusel lisage see rakenduste sahtlist tagasi.</string>
+    <string name="app_icon_picker_warning">Ikooni muutmine võib GFlow hetkeks teie avaekraanilt eemaldada. Vajadusel lisage see rakenduste sahtlist tagasi.</string>
     <string name="app_icon_apply_toast">Ikoon on värskendatud – teie käivitaja värskendatakse</string>
-    <string name="icon_name_flow_red">Flow Punane</string>
-    <string name="icon_name_flow_light">Flow tuli</string>
-    <string name="icon_name_flow_play">Flow Mängi</string>
+    <string name="icon_name_flow_red">GFlow Punane</string>
+    <string name="icon_name_flow_light">GFlow tuli</string>
+    <string name="icon_name_flow_play">GFlow Mängi</string>
     <string name="icon_name_amoled">AMOLED tume</string>
     <string name="icon_name_monochrome">Ühevärviline</string>
     <string name="icon_name_ghost">Kummitus</string>
@@ -1032,8 +1032,8 @@
     <string name="theme_desc_sky_blue">Kerge õhuline palett avatud taevasinistega.</string>
     <string name="theme_name_cream_paper">Kreemjas paber</string>
     <string name="theme_desc_cream_paper">Soojad paberitoonid mõnusaks päevaseks lugemiseks.</string>
-    <string name="theme_name_classic_dark">Flow Vaikimisi</string>
-    <string name="theme_desc_classic_dark">Algne Flow palett punase aktsendiga YouTube.</string>
+    <string name="theme_name_classic_dark">GFlow Vaikimisi</string>
+    <string name="theme_desc_classic_dark">Algne GFlow palett punase aktsendiga YouTube.</string>
     <string name="theme_name_true_black">Tõeline must</string>
     <string name="theme_desc_true_black">Puhas OLED</string>
     <string name="theme_name_monochrome">Ühevärviline</string>
@@ -1149,9 +1149,9 @@
     <string name="content_settings_home_subscriptions_subtitle">Segage jälgitavate kanalite videod avalehele</string>
     <string name="settings_section_watch_history">Vaatamise ajalugu</string>
     <string name="pause_watch_history_title">Peata vaatamiste ajalugu</string>
-    <string name="pause_watch_history_subtitle">Lõpetage vaadatava salvestamine. Deep Flow peatab ka õppimise</string>
+    <string name="pause_watch_history_subtitle">Lõpetage vaadatava salvestamine. Deep GFlow peatab ka õppimise</string>
     <string name="content_settings_show_app_logo_title">Kuva rakenduse logo ikoon</string>
-    <string name="content_settings_show_app_logo_subtitle">Kuvage avalehe ülemisel ribal Flow logo</string>
+    <string name="content_settings_show_app_logo_subtitle">Kuvage avalehe ülemisel ribal GFlow logo</string>
     <string name="content_settings_header_shorts">Shorts</string>
     <string name="content_settings_shorts_content_title">Näita Shorts</string>
     <string name="content_settings_shorts_content_subtitle">Peida Shorts kõikjal. Salvestatud Shorts ja ajalugu säilitatakse.</string>
@@ -1204,7 +1204,7 @@
     <string name="content_settings_subs_collaborations_title">Koostööd</string>
     <string name="content_settings_subs_collaborations_subtitle">Teie jälgitavate kanalitega tehtud videod</string>
     <string name="content_settings_nav_order_title">Vahelehtede järjekord ja vaikimisi</string>
-    <string name="content_settings_nav_order_subtitle">Lohistage ümberjärjestamiseks. Valige vahekaart, kus Flow avaneb.</string>
+    <string name="content_settings_nav_order_subtitle">Lohistage ümberjärjestamiseks. Valige vahekaart, kus GFlow avaneb.</string>
     <string name="settings_subs_shorts_shelf_title">Tellimuste lühikeste pükste riiul</string>
     <string name="settings_subs_shorts_shelf_subtitle">Tellimuste voos kuvatakse riiul Shorts</string>
     <string name="settings_home_shorts_shelf_title">Avakuva lühikeste pükste riiul</string>
@@ -1269,8 +1269,8 @@
     <string name="player_settings_background_play">Taustamäng</string>
     <string name="pip_listen_in_background">Kuulake taustal</string>
     <string name="player_settings_background_play_subtitle">Jätkake esitamist, kui rakendus on taustal</string>
-    <string name="player_settings_keep_playing_after_swipe">Jätkake mängimist pärast Flow sulgemist</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">Taasesitus jätkub, kui libistate Flow viimastest rakendustest eemale</string>
+    <string name="player_settings_keep_playing_after_swipe">Jätkake mängimist pärast GFlow sulgemist</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">Taasesitus jätkub, kui libistate GFlow viimastest rakendustest eemale</string>
     <string name="player_settings_shorts_background_play">Shorts taustal esitamine</string>
     <string name="player_settings_shorts_background_play_subtitle">Jätkake Shorts esitamist, kui rakendus on taustal</string>
     <string name="player_settings_shorts_pip">Shorts Pilt-pildis</string>
@@ -1410,14 +1410,14 @@
     <string name="player_settings_audio_original_desc">Kasutab video loomulikku heliriba</string>
     <string name="player_settings_subtitle_language">Eelistatud subtiitrite keel</string>
     <string name="player_settings_subtitle_language_dialog_title">Subtiitrite keel</string>
-    <string name="player_settings_subtitle_language_dialog_body">Subtiitrid avanevad selles keeles, kui need on saadaval. Vastasel juhul tõlgib Flow olemasoleva raja.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Subtiitrid avanevad selles keeles, kui need on saadaval. Vastasel juhul tõlgib GFlow olemasoleva raja.</string>
     <string name="player_settings_subtitle_language_none">Ei mingit eelistust</string>
     <string name="player_settings_subtitle_language_none_desc">Kasutage video pakutavate esimest tiitrirada</string>
     <string name="player_settings_auto_enable_subtitles">Lülitage subtiitrid automaatselt sisse</string>
     <string name="player_settings_auto_enable_subtitles_subtitle">Lülitage soovitud keeles subtiitrid sisse</string>
     <string name="player_settings_video_codec">Vaikevideokodek</string>
     <string name="player_settings_video_codec_dialog_title">Vaikevideokodek</string>
-    <string name="player_settings_video_codec_dialog_body">Koodek Flow valib esimesena. Kvaliteedimenüüst saate endiselt valida mis tahes kodeki. H.264 mängib enamikus seadmetes kõige sujuvamalt. AV1 ja VP9 kasutavad vähem andmeid, kuid vajavad rohkem energiat.</string>
+    <string name="player_settings_video_codec_dialog_body">Koodek GFlow valib esimesena. Kvaliteedimenüüst saate endiselt valida mis tahes kodeki. H.264 mängib enamikus seadmetes kõige sujuvamalt. AV1 ja VP9 kasutavad vähem andmeid, kuid vajavad rohkem energiat.</string>
     <string name="player_settings_video_codec_auto_desc">Laske rakendusel valida (eelistab H.264)</string>
     <string name="player_settings_video_codec_fallback">Varukoodek</string>
     <string name="player_settings_video_codec_fallback_auto">Automaatne</string>
@@ -1512,7 +1512,7 @@
     <string name="cache_videos_size_title">Video vahemälu suurus</string>
     <string name="cache_songs_size_title">Laulu vahemälu suurus</string>
     <string name="cache_artwork_size_title">Kunstiteose vahemälu suurus</string>
-    <string name="cache_size_applies_on_restart">Kehtib järgmisel Flow käivitumisel.</string>
+    <string name="cache_size_applies_on_restart">Kehtib järgmisel GFlow käivitumisel.</string>
     <string name="btn_back">Tagasi</string>
     <string name="back">Tagasi</string>
     <string name="btn_close">Sule</string>
@@ -1575,7 +1575,7 @@
     <string name="delete_selected">Kustuta valitud</string>
     <string name="time_management_title">Aja juhtimine</string>
     <string name="time_management_subtitle">Jälgige ja kontrollige oma ekraaniaega</string>
-    <string name="stats_disclaimer">Põhineb teie vaatamiste ajalool Flow. Tegelik kasutus võib erineda.</string>
+    <string name="stats_disclaimer">Põhineb teie vaatamiste ajalool GFlow. Tegelik kasutus võib erineda.</string>
     <string name="tools_to_manage_time">Tööriistad oma aja haldamiseks</string>
     <string name="remind_bedtime">Tuleta mulle meelde, kui on uneaeg</string>
     <string name="start_time">Algusaeg</string>
@@ -1670,12 +1670,12 @@
         <item quantity="other">%1$d päeva</item>
     </plurals>
     <string name="import_data_title">Impordi andmed</string>
-    <string name="import_flow_backup_success">Flow varukoopia importimine õnnestus</string>
-    <string name="import_flow_backup_failed_template">Flow varukoopia importimine ebaõnnestus: %1$s</string>
+    <string name="import_flow_backup_success">GFlow varukoopia importimine õnnestus</string>
+    <string name="import_flow_backup_failed_template">GFlow varukoopia importimine ebaõnnestus: %1$s</string>
     <string name="import_newpipe_failed_template">NewPipe\'i varukoopia importimine ebaõnnestus: %1$s</string>
     <string name="import_youtube_failed_template">YouTube varukoopia importimine ebaõnnestus: %1$s</string>
-    <string name="import_flow_backup_item_title">Importige Flow varukoopia</string>
-    <string name="import_flow_backup_desc">Taastage oma ajalugu, seaded ja tellimused Flow varukoopiafailist.</string>
+    <string name="import_flow_backup_item_title">Importige GFlow varukoopia</string>
+    <string name="import_flow_backup_desc">Taastage oma ajalugu, seaded ja tellimused GFlow varukoopiafailist.</string>
     <string name="import_from_newpipe">Import NewPipe\'ist</string>
     <string name="import_from_newpipe_desc">Importige tellimusi NewPipe\'i ekspordifailist (JSON).</string>
     <string name="import_from_libretube">Importige LibreTube\'ist</string>
@@ -1799,10 +1799,10 @@
     <string name="location_dialog_subtitle">Valige, kuhu allalaaditud failid teie seadmesse salvestatakse.</string>
     <string name="location_preset_header">Eelseadistatud asukohad</string>
     <string name="location_custom_header">Kohandatud asukoht</string>
-    <string name="location_downloads_label">Allalaadimised / Flow</string>
-    <string name="location_movies_label">Filmid / Flow</string>
+    <string name="location_downloads_label">Allalaadimised / GFlow</string>
+    <string name="location_movies_label">Filmid / GFlow</string>
     <string name="location_internal_app_label">Rakenduste sisemine salvestusruum</string>
-    <string name="location_internal_app_desc">Privaatne kasutajale Flow. Eemaldatakse desinstallimisel.</string>
+    <string name="location_internal_app_desc">Privaatne kasutajale GFlow. Eemaldatakse desinstallimisel.</string>
     <string name="location_custom_saf_label">Sirvi…</string>
     <string name="location_custom_saf_desc">Valige süsteemifailivalija abil mis tahes kaust</string>
     <string name="download_location_not_writable">Seal ei saa salvestada. Kasutades %1$s</string>
@@ -1819,15 +1819,15 @@
         <item quantity="other">%1$d lõime</item>
     </plurals>
     <string name="support_donations_title">Toetus ja annetused</string>
-    <string name="support_flow_dev_title">Toetage Flow arendust</string>
-    <string name="support_flow_dev_desc">Kui Flow on teile kasulik, saate seda toetada Open Collective, Patreon või alloleva krüptoga. Aitäh!</string>
-    <string name="support_flow_open_collective">Toetage Flow mudelil Open Collective</string>
-    <string name="support_flow_patreon">Toetage Flow mudelil Patreon</string>
+    <string name="support_flow_dev_title">Toetage GFlow arendust</string>
+    <string name="support_flow_dev_desc">Kui GFlow on teile kasulik, saate seda toetada Open Collective, Patreon või alloleva krüptoga. Aitäh!</string>
+    <string name="support_flow_open_collective">Toetage GFlow mudelil Open Collective</string>
+    <string name="support_flow_patreon">Toetage GFlow mudelil Patreon</string>
     <string name="thank_you_support_message">Täname teid toetuse eest! ❤️</string>
     <string name="address_copied_toast">Aadress kopeeriti lõikelauale</string>
     <string name="donation_address_clip_label">Annetusaadress</string>
-    <string name="donation_prompt_title">Kas teile meeldib Flow?</string>
-    <string name="donation_prompt_message">Flow on tasuta, avatud lähtekoodiga ja reklaamivaba. Kui see teenis teie telefonis koha, aitab väike tugi seda jätkata.</string>
+    <string name="donation_prompt_title">Kas teile meeldib GFlow?</string>
+    <string name="donation_prompt_message">GFlow on tasuta, avatud lähtekoodiga ja reklaamivaba. Kui see teenis teie telefonis koha, aitab väike tugi seda jätkata.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">Toetada arengut</string>
     <string name="donation_prompt_later">Võib-olla hiljem</string>
@@ -1846,7 +1846,7 @@
     <string name="about_notices_summary">Sõnaloendid ja kood teistest projektidest</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Muudatuste logi</string>
-    <string name="whats_new_in_flow">Mis on Flow uut?</string>
+    <string name="whats_new_in_flow">Mis on GFlow uut?</string>
     <string name="about_device_info">Seadme teave</string>
     <string name="gnu_license_full_title">GNU üldine avalik litsents</string>
     <string name="loading_ellipsis">Laadimine...</string>
@@ -1940,7 +1940,7 @@
     <string name="onboarding_step_interests">Huvid</string>
     <string name="onboarding_step_channels">Kanalid</string>
     <string name="onboarding_step_import">Import</string>
-    <string name="onboarding_import_source_flow">Flow varukoopia</string>
+    <string name="onboarding_import_source_flow">GFlow varukoopia</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Kõik siin on valikuline. Seadetes on samad impordid.</string>
     <string name="onboarding_import_done">Imporditud</string>
@@ -1964,7 +1964,7 @@
         <item quantity="one">Valige veel %d</item>
         <item quantity="other">Valige veel %d</item>
     </plurals>
-    <string name="onboarding_welcome_title">Muutke Flow enda omaks</string>
+    <string name="onboarding_welcome_title">Muutke GFlow enda omaks</string>
     <string name="onboarding_welcome_subtitle">Videos and music around what you love. Seadistamine võtab minuti.</string>
     <string name="onboarding_alerts_title">Ärge kunagi jääge üleslaadimisest ilma</string>
     <string name="onboarding_alerts_subtitle">Pange tähele, kui teie kanalid postitavad.</string>
@@ -2002,7 +2002,7 @@
     <string name="category_creative">Loominguline</string>
     <string name="category_science_nature">Teadus ja loodus</string>
     <string name="category_news_current_events">Uudised ja aktuaalsed sündmused</string>
-    <string name="flow_control_center">Flow juhtimiskeskus</string>
+    <string name="flow_control_center">GFlow juhtimiskeskus</string>
     <string name="action_refresh">Värskenda</string>
     <string name="loading_neural_matrix">Närvimaatriksi laadimine...</string>
     <string name="neural_interest_map_subtitle">Teie närvihuvikaart</string>
@@ -2017,7 +2017,7 @@
     <string name="persona_initiate_title">Algataja</string>
     <string name="persona_initiate_description">Just alustamas. Teie profiil on alles moodustamisel.</string>
     <string name="persona_audiophile_title">Audiofiil</string>
-    <string name="persona_audiophile_description">Kasutate Flow enamasti muusika jaoks. Vibe on kõik.</string>
+    <string name="persona_audiophile_description">Kasutate GFlow enamasti muusika jaoks. Vibe on kõik.</string>
     <string name="persona_livewire_title">Livewire</string>
     <string name="persona_livewire_description">Sulle meeldib otseülekannete ja esilinastuste toores energia.</string>
     <string name="persona_night_owl_title">Öökull</string>
@@ -2046,7 +2046,7 @@
     <string name="stats_topics">Teemad</string>
     <string name="empty_bubble_cloud_message">Vaadake mõnda videot, et asustada oma huvide udukogu!</string>
     <string name="export_profile_data">Ekspordi profiiliandmed</string>
-    <string name="flow_neural_profile_export_subject">Flow närviprofiili eksport</string>
+    <string name="flow_neural_profile_export_subject">GFlow närviprofiili eksport</string>
     <string name="screen_title_music_library">Muusikakogu</string>
     <string name="header_your_collection">Teie kollektsioon</string>
     <string name="subtitle_liked_music">Sulle meeldivad laulud</string>
@@ -2142,7 +2142,7 @@
     <string name="settings_resume_from_headphones_title">Jätkake kõrvaklappidest</string>
     <string name="settings_resume_from_headphones_summary">Kõrvaklappide nupp Esita taaskäivitab teie viimased laulud</string>
     <string name="playback_background_restricted_title">Taustategevus on piiratud</string>
-    <string name="playback_background_restricted_subtitle">Teie telefon võib Flow peatada, kui selle ära pühite. Puudutage selle lubamiseks.</string>
+    <string name="playback_background_restricted_subtitle">Teie telefon võib GFlow peatada, kui selle ära pühite. Puudutage selle lubamiseks.</string>
     <string name="settings_music_side_swipes_title">Kiirus ja helitugevus</string>
     <string name="settings_music_side_swipes_summary">Kiiruse saamiseks pühkige vasakule, helitugevuse jaoks paremale</string>
     <string name="music_watch_video_desc">Avage videopleieris muusikavideo</string>
@@ -2316,7 +2316,7 @@
     <string name="eq_bass_boost">Bassi võimendus</string>
     <string name="eq_edit">Redigeeri ekvalaiserit</string>
     <string name="eq_system">Süsteemi ekvalaiser</string>
-    <string name="eq_system_desc">Lisab Flow enda ekvalaiseri</string>
+    <string name="eq_system_desc">Lisab GFlow enda ekvalaiseri</string>
     <string name="eq_graph_description">Reageerimiskõver, %1$d riba. Punkti muutmiseks lohistage.</string>
     <string name="eq_graph_hint">Riba lisamiseks puudutage kõverat</string>
     <string name="eq_name">Nimi</string>
@@ -2434,7 +2434,7 @@
     <string name="download_menu_style_compact_desc">Redigeeritav pealkiri, rippmenüüd ja lõimede arv</string>
     <string name="download_ask_every_time_title">Küsi iga kord</string>
     <string name="download_ask_every_time_summary">Kui see on välja lülitatud, kasutab allalaadimine teie allalaadimise kvaliteeti</string>
-    <string name="share_download_with_flow">Laadige alla rakendusega Flow</string>
+    <string name="share_download_with_flow">Laadige alla rakendusega GFlow</string>
     <string name="share_download_not_a_video">Jagatud lingilt saab alla laadida ainult videoid</string>
     <string name="downloads_storage_card_title">Säilitamise kokkuvõte</string>
     <string name="downloads_storage_card_summary">Näidake kasutatud ja vaba ruumi allalaadimiste ülaosas</string>
@@ -2492,7 +2492,7 @@
     <string name="subtitle_timing_step_template">%1$s s</string>
     <string name="download_subtitle_file">Subtiitrite fail</string>
     <string name="download_subtitle_file_subtitle">Salvestage subtiitrite keeles subtiitrid ilma menüüta allalaaditud videote kõrvale</string>
-    <string name="subtitle_add_file_failed">Flow ei saa seda faili subtiitritena lugeda</string>
+    <string name="subtitle_add_file_failed">GFlow ei saa seda faili subtiitritena lugeda</string>
     <string name="off">Väljas</string>
     <string name="on">Sees</string>
     <string name="player_settings">Mängija seaded</string>
@@ -2537,13 +2537,13 @@
     <string name="check_for_updates">Kontrollige värskendusi</string>
     <string name="check_for_updates_subtitle">Puudutage uusima versiooni kontrollimiseks</string>
     <string name="checking_for_updates">Värskenduste otsimine…</string>
-    <string name="flow_is_up_to_date">Flow on ajakohane!</string>
+    <string name="flow_is_up_to_date">GFlow on ajakohane!</string>
     <string name="update_check_failed">Värskendusi ei saanud otsida. Kontrollige ühendust.</string>
     <string name="export_engine_data">Ekspordi mootori profiil</string>
     <string name="export_engine_data_subtitle">Varundage oma tehisintellekti isiksuse ja õppeandmed</string>
     <string name="export_engine_success">Mootori profiili eksportimine õnnestus</string>
     <string name="export_engine_failed">Mootori profiili eksportimine ebaõnnestus</string>
-    <string name="import_engine_data">Importige Flow mootori andmed</string>
+    <string name="import_engine_data">Importige GFlow mootori andmed</string>
     <string name="import_engine_data_desc">Taastage oma AI isiksuseprofiil varufailist</string>
     <string name="import_engine_success">Mootori profiili taastamine õnnestus</string>
     <string name="import_engine_failed">Mootori profiili importimine ebaõnnestus</string>
@@ -2588,16 +2588,16 @@
     <string name="linked_consent_ask">Küsi iga kord</string>
     <string name="linked_consent_allowed">Lubatud</string>
     <string name="linked_consent_declined">Pole lubatud</string>
-    <string name="linked_intro">Hoidke seda seadet oma Flow sünkroonimisserveri, WebDAV-kausta või WiFi-võrgu kaudu teiste seadmetega sünkroonituna. Kõik on teie seadmetes krüpteeritud; ükski server ei saa seda lugeda.</string>
+    <string name="linked_intro">Hoidke seda seadet oma GFlow sünkroonimisserveri, WebDAV-kausta või WiFi-võrgu kaudu teiste seadmetega sünkroonituna. Kõik on teie seadmetes krüpteeritud; ükski server ei saa seda lugeda.</string>
     <string name="linked_create_title">Looge rühm</string>
-    <string name="linked_create_body">Alustage linkimist Flow sünkroonimisserveris, WebDAV-i kaustas või selles võrgus</string>
+    <string name="linked_create_body">Alustage linkimist GFlow sünkroonimisserveris, WebDAV-i kaustas või selles võrgus</string>
     <string name="linked_where_title">Kuhu peaksid teie seadmed sünkroonima?</string>
     <string name="linked_restore_where_title">Kus on grupp?</string>
-    <string name="linked_where_server">Flow sünkroonimisserver</string>
+    <string name="linked_where_server">GFlow sünkroonimisserver</string>
     <string name="linked_where_server_body">Teie server: reaalajas värskendused ja kiireim sünkroonimine. Vajab aadressi ja administraatori tunnust</string>
     <string name="linked_where_webdav">WebDAV-i kaust</string>
     <string name="linked_where_webdav_body">Nextcloud või mõni muu WebDAV-server. Vajab kausta aadressi, kasutajanime ja salasõna</string>
-    <string name="linked_webdav_body">Kasutage tühja kausta ainult Flow jaoks. Sisselogimist hoitakse ainult selle seadme turvalises salvestusruumis ja see antakse seadmetele, mille linkite.</string>
+    <string name="linked_webdav_body">Kasutage tühja kausta ainult GFlow jaoks. Sisselogimist hoitakse ainult selle seadme turvalises salvestusruumis ja see antakse seadmetele, mille linkite.</string>
     <string name="linked_webdav_url">Kausta aadress</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">Kasutajanimi</string>
@@ -2733,7 +2733,7 @@
     <string name="linked_profile_add_body">Selle seadmega sünkroonitakse uus profiil.</string>
     <string name="linked_profile_add">Lisa</string>
     <string name="linked_profile_limit">Sellel seadmel on juba %1$d profiili.</string>
-    <string name="linked_profile_switch_body">Sünkroonimist saab alustada ainult kasutatav profiil, nii et Flow taaskäivitub selles esmalt. Seejärel lülitage seal sünkroonimine sisse.</string>
+    <string name="linked_profile_switch_body">Sünkroonimist saab alustada ainult kasutatav profiil, nii et GFlow taaskäivitub selles esmalt. Seejärel lülitage seal sünkroonimine sisse.</string>
     <string name="linked_profile_switch">Lülitu sünkroonimisele</string>
     <string name="sync_default_only_title">Sünkroonimiseks lülitage sisse %1$s</string>
     <string name="sync_devices_subtitle">Sünkroonige raamatukogu, ajalugu ja profiil kohaliku WiFi kaudu</string>
@@ -2804,12 +2804,12 @@
     <string name="sync_error_peer_also_receive">Teine seade on samuti seatud vastuvõtmisele. Määrake valikuks Saada ja proovige uuesti.</string>
     <string name="sync_error_qr_expired">See kood on aegunud. Paluge teisel seadmel luua uus. Kui koodid aeguvad kohe, kontrollige, kas kuupäev ja kellaaeg on mõlemas seadmes õiged.</string>
     <string name="sync_error_qr_wrong_version">Teises seadmes ühildumatu rakenduse versioon.</string>
-    <string name="sync_error_qr_not_flow">See ei tundu kehtivate Flow ühenduse andmetena.</string>
+    <string name="sync_error_qr_not_flow">See ei tundu kehtivate GFlow ühenduse andmetena.</string>
     <string name="sync_error_qr_bad_address">Ühenduse andmetel puudub kehtiv võrguaadress.</string>
-    <string name="sync_error_qr_not_local">See kood osutab väljapoole teie kohalikku võrku, nii et Flow ei loo sellega ühendust. Kasutage ainult teie enda seadmete kuvatavaid koode.</string>
+    <string name="sync_error_qr_not_local">See kood osutab väljapoole teie kohalikku võrku, nii et GFlow ei loo sellega ühendust. Kasutage ainult teie enda seadmete kuvatavaid koode.</string>
     <string name="sync_error_no_peer">Enne koodi aegumist pole seadet ühendatud. Kontrollige, kas mõlemad seadmed on samas WiFi-võrgus, seejärel proovige uuesti.</string>
     <string name="sync_error_unreachable">Teise seadmega ei saanud ühendust. Kontrollige, et mõlemad seadmed oleksid samas WiFi-võrgus ja et VPN või tulemüür ei blokeeriks ühendust.</string>
-    <string name="sync_error_timeout">Teine seade lakkas reageerimast. Hoidke Flow mõlemas seadmes avatuna ja proovige uuesti.</string>
+    <string name="sync_error_timeout">Teine seade lakkas reageerimast. Hoidke GFlow mõlemas seadmes avatuna ja proovige uuesti.</string>
     <string name="sync_error_peer_closed">Teine seade sulges ühenduse. Kontrollige sõnumit ja proovige uuesti.</string>
     <string name="sync_error_corrupted">Andmed said teel viga. Proovi uuesti.</string>
     <string name="sync_error_apply_failed">Andmed saabusid, kuid neid ei saanud salvestada. Selles seadmes ei muudetud midagi.</string>
@@ -2817,7 +2817,7 @@
     <string name="sync_error_code_not_confirmed">Kinnituskoode ei kinnitatud, seega ei edastatud midagi.</string>
     <string name="sync_error_code_rejected">Teine seade ei kinnitanud kinnituskoodi, seega ei edastatud midagi.</string>
     <string name="sync_error_declined">Ühinemine lükati tagasi. Midagi üle ei viidud.</string>
-    <string name="sync_error_protocol">Kaks seadet ei suutnud sünkroonimisetappides kokku leppida. Värskendage mõlemas seadmes Flow ja proovige uuesti.</string>
+    <string name="sync_error_protocol">Kaks seadet ei suutnud sünkroonimisetappides kokku leppida. Värskendage mõlemas seadmes GFlow ja proovige uuesti.</string>
     <string name="sync_error_peer">Teine seade teatas probleemist: %1$s</string>
     <string name="sync_step_title_send">Saada</string>
     <string name="sync_step_title_receive">Vastu võtta</string>
@@ -2841,8 +2841,8 @@
     <string name="sync_collection_likes_body">Meeldinud ja mittemeeldinud videod ja muusika.</string>
     <string name="sync_collection_subscriptions_body">Kanalid, mida jälgite.</string>
     <string name="sync_collection_settings_body">Taasesituse, välimuse ja allalaadimise eelistused.</string>
-    <string name="sync_collection_recommendation_profile_body">Mida Flow on teie vaatamise kohta õppinud.</string>
-    <string name="sync_collection_music_profile_body">Mida Flow on teie kuulamise kohta õppinud.</string>
+    <string name="sync_collection_recommendation_profile_body">Mida GFlow on teie vaatamise kohta õppinud.</string>
+    <string name="sync_collection_music_profile_body">Mida GFlow on teie kuulamise kohta õppinud.</string>
     <string name="sync_waiting_for_peer">Teise seadme ühendamise ootamine…</string>
     <string name="sync_cancel_session">Tühista sünkroonimine</string>
     <string name="sync_expires_label">QR-kood aegub</string>
@@ -2933,7 +2933,7 @@
     <string name="error_playback_failed">Taasesitus ebaõnnestus</string>
     <string name="error_playback_failed_hint">Tekkis ootamatu mängija viga. Palun proovi uuesti.</string>
     <string name="error_extraction_failed">Videoandmete sõelumine ebaõnnestus</string>
-    <string name="error_extraction_failed_hint">YouTube võib olla oma vormingut värskendanud. Flow värskendatakse peagi – proovige hiljem uuesti.</string>
+    <string name="error_extraction_failed_hint">YouTube võib olla oma vormingut värskendanud. GFlow värskendatakse peagi – proovige hiljem uuesti.</string>
     <string name="error_generic">Video laadimine ebaõnnestus</string>
     <string name="error_generic_hint">Ilmnes tundmatu viga. Palun proovi uuesti.</string>
     <string name="music_playback_warning_forbidden">Juurdepääs muusikavoogudele keelati. YouTube võib seda IP-d piirata; proovige uuesti laadida või võrku/VPN-i vahetada.</string>
@@ -2977,7 +2977,7 @@
     <string name="player_settings_overlay_next_prev_subtitle">Kuva eelmise ja järgmise video nupud videopleieri kattekihil</string>
     <string name="settings_item_diagnostics_subtitle">Vaadake vealoge ja krahhiaruandeid</string>
     <string name="diagnostics_title">Diagnostika</string>
-    <string name="diagnostics_report_subject">Flow diagnostikaaruanne</string>
+    <string name="diagnostics_report_subject">GFlow diagnostikaaruanne</string>
     <string name="diagnostics_tab_session">Seansi logid</string>
     <string name="diagnostics_tab_crashes">Krahhiaruanded</string>
     <string name="diagnostics_copy">Kopeeri aruanne</string>
@@ -2987,7 +2987,7 @@
     <string name="diagnostics_clear_confirm_body">Kõik salvestatud krahhiaruanded kustutatakse. Seda ei saa tagasi võtta.</string>
     <string name="diagnostics_reset_session">Lähtestage YouTube seanss</string>
     <string name="diagnostics_reset_session_confirm_title">Kas lähtestada YouTube seanss?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow loob uue taasesituse identiteedi. Proovige seda, kui videod peatuvad minuti pärast või ei esitata.\n\nTaasesitus võib minuti või kahe jooksul olla konarlik. Teie salvestatud andmeid see ei mõjuta.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow loob uue taasesituse identiteedi. Proovige seda, kui videod peatuvad minuti pärast või ei esitata.\n\nTaasesitus võib minuti või kahe jooksul olla konarlik. Teie salvestatud andmeid see ei mõjuta.</string>
     <string name="diagnostics_reset_session_done">YouTube seansi lähtestamine. Uuesti proovimiseks avage video uuesti.</string>
     <string name="diagnostics_profiles_section">Profiilid (silumine)</string>
     <string name="diagnostics_profiles_footer">Ainult silumisjärgud. Vahetamine taaskäivitab rakenduse.</string>
@@ -3054,7 +3054,7 @@
     <string name="profiles_copy_subscriptions">Tellimused</string>
     <string name="profiles_copy_subscriptions_summary">Kanalid ja kanalirühmad</string>
     <string name="profiles_copy_recommendations">Soovitused</string>
-    <string name="profiles_copy_recommendations_summary">Mida Flow on teie maitse kohta õppinud</string>
+    <string name="profiles_copy_recommendations_summary">Mida GFlow on teie maitse kohta õppinud</string>
     <string name="profiles_create_and_switch">Looge ja vahetage</string>
     <string name="profiles_create">Loo profiil</string>
     <string name="profiles_save">Salvesta</string>
@@ -3217,7 +3217,7 @@
     <string name="no_match_found">Ühtegi vastet ei leitud</string>
     <string name="recognition_error">Äratundmine ebaõnnestus</string>
     <string name="try_again">Proovi uuesti</string>
-    <string name="search_in_flow">Otsige Flow</string>
+    <string name="search_in_flow">Otsige GFlow</string>
     <string name="recognition_search_history">Otsige tunnustatud laule</string>
     <string name="recognition_history_empty">Siin ilmuvad tunnustatud laulud</string>
     <string name="recognition_clear_history">Kas kustutada ajalugu?</string>
@@ -3247,7 +3247,7 @@
     <string name="discord_presence_account">Discord konto</string>
     <string name="discord_presence_privacy_section">Privaatsus ja konto risk</string>
     <string name="discord_presence_privacy_title">Privaatsus</string>
-    <string name="discord_presence_privacy_body">Flow jagab teie mängitava pealkirja, loojat, kunstiteoseid ja edenemist. Vaikimisi väljas. Teie Discordi tunnus on krüptitud ja seda ei logita kunagi sisse.</string>
+    <string name="discord_presence_privacy_body">GFlow jagab teie mängitava pealkirja, loojat, kunstiteoseid ja edenemist. Vaikimisi väljas. Teie Discordi tunnus on krüptitud ja seda ei logita kunagi sisse.</string>
     <string name="discord_presence_gateway_warning">See logib ametliku sisselogimise asemel sisse teie Discordi märgiga. See rikub Discordi teenusetingimusi ja võib teie konto piirata või keelata.</string>
     <string name="discord_presence_risk_dialog_title">Kas nõustute Discordi konto riskiga?</string>
     <string name="discord_presence_risk_dialog_body">Ühendamine annab Flow-ile teie Discordi märgi. See jääb selles seadmes krüpteerituks ja saadetakse ainult teenusele Discord. See meetod rikub Discordi teenusetingimusi, nii et teie konto võidakse piirata või keelata.</string>
@@ -3255,7 +3255,7 @@
     <string name="discord_error_not_initialized">Discord Rich Presence ei ole lähtestatud.</string>
     <string name="discord_error_enable_before_connect">Enne konto ühendamist lubage Discord Rich Presence.</string>
     <string name="discord_error_unavailable">Discord Rich Presence pole selles järgus saadaval.</string>
-    <string name="discord_error_open_flow">Enne Discordi ühendamist avage Flow.</string>
+    <string name="discord_error_open_flow">Enne Discordi ühendamist avage GFlow.</string>
     <string name="discord_error_connection_in_progress">Discord-ühendus on juba pooleli.</string>
     <string name="discord_error_login_timeout">Discord-sisselogimine aegus.</string>
     <string name="discord_error_login_cancelled">Discord ühendus katkestati.</string>
@@ -3269,7 +3269,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Discord Gateway südamelööke ei kinnitatud.</string>
     <string name="discord_error_heartbeat_failed">Discord Gateway südamelöögid ebaõnnestusid.</string>
     <string name="discord_account_fallback">Discordi kasutaja</string>
-    <string name="discord_presence_playing_fallback">Mängib Flow</string>
+    <string name="discord_presence_playing_fallback">Mängib GFlow</string>
     <string name="discord_presence_by_creator">autor %1$s</string>
     <string name="settings_item_interface_mode">Liidese režiim</string>
     <string name="settings_item_interface_mode_subtitle">Valige automaatne, mobiilne või teleri paigutus</string>
@@ -3282,7 +3282,7 @@
     <string name="interface_mode_tv_summary">Kasutage alati kaugjuhtimissõbralikku teleri liidest</string>
     <string name="tv_player_queue">Järjekord</string>
     <string name="tv_remote_guide_title">Kaugjuhtimispuldi ja klahvistiku juhend</string>
-    <string name="tv_remote_guide_subtitle">Kiirviide Flow diivanilt navigeerimiseks</string>
+    <string name="tv_remote_guide_subtitle">Kiirviide GFlow diivanilt navigeerimiseks</string>
     <string name="tv_guide_navigation_title">Navigeerimine</string>
     <string name="tv_guide_search_title">Otsige ja sirvige</string>
     <string name="tv_guide_playback_title">Taasesitus</string>
@@ -3316,7 +3316,7 @@
     <string name="widget_now_playing_label">Mängib</string>
     <string name="widget_now_playing_description">Juhtige Flow-is esitatavat muusikat</string>
     <string name="widget_quick_actions_label">Kiired toimingud</string>
-    <string name="widget_quick_actions_description">Otsige Flow ja liikuge allalaadimiste, ajaloo või tuvastamise juurde</string>
+    <string name="widget_quick_actions_description">Otsige GFlow ja liikuge allalaadimiste, ajaloo või tuvastamise juurde</string>
     <string name="widget_recognize_label">Tunne muusikat</string>
     <string name="widget_recognize_description">Tuvastage ühe puudutusega laul, mis teie ümber kõlab</string>
     <string name="widget_turntable_label">Plaadimängija</string>
@@ -3378,7 +3378,7 @@
     <string name="widget_week_title">Viimased 7 päeva</string>
     <string name="widget_week_top_artist">Selle kuu tipptegija</string>
     <string name="settings_widgets_title">Vidinad</string>
-    <string name="settings_widgets_summary">Asetage Flow oma avakuvale</string>
+    <string name="settings_widgets_summary">Asetage GFlow oma avakuvale</string>
     <string name="settings_widgets_add_header">Lisa avakuvale</string>
     <string name="settings_widgets_footer">Puudutage ühte selle paigutamiseks või vajutage pikalt oma avakuva.</string>
     <string name="settings_widgets_unsupported">Teie käivitusprogramm ei saa rakenduste jaoks vidinaid lisada. Avakuva lisamiseks vajutage pikalt oma avakuva.</string>
@@ -3394,7 +3394,7 @@
     <string name="ui_navigate">Navigeerige</string>
     <string name="ui_options">Valikud</string>
     <string name="ui_selected">Valitud</string>
-    <string name="ui_flow_logo">Flow logo</string>
+    <string name="ui_flow_logo">GFlow logo</string>
     <string name="ui_list_view">Loendivaade</string>
     <string name="ui_grid_view">Võrgustikvaade</string>
     <string name="ui_back">Tagasi</string>
@@ -3417,7 +3417,7 @@
     <string name="ui_no_crash_logs">Krahhide logisid pole</string>
     <string name="ui_copy_log">Kopeeri logi</string>
     <string name="ui_clear_and_continue">Tühjenda ja jätka</string>
-    <string name="crash_title">Flow suleti ootamatult</string>
+    <string name="crash_title">GFlow suleti ootamatult</string>
     <string name="crash_subtitle">See aruanne jääb teie seadmesse seni, kuni seda jagate.</string>
     <string name="crash_summary_error">Viga</string>
     <string name="crash_summary_message">Sõnum</string>
@@ -3430,7 +3430,7 @@
     <string name="crash_report">Teata</string>
     <string name="crash_continue">Jätka</string>
     <string name="crash_report_copied">Täielik aruanne on kopeeritud. Kleepige see väljale Logid.</string>
-    <string name="ui_crashed_last_session">Flow jooksis eelmisel seansil kokku</string>
+    <string name="ui_crashed_last_session">GFlow jooksis eelmisel seansil kokku</string>
     <string name="ui_copy_log_description">Kopeerige allolev logi ja kleepige see probleemi lahendamiseks GitHub.</string>
     <string name="ui_search_settings">Otsinguseaded…</string>
     <string name="ui_custom_interest_title">Lisa kohandatud huvi</string>
@@ -3438,7 +3438,7 @@
     <string name="ui_custom_interest_hint">Kohandatud huvi (nt džäss, astrofüüsika)</string>
     <string name="ui_add_interest">Lisa huvi</string>
     <string name="ui_version">Versioon %1$s</string>
-    <string name="update_download_prompt">Saadaval on Flow uus versioon (%1$s). Kas laadida alla uusim APK?</string>
+    <string name="update_download_prompt">Saadaval on GFlow uus versioon (%1$s). Kas laadida alla uusim APK?</string>
     <string name="ui_instrumental">I N S T R U M E N T A L</string>
     <string name="ui_playlist_empty">Esitusloend on tühi</string>
     <plurals name="ui_downloading_videos">
@@ -3505,7 +3505,7 @@
     <string name="notification_downloading">Allalaadimine: %1$s</string>
     <string name="notification_download_complete">Allalaadimine on lõpetatud</string>
     <string name="notification_download_failed">Allalaadimine ebaõnnestus</string>
-    <string name="notification_channel_downloads_name">Flow allalaadimised</string>
+    <string name="notification_channel_downloads_name">GFlow allalaadimised</string>
     <string name="notification_download_paused">Peatatud – %1$s</string>
     <string name="notification_download_paused_hint">jätkamiseks puudutage</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3525,10 +3525,10 @@
     </plurals>
     <string name="notification_update_available">Saadaval värskendus: %1$s</string>
     <string name="notification_tap_to_update">Puudutage uusimale versioonile värskendamiseks.</string>
-    <string name="update_downloading_notification">Flow %1$s allalaadimine</string>
-    <string name="update_ready_notification">Flow %1$s on valmis</string>
+    <string name="update_downloading_notification">GFlow %1$s allalaadimine</string>
+    <string name="update_ready_notification">GFlow %1$s on valmis</string>
     <string name="update_ready_notification_text">Kinnitatud. Puudutage installimiseks.</string>
-    <string name="update_title">Flow %1$s on siin</string>
+    <string name="update_title">GFlow %1$s on siin</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Mitte praegu</string>
     <string name="update_skip_version">Jäta see versioon vahele</string>
@@ -3544,7 +3544,7 @@
     <string name="update_failed_network">Allalaadimine peatus. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="update_failed_storage">Värskenduse jaoks pole piisavalt ruumi.</string>
     <string name="update_failed_checksum">Fail ei vastanud väljalasele, mistõttu see kustutati. Proovi uuesti.</string>
-    <string name="update_failed_package">Fail ei olnud Flow värskendus, mistõttu see kustutati.</string>
+    <string name="update_failed_package">Fail ei olnud GFlow värskendus, mistõttu see kustutati.</string>
     <string name="update_failed_install">Android ei saanud värskendust installida. Proovi uuesti.</string>
     <string name="notification_watch_later_reminder">Vaadake hiljem meeldetuletust</string>
     <string name="notification_video_live">Video on otse-eetris</string>
@@ -3619,7 +3619,7 @@
         <item quantity="other">%1$d faili on peidetud</item>
     </plurals>
     <string name="local_manage">Halda</string>
-    <string name="local_partial_access_title">Flow näeb ainult teie valitud videoid</string>
+    <string name="local_partial_access_title">GFlow näeb ainult teie valitud videoid</string>
     <string name="local_partial_access_body">Ülejäänud vaatamiseks lubage juurdepääs kõigile videotele.</string>
     <string name="local_open_settings">Ava seaded</string>
     <string name="local_permission_denied_body">Lubage juurdepääs videotele ja muusikale rakenduse seadetes, et neid siin näha.</string>
@@ -3735,7 +3735,7 @@
     <string name="download_block_failed">Blokeerimine %1$s nurjus: %2$s</string>
     <string name="import_migrate_description">Viige oma tellimused ja ajalugu teistelt platvormidelt sujuvalt üle Flow-ile.</string>
     <string name="import_backup_restore">Varundamine ja taastamine</string>
-    <string name="import_manage_backups">Hallake oma Flow varukoopiaid</string>
+    <string name="import_manage_backups">Hallake oma GFlow varukoopiaid</string>
     <string name="import_external_services">Välisteenused</string>
     <string name="import_other_youtube_clients">Import teistest YouTube klientidest</string>
     <string name="imported_successfully">%1$s imporditi edukalt</string>
@@ -3922,7 +3922,7 @@
     <string name="settings_section_watched">Vaatas videoid</string>
     <string name="settings_section_sharing">Jagamine</string>
     <string name="settings_section_links">Lingid</string>
-    <string name="content_settings_open_links_title">Avage YouTube lingid rakenduses Flow</string>
+    <string name="content_settings_open_links_title">Avage YouTube lingid rakenduses GFlow</string>
     <string name="content_settings_open_links_subtitle">Valige, millised lingid siin avanevad</string>
     <string name="content_settings_open_links_all">Sees iga YouTube aadressi jaoks</string>
     <string name="content_settings_open_links_some">Sees %1$d / %2$d aadressi puhul</string>
@@ -3974,7 +3974,7 @@
     <string name="settings_storage_access_summary">Võimaldab lisada ka teiste rakenduste salvestatud kohalike meediumifailide loendisse</string>
     <string name="settings_storage_usage">%1$s vaba %2$s-st</string>
     <string name="settings_location_default">Vaikimisi</string>
-    <string name="settings_music_folder_label">Muusika / Flow</string>
+    <string name="settings_music_folder_label">Muusika / GFlow</string>
     <string name="settings_keywords_downloads">võrguühenduseta salvestamine, kaust, salvestusruum, sd-kaart</string>
     <string name="settings_section_notification_types">Anna mulle teada</string>
     <string name="settings_keywords_notifications">hoiatused, push, uued üleslaadimised, taustakontrollid, lühikesed püksid</string>
@@ -4014,7 +4014,7 @@
     <string name="settings_changelog_all_releases">Kõik versioonid saidil GitHub</string>
     <string name="settings_changelog_expand">Kuva muudatused</string>
     <string name="settings_changelog_collapse">Peida muudatused</string>
-    <string name="settings_creator_role">Flow looja ja arendaja</string>
+    <string name="settings_creator_role">GFlow looja ja arendaja</string>
     <string name="device_info_section_device">Seade</string>
     <string name="device_info_section_system">Süsteem</string>
     <string name="device_info_section_display">Ekraan</string>
@@ -4065,7 +4065,7 @@
     <string name="settings_custom_theme_start_from">Alustage alates</string>
     <string name="settings_custom_theme_count">%1$d / %2$d teemast</string>
     <string name="settings_custom_theme_empty">Kohandatud teemasid veel pole</string>
-    <string name="settings_custom_theme_empty_body">Alustage mis tahes paletist või importige see, mis on tehtud Flow Desktopis.</string>
+    <string name="settings_custom_theme_empty_body">Alustage mis tahes paletist või importige see, mis on tehtud GFlow Desktopis.</string>
     <string name="settings_custom_theme_import_failed">Selles failis pole kehtivaid teemasid</string>
     <string name="settings_custom_theme_limit">Saate hoida kuni %1$d teemat</string>
     <string name="settings_custom_theme_exported">Teema eksporditud</string>
@@ -4097,9 +4097,9 @@
     <string name="settings_custom_theme_in_use">Kasutuses</string>
     <string name="settings_custom_theme_export_failed">Teemat ei õnnestunud salvestada</string>
     <string name="taste_title">Sinu maitse</string>
-    <string name="taste_summary">Kuidas Flow teid näeb ja mis teie voogu kujundab</string>
+    <string name="taste_summary">Kuidas GFlow teid näeb ja mis teie voogu kujundab</string>
     <string name="taste_keywords">isik, profiil, algoritm, soovitused, huvid, aju, mootor, juhtimiskeskus</string>
-    <string name="taste_card_hint">Vaadake, kuidas Flow teid näeb</string>
+    <string name="taste_card_hint">Vaadake, kuidas GFlow teid näeb</string>
     <string name="taste_card_loading">Teie profiili lugemine</string>
     <string name="taste_shape_header">Maitse kuju</string>
     <string name="taste_shape_description">Teie profiil võrreldes sellega, mida te praegusel kellaajal vaatate</string>
@@ -4143,16 +4143,16 @@
     <string name="taste_export_music">Ekspordi muusikaprofiil</string>
     <string name="taste_import_music">Importige muusikaprofiili</string>
     <string name="taste_reset_music">Lähtestage muusikaprofiil</string>
-    <string name="taste_reset_video_body">Flow unustab, mida ta teie videotest ja otsingutest õppis. Ajalugu, meeldimised, esitusloendid ja peidetud üksused jäävad alles ning Home kasutab neid endiselt.</string>
+    <string name="taste_reset_video_body">GFlow unustab, mida ta teie videotest ja otsingutest õppis. Ajalugu, meeldimised, esitusloendid ja peidetud üksused jäävad alles ning Home kasutab neid endiselt.</string>
     <string name="taste_reset_music_title">Kas lähtestada muusikaprofiil?</string>
-    <string name="taste_reset_music_body">See puhastab Flow teie muusikast õpitu ja alustab uuesti nullist. Teie kokkuvõte jääb alles.</string>
+    <string name="taste_reset_music_body">See puhastab GFlow teie muusikast õpitu ja alustab uuesti nullist. Teie kokkuvõte jääb alles.</string>
     <string name="taste_trait_now">Nüüd %1$s</string>
     <string name="taste_reset_done">Profiili lähtestamine</string>
     <string name="diagnostics_engine_header">Mootori üksikasjad</string>
     <string name="diagnostics_engine_queries_none">Veel mitte ühtegi</string>
     <string name="taste_starter_searches">Stardiotsingud</string>
-    <string name="taste_starter_searches_detail">%1$s. Kasutatakse seni, kuni Flow õpib, mida te vaatate.</string>
-    <string name="recap_title">Flow Kokkuvõte</string>
+    <string name="taste_starter_searches_detail">%1$s. Kasutatakse seni, kuni GFlow õpib, mida te vaatate.</string>
+    <string name="recap_title">GFlow Kokkuvõte</string>
     <string name="recap_summary">Mida sa vaatasid ja kuulasid kuust kuusse</string>
     <string name="recap_keywords">pakitud, statistika, statistika, kokkuvõte, aasta ülevaade, vaatamisaeg, kuulamisaeg, enim vaadatud, parimad esitajad</string>
     <string name="recap_period_month">Kuu</string>
@@ -4161,7 +4161,7 @@
     <string name="recap_source_all">Kõik</string>
     <string name="recap_source_video">Videod</string>
     <string name="recap_source_music">Muusika</string>
-    <string name="recap_total_time">Aeg asukohas Flow</string>
+    <string name="recap_total_time">Aeg asukohas GFlow</string>
     <string name="recap_delta_up">%1$s rohkem kui varem</string>
     <string name="recap_delta_down">%1$s vähem kui varem</string>
     <string name="recap_delta_same">Umbes sama, mis varem</string>
@@ -4239,7 +4239,7 @@
         <item quantity="other">%d videot</item>
     </plurals>
     <string name="recap_empty_title">Teie kokkuvõte algab nüüd</string>
-    <string name="recap_empty_body">Flow säilitab selle statistika ainult selles seadmes. Vaadake ja kuulake mõnda aega ja need täituvad.</string>
+    <string name="recap_empty_body">GFlow säilitab selle statistika ainult selles seadmes. Vaadake ja kuulake mõnda aega ja need täituvad.</string>
     <string name="recap_period_empty">Selle perioodi kohta pole midagi salvestatud</string>
     <string name="recap_insights_title">Mis silma paistis</string>
     <string name="recap_insight_night_owl">Öökull</string>
@@ -4303,8 +4303,8 @@
     <string name="playlist_exported">Esitusloend on salvestatud</string>
     <string name="playlist_export_failed">Esitusloendit ei saanud salvestada</string>
     <string name="playlist_share_failed">Esitusloendit ei saanud jagada</string>
-    <string name="playlist_import_not_a_playlist">See fail ei ole Flow esitusloend</string>
-    <string name="playlist_import_too_new">See esitusloend vajab Flow uuemat versiooni</string>
+    <string name="playlist_import_not_a_playlist">See fail ei ole GFlow esitusloend</string>
+    <string name="playlist_import_too_new">See esitusloend vajab GFlow uuemat versiooni</string>
     <string name="playlist_import_empty">Selles esitusloendis pole imporditavaid videoid</string>
     <string name="playlist_import_unreadable">Seda faili ei õnnestunud lugeda</string>
     <plurals name="playlist_imported">
@@ -4507,7 +4507,7 @@
     <string name="scrobbling_import">Importige oma parimad artistid</string>
     <string name="scrobbling_import_summary">Lisab teie lemmikute hulka teie enim mängitud artistid</string>
     <string name="scrobbling_import_offer_title">Kas kujundate oma muusikat rakendusega %1$s?</string>
-    <string name="scrobbling_import_offer_body">Flow lisab teie lemmikesitajate hulka teie viimase aasta 20 enim mängitud artisti. Saate mõne neist hiljem eemaldada.</string>
+    <string name="scrobbling_import_offer_body">GFlow lisab teie lemmikesitajate hulka teie viimase aasta 20 enim mängitud artisti. Saate mõne neist hiljem eemaldada.</string>
     <string name="scrobbling_import_action">Import</string>
     <string name="scrobbling_import_later">Mitte praegu</string>
     <plurals name="scrobbling_import_done">

@@ -48,6 +48,7 @@ import io.github.aedev.flow.innertube.models.response.PlayerResponse
 import io.github.aedev.flow.innertube.models.response.ResolveUrlResponse
 import io.github.aedev.flow.innertube.models.response.SearchResponse
 import io.github.aedev.flow.innertube.models.response.channelVideoCountText
+import io.github.aedev.flow.innertube.pages.AccountBrowsePage
 import io.github.aedev.flow.innertube.pages.AlbumPage
 import io.github.aedev.flow.innertube.pages.ArtistItemsContinuationPage
 import io.github.aedev.flow.innertube.pages.ArtistItemsPage
@@ -128,6 +129,7 @@ import io.github.aedev.flow.innertube.pages.search.toSearchResultsPage
 import io.github.aedev.flow.innertube.pages.stringOrNull
 import io.github.aedev.flow.innertube.pages.throwIfRefused
 import io.github.aedev.flow.innertube.pages.timedLyricLines
+import io.github.aedev.flow.innertube.pages.toAccountBrowsePage
 import io.github.aedev.flow.innertube.pages.toCommentRepliesPage
 import io.github.aedev.flow.innertube.pages.toLiveMetadataUpdate
 import io.github.aedev.flow.innertube.pages.toMixPlaylistPage
@@ -2639,6 +2641,19 @@ object YouTube {
                 ?.activeAccountHeaderRenderer
                 ?.toAccountInfo()!!
         }
+
+    /** A signed-in youtube.com feed: [ACCOUNT_HOME] or [ACCOUNT_CHANNELS], or the page after [continuation]. */
+    suspend fun accountBrowse(
+        browseId: String?,
+        continuation: String? = null,
+    ): Result<AccountBrowsePage> =
+        runCatching {
+            check(cookie != null) { "Not signed in" }
+            innerTube.accountBrowse(currentWebClient(), browseId, continuation).parsedJson().toAccountBrowsePage()
+        }
+
+    const val ACCOUNT_HOME = "FEwhat_to_watch"
+    const val ACCOUNT_CHANNELS = "FEchannels"
 
     suspend fun getMediaInfo(videoId: String): Result<MediaInfo> =
         runCatching {

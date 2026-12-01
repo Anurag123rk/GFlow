@@ -7,6 +7,7 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import io.github.aedev.flow.R
 import io.github.aedev.flow.data.account.YouTubeAccount
 import io.github.aedev.flow.data.account.YouTubeAccountManager
+import io.github.aedev.flow.data.account.YouTubeAccountSync
 import io.github.aedev.flow.ui.screens.settings.SettingsViewModel
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
@@ -23,11 +24,15 @@ internal class YouTubeAccountViewModel
     constructor(
         @ApplicationContext private val context: Context,
         private val manager: YouTubeAccountManager,
+        private val sync: YouTubeAccountSync,
     ) : SettingsViewModel() {
         val account: StateFlow<YouTubeAccount?> = manager.account
 
         private val _working = MutableStateFlow(false)
         val working: StateFlow<Boolean> = _working.asStateFlow()
+
+        private val _syncing = MutableStateFlow(false)
+        val syncing: StateFlow<Boolean> = _syncing.asStateFlow()
 
         private val _messages = Channel<String>(Channel.BUFFERED)
         val messages: Flow<String> = _messages.receiveAsFlow()
@@ -45,9 +50,36 @@ internal class YouTubeAccountViewModel
                     .onSuccess { account ->
                         val label = account.name ?: account.email ?: context.getString(R.string.youtube_account_signed_in)
                         _messages.send(context.getString(R.string.youtube_account_sign_in_done, label))
+                        runSubscriptionSync()
                     }.onFailure { _messages.send(context.getString(R.string.youtube_account_sign_in_failed)) }
                 _working.value = false
             }
+        }
+
+        fun syncSubscriptions() {
+            if (_working.value) return
+            _working.value = true
+            viewModelScope.launch {
+                runSubscriptionSync()
+                _working.value = false
+            }
+        }
+
+        private suspend fun runSubscriptionSync() {
+            _syncing.value = true
+            sync
+                .syncSubscriptions()
+                .onSuccess { result ->
+                    _messages.send(
+                        context.resources.getQuantityString(
+                            R.plurals.youtube_account_subscriptions_synced,
+                            result.added,
+                            result.added,
+                            result.onYouTube,
+                        ),
+                    )
+                }.onFailure { _messages.send(context.getString(R.string.youtube_account_subscriptions_failed)) }
+            _syncing.value = false
         }
 
         fun refresh() {

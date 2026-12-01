@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="subscriptions_search_placeholder">सब्सक्रिप्शनस में से खोजें..।</string>
     <string name="top_bar_subscriptions_title">सदस्यताएँ</string>
     <string name="view_all_button_label">सभी</string>
@@ -164,7 +164,7 @@
     <string name="new_update_available">नया अपडेट उपलब्ध</string>
     <string name="update_available_template">%1$s अब उपलब्ध है</string>
     <string name="release_notes">रिलीज़ नोट्स</string>
-    <string name="update_flow">Flow अपडेट करें</string>
+    <string name="update_flow">GFlow अपडेट करें</string>
     <string name="maybe_later">बाद में शायद</string>
     <string name="nav_home">होम</string>
     <string name="nav_shorts">Shorts</string>
@@ -198,7 +198,7 @@
     <string name="chapters">अध्याय</string>
     <string name="artist">कलाकार</string>
     <string name="playlist">प्लेलिस्ट</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="personalized_feed">आपकी व्यक्तिगत फ़ीड</string>
     <string name="import_newpipe_backup">NewPipe बैकअप आयात करें</string>
@@ -267,10 +267,10 @@
     <string name="peace_and_quiet">शांति और सन्नाटा</string>
     <string name="notifications_empty_body">आप अपडेटेड हैं! आपकी सब्सक्रिप्शनस से नए अपडेट यहाँ दिखेंगे।</string>
     <string name="settings_title">सेटिंग्स</string>
-    <string name="settings_flow_engine_header">Flow इंजन</string>
+    <string name="settings_flow_engine_header">GFlow इंजन</string>
     <string name="settings_active_learning">सक्रिय शिक्षण</string>
-    <string name="settings_reset_brain_title">Flow व्यक्तित्व रीसेट करें?</string>
-    <string name="settings_reset_brain_body">यह आपकी \'Flow ब्रेन\' रुचि प्रोफ़ाइल को पूरी तरह से मिटा देगा।\n\n• सभी सीखे गए विषय भूल जाएंगे।\n• व्यक्तित्व लक्षण तटस्थ पर रीसेट हो जाएंगे।\n• अनुशंसाएँ डिफ़ॉल्ट पर वापस आ जाएंगी।\n\nयह क्रिया पूर्ववत नहीं की जा सकती।</string>
+    <string name="settings_reset_brain_title">GFlow व्यक्तित्व रीसेट करें?</string>
+    <string name="settings_reset_brain_body">यह आपकी \'GFlow ब्रेन\' रुचि प्रोफ़ाइल को पूरी तरह से मिटा देगा।\n\n• सभी सीखे गए विषय भूल जाएंगे।\n• व्यक्तित्व लक्षण तटस्थ पर रीसेट हो जाएंगे।\n• अनुशंसाएँ डिफ़ॉल्ट पर वापस आ जाएंगी।\n\nयह क्रिया पूर्ववत नहीं की जा सकती।</string>
     <string name="settings_reset_everything">सब कुछ रीसेट करें</string>
     <string name="settings_analyzing_interactions">आपके अंतःक्रियाओं का विश्लेषण किया जा रहा है..।</string>
     <string name="settings_view_analytics">एनालिटिक्स देखें</string>
@@ -280,7 +280,7 @@
     <string name="settings_header_about">ऐप के बारे में</string>
     <string name="settings_header_notifications">सूचनाएँ</string>
     <string name="settings_item_notifications">सूचना प्राथमिकताएँ</string>
-    <string name="settings_item_notifications_subtitle">नियंत्रित करें कि Flow कौन सी सूचनाएँ भेज सकता है</string>
+    <string name="settings_item_notifications_subtitle">नियंत्रित करें कि GFlow कौन सी सूचनाएँ भेज सकता है</string>
     <string name="notif_settings_title">सूचना प्राथमिकताएँ</string>
     <string name="notif_type_new_videos">नए वीडियो</string>
     <string name="notif_type_new_videos_subtitle">जब सब्सक्राइब किए चैनल नए वीडियो अपलोड करें तो सूचित करें</string>
@@ -289,7 +289,7 @@
     <string name="notif_type_reminders">स्क्रीन समय अनुस्मारक</string>
     <string name="notif_type_reminders_subtitle">समय प्रबंधन से सोने और ब्रेक अनुस्मारक</string>
     <string name="notif_type_updates">ऐप अपडेट</string>
-    <string name="notif_type_updates_subtitle">जब Flow का नया संस्करण उपलब्ध हो तो सूचित करें</string>
+    <string name="notif_type_updates_subtitle">जब GFlow का नया संस्करण उपलब्ध हो तो सूचित करें</string>
     <string name="notif_type_general">सामान्य सूचनाएँ</string>
     <string name="notif_type_general_subtitle">विविध ऐप अलर्ट और घोषणाएँ</string>
     <string name="notif_system_settings">सिस्टम सूचना सेटिंग्स</string>
@@ -298,7 +298,7 @@
     <string name="notif_check_interval">नए वीडियो जांच अंतराल</string>
     <string name="notif_check_interval_subtitle_template">हर %s में जाँच करें</string>
     <string name="notif_check_interval_dialog_title">जांच अंतराल</string>
-    <string name="notif_check_interval_dialog_body">Flow आपके सब्सक्राइब किए चैनलों से नए वीडियो के लिए दिन में कितनी बार जाँच करता है।</string>
+    <string name="notif_check_interval_dialog_body">GFlow आपके सब्सक्राइब किए चैनलों से नए वीडियो के लिए दिन में कितनी बार जाँच करता है।</string>
     <string name="notif_interval_15m">15 मिनट</string>
     <string name="notif_interval_30m">30 मिनट</string>
     <string name="notif_interval_1h">1 घंटा</string>
@@ -331,15 +331,15 @@
     <string name="settings_item_export_data_subtitle">अपने डेटा का बैकअप लें</string>
     <string name="settings_item_import_data">डेटा आयात करें</string>
     <string name="settings_item_import_data_subtitle">बैकअप से पुनर्स्थापित करें या अन्य ऐप्स से आयात करें</string>
-    <string name="settings_item_about_flow">Flow के बारे में</string>
+    <string name="settings_item_about_flow">GFlow के बारे में</string>
     <string name="settings_item_about_flow_subtitle">संस्करण, लाइसेंस, योगदानकर्ता</string>
     <string name="settings_item_support">सहायता और दान</string>
-    <string name="settings_item_support_subtitle">Flow के विकास में सहायता करें</string>
+    <string name="settings_item_support_subtitle">GFlow के विकास में सहायता करें</string>
     <string name="settings_region_dialog_title">क्षेत्र चुनें</string>
     <string name="settings_export_success">डेटा सफलतापूर्वक निर्यात किया गया</string>
     <string name="settings_export_failed">निर्यात विफल: %1$s</string>
     <string name="appearance_title">दिखावट</string>
-    <string name="appearance_subtitle">अपने Flow अनुभव को निजीकृत करें</string>
+    <string name="appearance_subtitle">अपने GFlow अनुभव को निजीकृत करें</string>
     <string name="appearance_current_theme">वर्तमान थीम</string>
     <string name="appearance_category_all">सभी</string>
     <string name="appearance_category_light">हल्का</string>
@@ -349,7 +349,7 @@
     <string name="app_icon_picker_subtitle">लॉन्चर आइकन शैली चुनें। परिवर्तन तुरंत प्रभावी होगा और लॉन्चर संक्षेप में ताज़ा होगा।</string>
     <string name="app_icon_picker_warning">⚠ ध्यान दें: आइकन बदलने पर Android सिस्टम तंत्र का उपयोग होता है जो होम स्क्रीन से ऐप शॉर्टकट को अस्थायी रूप से हटा सकता है। यदि आवश्यक हो तो इसे वापस जोड़ने के लिए लॉन्चर को लंबे समय तक दबाएँ।</string>
     <string name="app_icon_apply_toast">आइकन अपडेट किया गया — आपका लॉन्चर ताज़ा होगा</string>
-    <string name="icon_name_flow_red">Flow लाल</string>
+    <string name="icon_name_flow_red">GFlow लाल</string>
     <string name="icon_name_amoled">AMOLED गहरा</string>
     <string name="icon_name_monochrome">एकवर्णी</string>
     <string name="icon_name_ghost">प्रेत</string>
@@ -394,8 +394,8 @@
     <string name="theme_desc_sky_blue">खुला और हवादार</string>
     <string name="theme_name_cream_paper">क्रीम पेपर</string>
     <string name="theme_desc_cream_paper">गर्म और आरामदायक</string>
-    <string name="theme_name_classic_dark">Flow क्लासिक गहरा</string>
-    <string name="theme_desc_classic_dark">YouTube के लाल रंग के साथ Flow का मूल पैलेट</string>
+    <string name="theme_name_classic_dark">GFlow क्लासिक गहरा</string>
+    <string name="theme_desc_classic_dark">YouTube के लाल रंग के साथ GFlow का मूल पैलेट</string>
     <string name="theme_name_true_black">शाह काला</string>
     <string name="theme_desc_true_black">शुद्ध OLED</string>
     <string name="theme_name_midnight">मध्यरात्रि</string>
@@ -715,12 +715,12 @@
     <string name="period_six_months">6 महीने</string>
     <string name="period_one_year">1 वर्ष</string>
     <string name="import_data_title">डेटा आयात करें</string>
-    <string name="import_flow_backup_success">Flow बैकअप सफलतापूर्वक आयात किया गया</string>
-    <string name="import_flow_backup_failed_template">Flow बैकअप आयात करने में विफल: %1$s</string>
+    <string name="import_flow_backup_success">GFlow बैकअप सफलतापूर्वक आयात किया गया</string>
+    <string name="import_flow_backup_failed_template">GFlow बैकअप आयात करने में विफल: %1$s</string>
     <string name="import_newpipe_failed_template">NewPipe बैकअप आयात करने में विफल: %1$s</string>
     <string name="import_youtube_failed_template">YouTube बैकअप आयात करने में विफल: %1$s</string>
-    <string name="import_flow_backup_item_title">Flow बैकअप आयात करें</string>
-    <string name="import_flow_backup_desc">Flow बैकअप फ़ाइल से अपना इतिहास, सेटिंग्स और सब्सक्रिप्शनस पुनर्स्थापित करें।</string>
+    <string name="import_flow_backup_item_title">GFlow बैकअप आयात करें</string>
+    <string name="import_flow_backup_desc">GFlow बैकअप फ़ाइल से अपना इतिहास, सेटिंग्स और सब्सक्रिप्शनस पुनर्स्थापित करें।</string>
     <string name="import_from_newpipe">NewPipe से आयात करें</string>
     <string name="import_from_newpipe_desc">NewPipe से एक्सपोर्ट की गई फ़ाइल (JSON) से सब्सक्रिप्शनें आयात करें।</string>
     <string name="import_from_libretube">LibreTube से आयात करें</string>
@@ -762,8 +762,8 @@
     <string name="location_dialog_subtitle">चुनें कि डाउनलोड की गई फ़ाइलें आपके डिवाइस पर कहाँ सहेजी जाएँ।</string>
     <string name="location_preset_header">पूर्वनिर्धारित स्थान</string>
     <string name="location_custom_header">कस्टम स्थान</string>
-    <string name="location_downloads_label">डाउनलोड / Flow</string>
-    <string name="location_movies_label">मूवीज़ / Flow</string>
+    <string name="location_downloads_label">डाउनलोड / GFlow</string>
+    <string name="location_movies_label">मूवीज़ / GFlow</string>
     <string name="location_internal_app_label">आंतरिक ऐप संग्रहण</string>
     <string name="location_internal_app_desc">ऐप की निजी फ़ाइलें — यदि आप ऐप अनइंस्टॉल करते हैं तो फ़ाइलें हट सकती हैं</string>
     <string name="location_custom_saf_label">ब्राउज़ करें…</string>
@@ -777,8 +777,8 @@
     <string name="location_badge_active">सक्रिय</string>
     <string name="select_threads_count_desc">थ्रेड्स की संख्या चुनें (1-8):</string>
     <string name="support_donations_title">सहायता और दान</string>
-    <string name="support_flow_dev_title">Flow विकास का समर्थन करें</string>
-    <string name="support_flow_dev_desc">यदि आप Flow को उपयोगी पाते हैं और इसके विकास का समर्थन करना चाहते हैं, तो आप Open Collective, Patreon या नीचे दिए गए पतों पर दान कर सकते हैं। आपका समर्थन परियोजना को जीवित रखने में मदद करता है!</string>
+    <string name="support_flow_dev_title">GFlow विकास का समर्थन करें</string>
+    <string name="support_flow_dev_desc">यदि आप GFlow को उपयोगी पाते हैं और इसके विकास का समर्थन करना चाहते हैं, तो आप Open Collective, Patreon या नीचे दिए गए पतों पर दान कर सकते हैं। आपका समर्थन परियोजना को जीवित रखने में मदद करता है!</string>
     <string name="thank_you_support_message">आपके समर्थन के लिए धन्यवाद! ❤️</string>
     <string name="address_copied_toast">पता क्लिपबोर्ड पर कॉपी किया गया</string>
     <string name="donation_address_clip_label">दान पता</string>
@@ -789,7 +789,7 @@
     <string name="newpipe_extractor_subtitle">कोर निष्कर्षण लाइब्रेरी</string>
     <string name="about_license">लाइसेंस</string>
     <string name="about_changelog">परिवर्तन सूची</string>
-    <string name="whats_new_in_flow">Flow में नया क्या है</string>
+    <string name="whats_new_in_flow">GFlow में नया क्या है</string>
     <string name="about_device_info">डिवाइस जानकारी</string>
     <string name="gnu_license_full_title">GNU जनरल पब्लिक लाइसेंस</string>
     <string name="loading_ellipsis">लोड हो रहा है..।</string>
@@ -830,7 +830,7 @@
     <string name="playlist_empty_desc">अपनी प्लेलिस्ट बनाने के लिए\nवीडियो प्लेयर से वीडियो जोड़ें</string>
     <string name="delete_playlist_dialog_title">प्लेलिस्ट हटाएँ?</string>
     <string name="delete_playlist_dialog_text">यह \'%1$s\' और उसके सभी वीडियो को स्थायी रूप से हटा देगा।</string>
-    <string name="welcome_to_flow">Flow में आपका स्वागत है</string>
+    <string name="welcome_to_flow">GFlow में आपका स्वागत है</string>
     <string name="onboarding_subtitle">हमें बताएँ कि आप किस चीज़ में रुचि रखते हैं</string>
     <string name="onboarding_instructions">अपने अनुभव को निजीकृत करने के लिए कम से कम 3 विषय चुनें</string>
     <string name="btn_skip_for_now">अभी के लिए छोड़ें</string>
@@ -847,7 +847,7 @@
     <string name="category_creative">रचनात्मक</string>
     <string name="category_science_nature">विज्ञान और प्रकृति</string>
     <string name="category_news_current_events">समाचार और वर्तमान घटनाएँ</string>
-    <string name="flow_control_center">Flow नियंत्रण केंद्र</string>
+    <string name="flow_control_center">GFlow नियंत्रण केंद्र</string>
     <string name="action_refresh">ताज़ा करें</string>
     <string name="loading_neural_matrix">न्यूरल मैट्रिक्स लोड हो रहा है..।</string>
     <string name="neural_interest_map_subtitle">आपका तंत्रिका रुचि मानचित्र</string>
@@ -870,7 +870,7 @@
     <string name="stats_topics">विषय</string>
     <string name="empty_bubble_cloud_message">अपने इंटरेस्ट नेबुला को आबाद करने के लिए कुछ वीडियो देखें!</string>
     <string name="export_profile_data">प्रोफ़ाइल डेटा निर्यात करें</string>
-    <string name="flow_neural_profile_export_subject">Flow तंत्रिका प्रोफ़ाइल निर्यात</string>
+    <string name="flow_neural_profile_export_subject">GFlow तंत्रिका प्रोफ़ाइल निर्यात</string>
     <string name="screen_title_music_library">संगीत लाइब्रेरी</string>
     <string name="header_your_collection">आपका संग्रह</string>
     <string name="subtitle_liked_music">आपके पसंदीदा गीत</string>
@@ -1026,13 +1026,13 @@
     <string name="check_for_updates">अपडेट्स के लिए जाँचें</string>
     <string name="check_for_updates_subtitle">नया वर्शन चेक करने के लिए टैप करें</string>
     <string name="checking_for_updates">अपडेट की जाँच की जा रही है…</string>
-    <string name="flow_is_up_to_date">Flow अपडेटेड है!</string>
+    <string name="flow_is_up_to_date">GFlow अपडेटेड है!</string>
     <string name="update_check_failed">अपडेट की जाँच नहीं की जा सकी। अपना कनेक्शन जाँचें।</string>
     <string name="export_engine_data">इंजन प्रोफ़ाइल निर्यात करें</string>
     <string name="export_engine_data_subtitle">अपने AI व्यक्तित्व और सीखने के डेटा का बैकअप लें</string>
     <string name="export_engine_success">इंजन प्रोफ़ाइल सफलतापूर्वक निर्यात की गई</string>
     <string name="export_engine_failed">इंजन प्रोफ़ाइल निर्यात करने में विफल</string>
-    <string name="import_engine_data">Flow इंजन डेटा आयात करें</string>
+    <string name="import_engine_data">GFlow इंजन डेटा आयात करें</string>
     <string name="import_engine_data_desc">बैकअप फ़ाइल से अपनी AI व्यक्तित्व प्रोफ़ाइल पुनर्स्थापित करें</string>
     <string name="import_engine_success">इंजन प्रोफ़ाइल सफलतापूर्वक पुनर्स्थापित की गई</string>
     <string name="import_engine_failed">इंजन प्रोफ़ाइल आयात करने में विफल</string>
@@ -1053,7 +1053,7 @@
     <string name="error_not_available">वीडियो उपलब्ध नहीं</string>
     <string name="error_not_available_hint">हो सकता है कि यह वीडियो डिलीट हो गया है, प्राइवेट कर दिया गया है, या YouTube ने इसे हटा दिया है।</string>
     <string name="error_not_supported">कंटेंट टाइप समर्थित नहीं</string>
-    <string name="error_not_supported_hint">इस फ़ॉर्मेट या कंटेंट टाइप को Flow में नहीं चलाया जा सकता।</string>
+    <string name="error_not_supported_hint">इस फ़ॉर्मेट या कंटेंट टाइप को GFlow में नहीं चलाया जा सकता।</string>
     <string name="error_no_internet">कोई इंटरनेट कनेक्शन नहीं है</string>
     <string name="error_no_internet_hint">अपना वाई-फ़ाई या मोबाइल डेटा जांचें और फिर से कोशिश करें।</string>
     <string name="error_timeout">कनेक्शन का समय समाप्त</string>
@@ -1071,7 +1071,7 @@
     <string name="error_playback_failed">प्लेबैक विफल रहा</string>
     <string name="error_playback_failed_hint">एक अनपेक्षित प्लेयर त्रुटि हुई है। कृपया फिर से कोशिश करें।</string>
     <string name="error_extraction_failed">वीडियो डेटा पार्स करने में विफल</string>
-    <string name="error_extraction_failed_hint">YouTube ने अपना प्रारूप अपडेट किया होगा। Flow को जल्द ही अपडेट किया जाएगा —कृपया बाद में फिर से कोशिश करें।</string>
+    <string name="error_extraction_failed_hint">YouTube ने अपना प्रारूप अपडेट किया होगा। GFlow को जल्द ही अपडेट किया जाएगा —कृपया बाद में फिर से कोशिश करें।</string>
     <string name="error_generic">वीडियो लोड करने में विफल</string>
     <string name="error_generic_hint">एक अज्ञात त्रुटि हुई। कृपया पुनः प्रयास करें।</string>
     <string name="player_settings_overlay_controls">ओवरले कंट्रोल्स</string>
@@ -1115,7 +1115,7 @@
     <string name="copy_logs">लॉग कॉपी करें</string>
     <string name="logs_copied">लॉग कॉपी किए गए</string>
     <string name="logs_copy_failed">लॉग कॉपी नहीं किए जा सके</string>
-    <string name="channel_error_log_clip_label">Flow चैनल त्रुटि लॉग</string>
+    <string name="channel_error_log_clip_label">GFlow चैनल त्रुटि लॉग</string>
     <string name="collaborators">सहयोगी</string>
     <string name="collaborator">सहयोगी</string>
     <string name="channel_and_more_template">%1$s और %2$d अधिक</string>
@@ -1126,7 +1126,7 @@
     <string name="local_media_scanning">आपके डिवाइस को स्कैन किया जा रहा है…</string>
     <string name="local_media_empty_body">इस डिवाइस पर स्टोर किए गए वीडियो और संगीत यहाँ दिखाई देंगे।</string>
     <string name="local_media_permission_title">अनुमति आवश्यक है</string>
-    <string name="local_media_permission_body">Flow को स्थानीय वीडियो और संगीत खोजने और चलाने की अनुमति देने के लिए अपने मीडिया तक पहुँच दें।</string>
+    <string name="local_media_permission_body">GFlow को स्थानीय वीडियो और संगीत खोजने और चलाने की अनुमति देने के लिए अपने मीडिया तक पहुँच दें।</string>
     <string name="local_media_grant">पहुँच दें</string>
     <string name="search_watch_history">देखने का इतिहास खोजें</string>
     <string name="history_filter_all_years">सभी वर्ष</string>
@@ -1242,10 +1242,10 @@
     <string name="audio_bitrate_kbps_template">%1$d केबीपीएस</string>
     <string name="explicit_badge">ई</string>
     <string name="check_out_short_template">इस संक्षिप्त को देखें: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow इस प्रकार का लिंक नहीं खोल सकता</string>
+    <string name="link_not_supported">GFlow इस प्रकार का लिंक नहीं खोल सकता</string>
     <string name="content_settings_share_without_text_title">बिना पाठ के लिंक साझा करें</string>
     <string name="content_settings_share_without_text_subtitle">\"इस वीडियो को देखें\" संदेश के बिना, केवल वीडियो लिंक साझा करें</string>
-    <string name="music_service_disabled">संगीत नहीं चल सकता. इस डिवाइस पर Flow की संगीत सेवा बंद है।</string>
+    <string name="music_service_disabled">संगीत नहीं चल सकता. इस डिवाइस पर GFlow की संगीत सेवा बंद है।</string>
     <string name="quick_action_watched">देखे</string>
     <string name="quick_action_go_to">जाओ</string>
     <string name="quick_action_artists">कलाकार</string>
@@ -1364,7 +1364,7 @@
     <string name="player_time_separator">/</string>
     <string name="you">आप</string>
     <string name="downloads_recover_title">पहले के इंस्टॉल से डाउनलोड ढूंढें</string>
-    <string name="downloads_recover_body">Flow डाउनलोड को Download/Flow और Music/Flow में सेव करता है। वहां सहेजी गई पिछली इंस्टॉल फ़ाइलों को सूचीबद्ध करने के लिए, वीडियो और ऑडियो तक पहुंच की अनुमति दें।</string>
+    <string name="downloads_recover_body">GFlow डाउनलोड को Download/Flow और Music/Flow में सेव करता है। वहां सहेजी गई पिछली इंस्टॉल फ़ाइलों को सूचीबद्ध करने के लिए, वीडियो और ऑडियो तक पहुंच की अनुमति दें।</string>
     <string name="downloads_recover_allow">उपयोग की अनुमति दें</string>
     <string name="downloads_recover_dismiss">अभी नहीं</string>
     <plurals name="downloads_recovered_count">
@@ -1503,7 +1503,7 @@
         <item quantity="other">यह %d सूचनाएं हटा देता है. आप इसे पूर्ववत नहीं कर सकते।</item>
     </plurals>
     <string name="notifications_clear_confirm">सभी साफ करें</string>
-    <string name="deep_flow_mode_title">डीप Flow मोड</string>
+    <string name="deep_flow_mode_title">डीप GFlow मोड</string>
     <string name="deep_flow_mode_subtitle">ब्राउज़ करते समय सीखना रोकें</string>
     <string name="deep_flow_learning_paused">सीखना रुक गया</string>
     <string name="deep_flow_expires_in">%s में समाप्त होता है</string>
@@ -1511,18 +1511,18 @@
     <string name="deep_flow_expire_duration_subtitle">%s के बाद सीखना स्वचालित रूप से फिर से शुरू हो जाता है</string>
     <string name="deep_flow_save_history_title">इतिहास देखने के लिए सहेजें</string>
     <string name="deep_flow_save_history_subtitle">सिफ़ारिशें सिखाए बिना देखने का इतिहास रखें</string>
-    <string name="deep_flow_scrobble_title">डीप Flow के दौरान स्क्रोबल</string>
-    <string name="taste_learning_paused">डीप Flow चालू है, सीखना रुका हुआ है</string>
+    <string name="deep_flow_scrobble_title">डीप GFlow के दौरान स्क्रोबल</string>
+    <string name="taste_learning_paused">डीप GFlow चालू है, सीखना रुका हुआ है</string>
     <string name="deep_flow_scrobble_subtitle">Last.fm, Libre.fm और ListenBrainz पर सुनना जारी रखें</string>
     <string name="deep_flow_on_search_title">खोज पर दिखाएँ</string>
-    <string name="deep_flow_on_search_subtitle">हाल की खोजों के ऊपर एक डीप Flow स्विच</string>
-    <string name="deep_flow_long_press_hint">डीप Flow स्विच करने के लिए होम पर Flow लोगो या नाम को देर तक दबाएँ</string>
+    <string name="deep_flow_on_search_subtitle">हाल की खोजों के ऊपर एक डीप GFlow स्विच</string>
+    <string name="deep_flow_long_press_hint">डीप GFlow स्विच करने के लिए होम पर GFlow लोगो या नाम को देर तक दबाएँ</string>
     <string name="deep_flow_dialog_title">विराम अवधि</string>
     <string name="deep_flow_dialog_body">कब तक सीखना रुका रहना चाहिए?</string>
-    <string name="deep_flow_enabled_message">डीप Flow सक्षम</string>
-    <string name="deep_flow_disabled_message">डीप Flow अक्षम</string>
-    <string name="deep_flow_expired_message">डीप Flow टाइमर समाप्त हो गया</string>
-    <string name="deep_flow_active_until_disabled">डीप Flow तब तक सक्रिय रहता है जब तक आप इसे बंद नहीं करते</string>
+    <string name="deep_flow_enabled_message">डीप GFlow सक्षम</string>
+    <string name="deep_flow_disabled_message">डीप GFlow अक्षम</string>
+    <string name="deep_flow_expired_message">डीप GFlow टाइमर समाप्त हो गया</string>
+    <string name="deep_flow_active_until_disabled">डीप GFlow तब तक सक्रिय रहता है जब तक आप इसे बंद नहीं करते</string>
     <string name="deep_flow_duration_never">कभी नहीं</string>
     <string name="deep_flow_duration_1h">1 घंटा</string>
     <string name="deep_flow_duration_2h">2 घंटे</string>
@@ -1538,9 +1538,9 @@
     <string name="notif_type_shorts">Shorts</string>
     <string name="notif_type_shorts_subtitle">सदस्यता से नए वीडियो अलर्ट में Shorts शामिल करें</string>
     <string name="notif_master_toggle">सूचनाएं सक्षम करें</string>
-    <string name="notif_master_toggle_subtitle">Flow को पृष्ठभूमि में नए वीडियो की जांच करने दें</string>
+    <string name="notif_master_toggle_subtitle">GFlow को पृष्ठभूमि में नए वीडियो की जांच करने दें</string>
     <string name="notif_background_restricted_title">पृष्ठभूमि की जाँच प्रतिबंधित है</string>
-    <string name="notif_background_restricted_subtitle">Android चेक को ब्लॉक कर देता है जबकि Flow बंद हो जाता है। पृष्ठभूमि गतिविधि की अनुमति देने के लिए टैप करें।</string>
+    <string name="notif_background_restricted_subtitle">Android चेक को ब्लॉक कर देता है जबकि GFlow बंद हो जाता है। पृष्ठभूमि गतिविधि की अनुमति देने के लिए टैप करें।</string>
     <string name="notif_check_interval_disabled">पृष्ठभूमि अधिसूचना जाँच अक्षम हैं</string>
     <string name="notif_check_interval_off_new_videos">नए वीडियो बंद होने पर बंद</string>
     <string name="settings_item_proxy">प्रॉक्सी सेटिंग्स</string>
@@ -1612,8 +1612,8 @@
     <string name="appearance_system_defaults_subtitle">चुनें कि जब आपका डिवाइस प्रकाश और अंधेरे मोड के बीच स्विच करता है तो कौन सी थीम का उपयोग किया जाएगा।</string>
     <string name="appearance_system_light_theme">लाइट मोड थीम</string>
     <string name="appearance_system_dark_theme">डार्क मोड थीम</string>
-    <string name="icon_name_flow_light">Flow लाइट</string>
-    <string name="icon_name_flow_play">Flow प्ले</string>
+    <string name="icon_name_flow_light">GFlow लाइट</string>
+    <string name="icon_name_flow_play">GFlow प्ले</string>
     <string name="icon_name_material_sky">भौतिक आकाश</string>
     <string name="icon_name_material_mint">सामग्री टकसाल</string>
     <string name="icon_name_expressive_scallop">घोंघा</string>
@@ -1770,9 +1770,9 @@
     <string name="content_settings_home_subscriptions_subtitle">आपके द्वारा अनुसरण किए जाने वाले चैनलों के वीडियो को होम में मिलाएं</string>
     <string name="settings_section_watch_history">इतिहास देखो</string>
     <string name="pause_watch_history_title">देखने का इतिहास रोकें</string>
-    <string name="pause_watch_history_subtitle">आप जो देखते हैं उसे सहेजना बंद करें. डीप Flow भी सीखना रोक देता है</string>
+    <string name="pause_watch_history_subtitle">आप जो देखते हैं उसे सहेजना बंद करें. डीप GFlow भी सीखना रोक देता है</string>
     <string name="content_settings_show_app_logo_title">ऐप लोगो आइकन दिखाएं</string>
-    <string name="content_settings_show_app_logo_subtitle">होम टॉप बार में Flow लोगो दिखाएँ</string>
+    <string name="content_settings_show_app_logo_subtitle">होम टॉप बार में GFlow लोगो दिखाएँ</string>
     <string name="content_settings_header_shorts">Shorts</string>
     <string name="content_settings_shorts_content_title">Shorts दिखाएँ</string>
     <string name="content_settings_shorts_content_subtitle">Shorts को हर जगह छिपाएँ। सहेजे गए Shorts और इतिहास रखा गया है।</string>
@@ -1824,7 +1824,7 @@
     <string name="content_settings_subs_collaborations_title">सहयोग</string>
     <string name="content_settings_subs_collaborations_subtitle">आपके द्वारा फ़ॉलो किए जाने वाले चैनलों से बनाए गए वीडियो</string>
     <string name="content_settings_nav_order_title">टैब क्रम और डिफ़ॉल्ट</string>
-    <string name="content_settings_nav_order_subtitle">पुन: व्यवस्थित करने के लिए खींचें। वह टैब चुनें जिस पर Flow खुलता है।</string>
+    <string name="content_settings_nav_order_subtitle">पुन: व्यवस्थित करने के लिए खींचें। वह टैब चुनें जिस पर GFlow खुलता है।</string>
     <string name="nav_downloads">डाउनलोड</string>
     <string name="settings_downloads_nav_tab_title">नेविगेशन में डाउनलोड टैब</string>
     <string name="settings_downloads_nav_tab_subtitle">नेविगेशन बार में एक डाउनलोड टैब जोड़ें</string>
@@ -1861,8 +1861,8 @@
     <string name="proxy_settings_invalid_port">1 और 65535 के बीच एक वैध प्रॉक्सी पोर्ट दर्ज करें।</string>
     <string name="proxy_settings_saved">प्रॉक्सी सेटिंग्स सहेजी गईं</string>
     <string name="pip_listen_in_background">पृष्ठभूमि में सुनो</string>
-    <string name="player_settings_keep_playing_after_swipe">Flow बंद करने के बाद खेलना जारी रखें</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">जब आप Flow को हाल के ऐप्स से दूर स्वाइप करते हैं तो प्लेबैक जारी रहता है</string>
+    <string name="player_settings_keep_playing_after_swipe">GFlow बंद करने के बाद खेलना जारी रखें</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">जब आप GFlow को हाल के ऐप्स से दूर स्वाइप करते हैं तो प्लेबैक जारी रहता है</string>
     <string name="player_settings_shorts_background_play">Shorts बैकग्राउंड प्ले</string>
     <string name="player_settings_shorts_background_play_subtitle">जब ऐप बैकग्राउंड में हो तो Shorts चलाना जारी रखें</string>
     <string name="player_settings_shorts_pip">Shorts पिक्चर-इन-पिक्चर</string>
@@ -1920,14 +1920,14 @@
     <string name="player_settings_header_video">वीडियो</string>
     <string name="player_settings_subtitle_language">पसंदीदा उपशीर्षक भाषा</string>
     <string name="player_settings_subtitle_language_dialog_title">उपशीर्षक भाषा</string>
-    <string name="player_settings_subtitle_language_dialog_body">उपलब्ध होने पर इस भाषा में कैप्शन खुलते हैं। अन्यथा Flow मौजूदा ट्रैक का अनुवाद करता है।</string>
+    <string name="player_settings_subtitle_language_dialog_body">उपलब्ध होने पर इस भाषा में कैप्शन खुलते हैं। अन्यथा GFlow मौजूदा ट्रैक का अनुवाद करता है।</string>
     <string name="player_settings_subtitle_language_none">कोई वरीयता नहीं</string>
     <string name="player_settings_subtitle_language_none_desc">वीडियो ऑफ़र को ट्रैक करने वाले पहले कैप्शन का उपयोग करें</string>
     <string name="player_settings_auto_enable_subtitles">कैप्शन स्वचालित रूप से चालू करें</string>
     <string name="player_settings_auto_enable_subtitles_subtitle">अपनी पसंदीदा भाषा में कैप्शन चालू करें</string>
     <string name="player_settings_video_codec">डिफ़ॉल्ट वीडियो कोडेक</string>
     <string name="player_settings_video_codec_dialog_title">डिफ़ॉल्ट वीडियो कोडेक</string>
-    <string name="player_settings_video_codec_dialog_body">कोडेक Flow पहले चुनता है। आप अभी भी गुणवत्ता मेनू से कोई भी कोडेक चुन सकते हैं। H.264 अधिकांश डिवाइसों पर सबसे सहजता से चलता है। AV1 और VP9 कम डेटा का उपयोग करते हैं लेकिन अधिक पावर की आवश्यकता होती है।</string>
+    <string name="player_settings_video_codec_dialog_body">कोडेक GFlow पहले चुनता है। आप अभी भी गुणवत्ता मेनू से कोई भी कोडेक चुन सकते हैं। H.264 अधिकांश डिवाइसों पर सबसे सहजता से चलता है। AV1 और VP9 कम डेटा का उपयोग करते हैं लेकिन अधिक पावर की आवश्यकता होती है।</string>
     <string name="player_settings_video_codec_auto_desc">ऐप को चुनने दें (H.264 को प्राथमिकता दें)</string>
     <string name="player_settings_video_codec_fallback">फ़ॉलबैक कोडेक</string>
     <string name="player_settings_video_codec_fallback_auto">स्वचालित</string>
@@ -1988,7 +1988,7 @@
     <string name="cache_videos_size_title">वीडियो कैश आकार</string>
     <string name="cache_songs_size_title">गीत कैश आकार</string>
     <string name="cache_artwork_size_title">कलाकृति कैश आकार</string>
-    <string name="cache_size_applies_on_restart">अगली बार Flow प्रारंभ होने पर लागू होता है।</string>
+    <string name="cache_size_applies_on_restart">अगली बार GFlow प्रारंभ होने पर लागू होता है।</string>
     <string name="cd_short_watched">देखे</string>
     <string name="shorts_linked_video">संबंधित वीडियो</string>
     <plurals name="topics_count_template">
@@ -2127,10 +2127,10 @@
         <item quantity="one">%1$d धागा</item>
         <item quantity="other">%1$d धागे</item>
     </plurals>
-    <string name="support_flow_open_collective">Open Collective पर Flow का समर्थन करें</string>
-    <string name="support_flow_patreon">Patreon पर Flow का समर्थन करें</string>
-    <string name="donation_prompt_title">Flow का आनंद ले रहे हैं?</string>
-    <string name="donation_prompt_message">Flow मुफ़्त, खुला स्रोत और विज्ञापन-मुक्त है। यदि इसने आपके फ़ोन पर एक स्थान अर्जित किया है, तो थोड़ा सा समर्थन इसे चालू रखता है।</string>
+    <string name="support_flow_open_collective">Open Collective पर GFlow का समर्थन करें</string>
+    <string name="support_flow_patreon">Patreon पर GFlow का समर्थन करें</string>
+    <string name="donation_prompt_title">GFlow का आनंद ले रहे हैं?</string>
+    <string name="donation_prompt_message">GFlow मुफ़्त, खुला स्रोत और विज्ञापन-मुक्त है। यदि इसने आपके फ़ोन पर एक स्थान अर्जित किया है, तो थोड़ा सा समर्थन इसे चालू रखता है।</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">विकास का समर्थन करें</string>
     <string name="donation_prompt_later">शायद बाद में</string>
@@ -2193,7 +2193,7 @@
     <string name="onboarding_step_interests">रुचियाँ</string>
     <string name="onboarding_step_channels">चैनल</string>
     <string name="onboarding_step_import">आयात</string>
-    <string name="onboarding_import_source_flow">Flow बैकअप</string>
+    <string name="onboarding_import_source_flow">GFlow बैकअप</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">यहां सब कुछ वैकल्पिक है. सेटिंग्स में समान आयात हैं।</string>
     <string name="onboarding_import_done">आयातित</string>
@@ -2215,7 +2215,7 @@
         <item quantity="one">%d अधिक चुनें</item>
         <item quantity="other">%d अधिक चुनें</item>
     </plurals>
-    <string name="onboarding_welcome_title">Flow को अपना बनाएं</string>
+    <string name="onboarding_welcome_title">GFlow को अपना बनाएं</string>
     <string name="onboarding_welcome_subtitle">आपको जो पसंद है उसके इर्द-गिर्द वीडियो और संगीत। सेटअप में एक मिनट लगता है।</string>
     <string name="onboarding_alerts_title">कोई भी अपलोड न चूकें</string>
     <string name="onboarding_alerts_subtitle">जब आपके चैनल पोस्ट करें तो सतर्क रहें।</string>
@@ -2244,7 +2244,7 @@
     <string name="persona_initiate_title">पहल</string>
     <string name="persona_initiate_description">बस चल ही रहे हैं। आपकी प्रोफ़ाइल अभी भी बन रही है।</string>
     <string name="persona_audiophile_title">ऑडियोफाइल</string>
-    <string name="persona_audiophile_description">आप Flow का उपयोग अधिकतर संगीत के लिए करते हैं। वाइब ही सब कुछ है।</string>
+    <string name="persona_audiophile_description">आप GFlow का उपयोग अधिकतर संगीत के लिए करते हैं। वाइब ही सब कुछ है।</string>
     <string name="persona_livewire_title">द लाइववायर</string>
     <string name="persona_livewire_description">आपको लाइवस्ट्रीम और प्रीमियर की कच्ची ऊर्जा पसंद है।</string>
     <string name="persona_night_owl_title">रात का उल्लू</string>
@@ -2314,7 +2314,7 @@
     <string name="settings_resume_from_headphones_title">हेडफोन से फिर से शुरू करें</string>
     <string name="settings_resume_from_headphones_summary">हेडफ़ोन पर एक प्ले बटन आपके पिछले गानों को पुनः आरंभ करता है</string>
     <string name="playback_background_restricted_title">पृष्ठभूमि गतिविधि प्रतिबंधित है</string>
-    <string name="playback_background_restricted_subtitle">जब आप इसे दूर स्वाइप करेंगे तो आपका फ़ोन Flow बंद हो सकता है। इसकी अनुमति देने के लिए टैप करें।</string>
+    <string name="playback_background_restricted_subtitle">जब आप इसे दूर स्वाइप करेंगे तो आपका फ़ोन GFlow बंद हो सकता है। इसकी अनुमति देने के लिए टैप करें।</string>
     <string name="settings_music_side_swipes_title">स्पीड और वॉल्यूम स्वाइप</string>
     <string name="settings_music_side_swipes_summary">गति के लिए बाईं ओर स्वाइप करें, वॉल्यूम के लिए दाईं ओर</string>
     <string name="music_watch_video_desc">वीडियो प्लेयर में संगीत वीडियो खोलें</string>
@@ -2457,7 +2457,7 @@
     <string name="eq_bass_boost">मंद्र को बढ़ाना</string>
     <string name="eq_edit">तुल्यकारक संपादित करें</string>
     <string name="eq_system">सिस्टम तुल्यकारक</string>
-    <string name="eq_system_desc">Flow के अपने इक्वलाइज़र में जोड़ता है</string>
+    <string name="eq_system_desc">GFlow के अपने इक्वलाइज़र में जोड़ता है</string>
     <string name="eq_graph_description">प्रतिक्रिया वक्र, %1$d बैंड। किसी बिंदु को बदलने के लिए उसे खींचें।</string>
     <string name="eq_graph_hint">बैंड जोड़ने के लिए वक्र को टैप करें</string>
     <string name="eq_name">नाम</string>
@@ -2521,7 +2521,7 @@
     <string name="download_menu_style_compact_desc">संपादन योग्य शीर्षक, ड्रॉपडाउन और थ्रेड गिनती</string>
     <string name="download_ask_every_time_title">हर बार पूछो</string>
     <string name="download_ask_every_time_summary">बंद होने पर, डाउनलोड आपकी डाउनलोड गुणवत्ता का उपयोग करता है</string>
-    <string name="share_download_with_flow">Flow के साथ डाउनलोड करें</string>
+    <string name="share_download_with_flow">GFlow के साथ डाउनलोड करें</string>
     <string name="share_download_not_a_video">साझा लिंक से केवल वीडियो डाउनलोड किए जा सकते हैं</string>
     <string name="downloads_storage_card_title">भंडारण सारांश</string>
     <string name="downloads_storage_card_summary">डाउनलोड के शीर्ष पर प्रयुक्त और निःशुल्क स्थान दिखाएँ</string>
@@ -2577,7 +2577,7 @@
     <string name="subtitle_timing_step_template">%1$s एस</string>
     <string name="download_subtitle_file">उपशीर्षक फ़ाइल</string>
     <string name="download_subtitle_file_subtitle">मेनू के बिना डाउनलोड किए गए वीडियो के बगल में अपनी उपशीर्षक भाषा में कैप्शन सहेजें</string>
-    <string name="subtitle_add_file_failed">Flow उस फ़ाइल को उपशीर्षक के रूप में नहीं पढ़ सकता है</string>
+    <string name="subtitle_add_file_failed">GFlow उस फ़ाइल को उपशीर्षक के रूप में नहीं पढ़ सकता है</string>
     <string name="dlna_cast_to_device">डिवाइस पर कास्ट करें</string>
     <string name="dlna_no_devices">इस नेटवर्क पर कोई DLNA/UPnP रेंडरर नहीं मिला।\n\nसुनिश्चित करें कि आपका टीवी या मीडिया प्लेयर (वीएलसी, कोडी, आदि) एक ही वाई-फाई नेटवर्क पर है और मीडिया रेंडरर मोड सक्षम है।</string>
     <string name="dlna_searching">DLNA डिवाइस खोज रहे हैं..।</string>
@@ -2646,16 +2646,16 @@
     <string name="linked_consent_ask">हर बार पूछें</string>
     <string name="linked_consent_allowed">अनुमत</string>
     <string name="linked_consent_declined">अनुमति नहीं</string>
-    <string name="linked_intro">इस डिवाइस को अपने Flow सिंक सर्वर, WebDAV फ़ोल्डर, या अपने वाई-फाई नेटवर्क के माध्यम से अपने अन्य डिवाइस के साथ सिंक में रखें। आपके डिवाइस पर सब कुछ एन्क्रिप्टेड है; कोई भी सर्वर इसे नहीं पढ़ सकता।</string>
+    <string name="linked_intro">इस डिवाइस को अपने GFlow सिंक सर्वर, WebDAV फ़ोल्डर, या अपने वाई-फाई नेटवर्क के माध्यम से अपने अन्य डिवाइस के साथ सिंक में रखें। आपके डिवाइस पर सब कुछ एन्क्रिप्टेड है; कोई भी सर्वर इसे नहीं पढ़ सकता।</string>
     <string name="linked_create_title">एक समूह बनाएं</string>
-    <string name="linked_create_body">Flow सिंक सर्वर पर, WebDAV फ़ोल्डर में या इस नेटवर्क पर लिंक करना प्रारंभ करें</string>
+    <string name="linked_create_body">GFlow सिंक सर्वर पर, WebDAV फ़ोल्डर में या इस नेटवर्क पर लिंक करना प्रारंभ करें</string>
     <string name="linked_where_title">आपके डिवाइस कहाँ सिंक होने चाहिए?</string>
     <string name="linked_restore_where_title">समूह कहाँ है?</string>
-    <string name="linked_where_server">एक Flow सिंक सर्वर</string>
+    <string name="linked_where_server">एक GFlow सिंक सर्वर</string>
     <string name="linked_where_server_body">आपका अपना सर्वर: लाइव अपडेट और सबसे तेज़ सिंक। इसके पते और व्यवस्थापक टोकन की आवश्यकता है</string>
     <string name="linked_where_webdav">एक WebDAV फ़ोल्डर</string>
     <string name="linked_where_webdav_body">नेक्स्टक्लाउड या कोई अन्य WebDAV सर्वर। फ़ोल्डर का पता, उपयोगकर्ता नाम और पासवर्ड चाहिए</string>
-    <string name="linked_webdav_body">केवल Flow के लिए एक खाली फ़ोल्डर का उपयोग करें। लॉगिन केवल इस डिवाइस के सुरक्षित भंडारण में रखा जाता है, और आपके द्वारा लिंक किए गए डिवाइस को सौंप दिया जाता है।</string>
+    <string name="linked_webdav_body">केवल GFlow के लिए एक खाली फ़ोल्डर का उपयोग करें। लॉगिन केवल इस डिवाइस के सुरक्षित भंडारण में रखा जाता है, और आपके द्वारा लिंक किए गए डिवाइस को सौंप दिया जाता है।</string>
     <string name="linked_webdav_url">फ़ोल्डर का पता</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">उपयोगकर्ता नाम</string>
@@ -2791,7 +2791,7 @@
     <string name="linked_profile_add_body">इस डिवाइस पर एक नई प्रोफ़ाइल इसके साथ समन्वयित होती है।</string>
     <string name="linked_profile_add">जोड़ना</string>
     <string name="linked_profile_limit">इस डिवाइस में पहले से ही %1$d प्रोफ़ाइल हैं।</string>
-    <string name="linked_profile_switch_body">केवल उपयोग में आने वाली प्रोफ़ाइल ही सिंक करना शुरू कर सकती है, इसलिए Flow पहले इसमें पुनरारंभ होता है। फिर वहां सिंकिंग ऑन कर दें।</string>
+    <string name="linked_profile_switch_body">केवल उपयोग में आने वाली प्रोफ़ाइल ही सिंक करना शुरू कर सकती है, इसलिए GFlow पहले इसमें पुनरारंभ होता है। फिर वहां सिंकिंग ऑन कर दें।</string>
     <string name="linked_profile_switch">सिंक पर स्विच करें</string>
     <string name="sync_default_only_title">सिंक करने के लिए %1$s पर स्विच करें</string>
     <string name="sync_devices_subtitle">स्थानीय वाई-फ़ाई पर लाइब्रेरी, इतिहास और प्रोफ़ाइल को सिंक करें</string>
@@ -2862,12 +2862,12 @@
     <string name="sync_error_peer_also_receive">अन्य डिवाइस भी प्राप्त करने के लिए सेट है। इसे भेजें पर सेट करें, फिर पुनः प्रयास करें।</string>
     <string name="sync_error_qr_expired">यह संहिता की समयसीमा समाप्त हो गई है। दूसरे डिवाइस से नया डिवाइस बनाने के लिए कहें। यदि कोड तुरंत समाप्त होते रहते हैं, तो जांच लें कि दोनों डिवाइस पर दिनांक और समय सही हैं।</string>
     <string name="sync_error_qr_wrong_version">अन्य डिवाइस पर असंगत ऐप संस्करण।</string>
-    <string name="sync_error_qr_not_flow">यह वैध Flow कनेक्शन डेटा जैसा नहीं दिखता है।</string>
+    <string name="sync_error_qr_not_flow">यह वैध GFlow कनेक्शन डेटा जैसा नहीं दिखता है।</string>
     <string name="sync_error_qr_bad_address">कनेक्शन डेटा में वैध नेटवर्क पता गुम है।</string>
-    <string name="sync_error_qr_not_local">यह कोड आपके स्थानीय नेटवर्क से बाहर इंगित करता है, इसलिए Flow इससे कनेक्ट नहीं होगा। केवल अपने डिवाइस द्वारा दिखाए गए कोड का उपयोग करें।</string>
+    <string name="sync_error_qr_not_local">यह कोड आपके स्थानीय नेटवर्क से बाहर इंगित करता है, इसलिए GFlow इससे कनेक्ट नहीं होगा। केवल अपने डिवाइस द्वारा दिखाए गए कोड का उपयोग करें।</string>
     <string name="sync_error_no_peer">कोड समाप्त होने से पहले कोई डिवाइस कनेक्ट नहीं हुआ. जांचें कि दोनों डिवाइस एक ही वाई-फ़ाई पर हैं, फिर पुनः प्रयास करें।</string>
     <string name="sync_error_unreachable">अन्य डिवाइस तक नहीं पहुंच सका. जांचें कि दोनों डिवाइस एक ही वाई-फ़ाई पर हैं और कोई वीपीएन या फ़ायरवॉल कनेक्शन को अवरुद्ध नहीं कर रहा है।</string>
-    <string name="sync_error_timeout">दूसरे डिवाइस ने प्रत्युत्तर देना बंद कर दिया. Flow को दोनों डिवाइस पर खुला रखें और पुनः प्रयास करें।</string>
+    <string name="sync_error_timeout">दूसरे डिवाइस ने प्रत्युत्तर देना बंद कर दिया. GFlow को दोनों डिवाइस पर खुला रखें और पुनः प्रयास करें।</string>
     <string name="sync_error_peer_closed">दूसरे डिवाइस ने कनेक्शन बंद कर दिया. किसी संदेश के लिए इसकी जाँच करें, फिर पुनः प्रयास करें।</string>
     <string name="sync_error_corrupted">रास्ते में डेटा क्षतिग्रस्त हो गया था. पुनः प्रयास करें।</string>
     <string name="sync_error_apply_failed">डेटा आ गया लेकिन सहेजा नहीं जा सका. इस डिवाइस पर कुछ भी नहीं बदला गया।</string>
@@ -2875,7 +2875,7 @@
     <string name="sync_error_code_not_confirmed">सत्यापन कोड की पुष्टि नहीं की गई थी, इसलिए कुछ भी स्थानांतरित नहीं किया गया था।</string>
     <string name="sync_error_code_rejected">अन्य डिवाइस ने सत्यापन कोड की पुष्टि नहीं की, इसलिए कुछ भी स्थानांतरित नहीं किया गया।</string>
     <string name="sync_error_declined">विलय को अस्वीकार कर दिया गया था. कुछ भी स्थानांतरित नहीं किया गया।</string>
-    <string name="sync_error_protocol">दोनों डिवाइस सिंक चरणों पर सहमत नहीं हो सके। दोनों डिवाइस पर Flow अपडेट करें और पुनः प्रयास करें।</string>
+    <string name="sync_error_protocol">दोनों डिवाइस सिंक चरणों पर सहमत नहीं हो सके। दोनों डिवाइस पर GFlow अपडेट करें और पुनः प्रयास करें।</string>
     <string name="sync_error_peer">दूसरे डिवाइस ने एक समस्या बताई: %1$s</string>
     <string name="sync_step_title_send">भेजना</string>
     <string name="sync_step_title_receive">प्राप्त करें</string>
@@ -2899,8 +2899,8 @@
     <string name="sync_collection_likes_body">वीडियो और संगीत को पसंद और नापसंद किया गया।</string>
     <string name="sync_collection_subscriptions_body">जिन चैनलों को आप फ़ॉलो करते हैं।</string>
     <string name="sync_collection_settings_body">प्लेबैक, उपस्थिति और डाउनलोड प्राथमिकताएँ।</string>
-    <string name="sync_collection_recommendation_profile_body">आप जो देखते हैं उसके बारे में Flow ने क्या सीखा है।</string>
-    <string name="sync_collection_music_profile_body">आप जो सुनते हैं उसके बारे में Flow ने क्या सीखा है।</string>
+    <string name="sync_collection_recommendation_profile_body">आप जो देखते हैं उसके बारे में GFlow ने क्या सीखा है।</string>
+    <string name="sync_collection_music_profile_body">आप जो सुनते हैं उसके बारे में GFlow ने क्या सीखा है।</string>
     <string name="sync_waiting_for_peer">अन्य डिवाइस के कनेक्ट होने की प्रतीक्षा की जा रही है…</string>
     <string name="sync_cancel_session">समन्वयन रद्द करें</string>
     <string name="sync_expires_label">QR कोड समाप्त हो रहा है</string>
@@ -2987,7 +2987,7 @@
     <string name="settings_item_diagnostics">निदान</string>
     <string name="settings_item_diagnostics_subtitle">त्रुटि लॉग और क्रैश रिपोर्ट देखें</string>
     <string name="diagnostics_title">निदान</string>
-    <string name="diagnostics_report_subject">Flow डायग्नोस्टिक्स रिपोर्ट</string>
+    <string name="diagnostics_report_subject">GFlow डायग्नोस्टिक्स रिपोर्ट</string>
     <string name="diagnostics_tab_session">सत्र लॉग</string>
     <string name="diagnostics_tab_crashes">दुर्घटना रिपोर्ट</string>
     <string name="diagnostics_copy">रिपोर्ट कॉपी करें</string>
@@ -2997,7 +2997,7 @@
     <string name="diagnostics_clear_confirm_body">सभी सहेजी गई क्रैश रिपोर्ट हटा दी जाएंगी. इसे असंपादित नहीं किया जा सकता है।</string>
     <string name="diagnostics_reset_session">YouTube सत्र रीसेट करें</string>
     <string name="diagnostics_reset_session_confirm_title">YouTube सत्र रीसेट करें?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow एक नई प्लेबैक पहचान बनाएगा। यदि वीडियो एक मिनट के बाद बंद हो जाता है या नहीं चलता है तो इसे आज़माएँ।\n\nएक या दो मिनट तक प्लेबैक कठिन हो सकता है। आपका सहेजा गया डेटा प्रभावित नहीं होगा।</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow एक नई प्लेबैक पहचान बनाएगा। यदि वीडियो एक मिनट के बाद बंद हो जाता है या नहीं चलता है तो इसे आज़माएँ।\n\nएक या दो मिनट तक प्लेबैक कठिन हो सकता है। आपका सहेजा गया डेटा प्रभावित नहीं होगा।</string>
     <string name="diagnostics_reset_session_done">YouTube सत्र रीसेट। पुनः प्रयास करने के लिए वीडियो पुनः खोलें।</string>
     <string name="diagnostics_profiles_section">प्रोफ़ाइल (डीबग)</string>
     <string name="diagnostics_profiles_footer">केवल डिबग बनाता है। स्विच करने से ऐप पुनः प्रारंभ हो जाता है।</string>
@@ -3064,7 +3064,7 @@
     <string name="profiles_copy_subscriptions">सदस्यता</string>
     <string name="profiles_copy_subscriptions_summary">चैनल और चैनल समूह</string>
     <string name="profiles_copy_recommendations">सिफारिशों</string>
-    <string name="profiles_copy_recommendations_summary">Flow ने आपके स्वाद के बारे में क्या सीखा है</string>
+    <string name="profiles_copy_recommendations_summary">GFlow ने आपके स्वाद के बारे में क्या सीखा है</string>
     <string name="profiles_create_and_switch">बनाएं और स्विच करें</string>
     <string name="profiles_create">प्रोफ़ाइल बनाएं</string>
     <string name="profiles_save">बचाना</string>
@@ -3214,7 +3214,7 @@
     <string name="shorts_playback_speed">प्लेबैक गति</string>
     <string name="speed_normal">सामान्य</string>
     <string name="export_watch_history_title">इतिहास देखो</string>
-    <string name="export_watch_history_desc">YouTube-इतिहास JSON के रूप में निर्यात करें (LibreTube और Flow में आयात)</string>
+    <string name="export_watch_history_desc">YouTube-इतिहास JSON के रूप में निर्यात करें (LibreTube और GFlow में आयात)</string>
     <string name="history_export_failed">देखने का इतिहास निर्यात करने में विफल</string>
     <string name="history_delete_shorts">इतिहास से Shorts हटाएं</string>
     <string name="history_delete_shorts_title">Shorts हटाएं?</string>
@@ -3227,7 +3227,7 @@
     <string name="no_match_found">कोई मेल नहीं मिला</string>
     <string name="recognition_error">पहचान विफल रही</string>
     <string name="try_again">पुनः प्रयास करें</string>
-    <string name="search_in_flow">Flow में खोजें</string>
+    <string name="search_in_flow">GFlow में खोजें</string>
     <string name="recognition_search_history">पहचाने गए गाने खोजें</string>
     <string name="recognition_history_empty">मान्यता प्राप्त गाने यहां दिखाई देंगे</string>
     <string name="recognition_clear_history">इतिहास मिटा दें?</string>
@@ -3257,15 +3257,15 @@
     <string name="discord_presence_account">Discord खाता</string>
     <string name="discord_presence_privacy_section">गोपनीयता और खाता जोखिम</string>
     <string name="discord_presence_privacy_title">गोपनीयता</string>
-    <string name="discord_presence_privacy_body">Flow आपके द्वारा खेले जाने वाले खेल का शीर्षक, निर्माता, कलाकृति और प्रगति साझा करता है। डिफ़ॉल्ट रूप से बंद. आपका Discord टोकन एन्क्रिप्टेड है और कभी लॉग इन नहीं किया गया है।</string>
+    <string name="discord_presence_privacy_body">GFlow आपके द्वारा खेले जाने वाले खेल का शीर्षक, निर्माता, कलाकृति और प्रगति साझा करता है। डिफ़ॉल्ट रूप से बंद. आपका Discord टोकन एन्क्रिप्टेड है और कभी लॉग इन नहीं किया गया है।</string>
     <string name="discord_presence_gateway_warning">यह आधिकारिक लॉगिन के बजाय आपके Discord टोकन से साइन इन होता है। यह Discord की सेवा की शर्तों को तोड़ता है और आपके खाते को सीमित या प्रतिबंधित कर सकता है।</string>
     <string name="discord_presence_risk_dialog_title">Discord खाता जोखिम स्वीकार करें?</string>
-    <string name="discord_presence_risk_dialog_body">कनेक्ट करने से आपका Discord टोकन Flow मिलता है। यह इस डिवाइस पर एन्क्रिप्टेड रहता है और केवल Discord को भेजा जाता है। यह विधि Discord की सेवा की शर्तों को तोड़ती है, इसलिए आपका खाता सीमित या प्रतिबंधित किया जा सकता है।</string>
+    <string name="discord_presence_risk_dialog_body">कनेक्ट करने से आपका Discord टोकन GFlow मिलता है। यह इस डिवाइस पर एन्क्रिप्टेड रहता है और केवल Discord को भेजा जाता है। यह विधि Discord की सेवा की शर्तों को तोड़ती है, इसलिए आपका खाता सीमित या प्रतिबंधित किया जा सकता है।</string>
     <string name="discord_presence_risk_accept">मैं समझता हूं, कनेक्ट करें</string>
     <string name="discord_error_not_initialized">Discord रिच प्रेजेंस प्रारंभ नहीं हुआ है।</string>
     <string name="discord_error_enable_before_connect">खाता जोड़ने से पहले Discord रिच प्रेजेंस सक्षम करें।</string>
     <string name="discord_error_unavailable">इस बिल्ड में Discord रिच उपस्थिति अनुपलब्ध है।</string>
-    <string name="discord_error_open_flow">Discord कनेक्ट करने से पहले Flow खोलें।</string>
+    <string name="discord_error_open_flow">Discord कनेक्ट करने से पहले GFlow खोलें।</string>
     <string name="discord_error_connection_in_progress">एक Discord कनेक्शन पहले से ही प्रगति पर है।</string>
     <string name="discord_error_login_timeout">Discord साइन-इन का समय समाप्त हो गया।</string>
     <string name="discord_error_login_cancelled">Discord कनेक्शन रद्द कर दिया गया।</string>
@@ -3279,7 +3279,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Discord गेटवे दिल की धड़कन को स्वीकार नहीं किया गया।</string>
     <string name="discord_error_heartbeat_failed">Discord गेटवे दिल की धड़कन विफल रही।</string>
     <string name="discord_account_fallback">Discord उपयोगकर्ता</string>
-    <string name="discord_presence_playing_fallback">Flow में चल रहा है</string>
+    <string name="discord_presence_playing_fallback">GFlow में चल रहा है</string>
     <string name="discord_presence_by_creator">%1$s द्वारा</string>
     <string name="settings_item_interface_mode">इंटरफ़ेस मोड</string>
     <string name="settings_item_interface_mode_subtitle">स्वचालित, मोबाइल या टीवी लेआउट चुनें</string>
@@ -3292,7 +3292,7 @@
     <string name="interface_mode_tv_summary">हमेशा रिमोट-फ्रेंडली टेलीविज़न इंटरफ़ेस का उपयोग करें</string>
     <string name="tv_player_queue">कतार</string>
     <string name="tv_remote_guide_title">रिमोट और कीपैड गाइड</string>
-    <string name="tv_remote_guide_subtitle">सोफे से Flow को नेविगेट करने के लिए एक त्वरित संदर्भ</string>
+    <string name="tv_remote_guide_subtitle">सोफे से GFlow को नेविगेट करने के लिए एक त्वरित संदर्भ</string>
     <string name="tv_guide_navigation_title">मार्गदर्शन</string>
     <string name="tv_guide_search_title">खोजें और ब्राउज़ करें</string>
     <string name="tv_guide_playback_title">प्लेबैक</string>
@@ -3324,9 +3324,9 @@
     <string name="tv_guide_player_media">प्ले, पॉज़, पिछला, अगला, रिवाइंड, फ़ास्ट-फ़ॉरवर्ड और कैप्शन कुंजियाँ सीधे काम करती हैं।</string>
     <string name="tv_guide_player_back">पहले किसी पैनल या नियंत्रण को बंद करें; खिलाड़ी को छोड़ने के लिए फिर से दबाएँ।</string>
     <string name="widget_now_playing_label">अब खेल रहे हैं</string>
-    <string name="widget_now_playing_description">Flow में बज रहे संगीत को नियंत्रित करें</string>
+    <string name="widget_now_playing_description">GFlow में बज रहे संगीत को नियंत्रित करें</string>
     <string name="widget_quick_actions_label">त्वरित कार्रवाई</string>
-    <string name="widget_quick_actions_description">Flow खोजें और डाउनलोड, इतिहास या पहचान पर जाएं</string>
+    <string name="widget_quick_actions_description">GFlow खोजें और डाउनलोड, इतिहास या पहचान पर जाएं</string>
     <string name="widget_recognize_label">संगीत को पहचानो</string>
     <string name="widget_recognize_description">एक टैप से अपने आसपास बज रहे गाने को पहचानें</string>
     <string name="widget_turntable_label">टर्नटेबल</string>
@@ -3388,7 +3388,7 @@
     <string name="widget_week_title">पिछले 7 दिन</string>
     <string name="widget_week_top_artist">इस महीने के शीर्ष कलाकार</string>
     <string name="settings_widgets_title">विजेट</string>
-    <string name="settings_widgets_summary">अपनी होम स्क्रीन पर Flow लगाएं</string>
+    <string name="settings_widgets_summary">अपनी होम स्क्रीन पर GFlow लगाएं</string>
     <string name="settings_widgets_add_header">होम स्क्रीन में शामिल करें</string>
     <string name="settings_widgets_footer">इसे रखने के लिए किसी एक पर टैप करें, या अपनी होम स्क्रीन को देर तक दबाएँ।</string>
     <string name="settings_widgets_unsupported">आपका लॉन्चर ऐप्स के लिए विजेट नहीं जोड़ सकता. एक जोड़ने के लिए अपनी होम स्क्रीन को देर तक दबाएँ।</string>
@@ -3404,7 +3404,7 @@
     <string name="ui_navigate">नेविगेट</string>
     <string name="ui_options">विकल्प</string>
     <string name="ui_selected">चयनित</string>
-    <string name="ui_flow_logo">Flow लोगो</string>
+    <string name="ui_flow_logo">GFlow लोगो</string>
     <string name="ui_list_view">लिस्ट व्यू</string>
     <string name="ui_grid_view">जालक दृश्य</string>
     <string name="ui_back">पीछे</string>
@@ -3427,7 +3427,7 @@
     <string name="ui_no_crash_logs">कोई क्रैश लॉग नहीं</string>
     <string name="ui_copy_log">लॉग कॉपी करें</string>
     <string name="ui_clear_and_continue">साफ़ करें और जारी रखें</string>
-    <string name="crash_title">Flow अप्रत्याशित रूप से बंद हुआ</string>
+    <string name="crash_title">GFlow अप्रत्याशित रूप से बंद हुआ</string>
     <string name="crash_subtitle">यह रिपोर्ट आपके डिवाइस पर तब तक रहती है जब तक आप इसे साझा नहीं करते।</string>
     <string name="crash_summary_error">गलती</string>
     <string name="crash_summary_message">संदेश</string>
@@ -3440,7 +3440,7 @@
     <string name="crash_report">प्रतिवेदन</string>
     <string name="crash_continue">जारी रखना</string>
     <string name="crash_report_copied">पूरी रिपोर्ट कॉपी की गई. इसे लॉग्स फ़ील्ड में चिपकाएँ।</string>
-    <string name="ui_crashed_last_session">Flow पिछले सत्र में क्रैश हो गया</string>
+    <string name="ui_crashed_last_session">GFlow पिछले सत्र में क्रैश हो गया</string>
     <string name="ui_copy_log_description">नीचे दिए गए लॉग को कॉपी करें और इसे GitHub समस्या में पेस्ट करें ताकि इसे ठीक किया जा सके।</string>
     <string name="ui_search_settings">सेटिंग खोजें…</string>
     <string name="ui_custom_interest_title">कस्टम रुचि जोड़ें</string>
@@ -3448,7 +3448,7 @@
     <string name="ui_custom_interest_hint">कस्टम रुचि (जैसे जैज़, खगोल भौतिकी)</string>
     <string name="ui_add_interest">रुचि जोड़ें</string>
     <string name="ui_version">संस्करण %1$s</string>
-    <string name="update_download_prompt">Flow का एक नया संस्करण उपलब्ध है (%1$s). नवीनतम एपीके डाउनलोड करें?</string>
+    <string name="update_download_prompt">GFlow का एक नया संस्करण उपलब्ध है (%1$s). नवीनतम एपीके डाउनलोड करें?</string>
     <string name="ui_instrumental">आई एन एस टी आर यू एम ई एन टी ए एल</string>
     <string name="ui_playlist_empty">प्लेलिस्ट खाली है</string>
     <plurals name="ui_downloading_videos">
@@ -3515,7 +3515,7 @@
     <string name="notification_downloading">डाउनलोड हो रहा है: %1$s</string>
     <string name="notification_download_complete">डाउनलोड पूर्ण</string>
     <string name="notification_download_failed">डाउनलोड विफल रहा</string>
-    <string name="notification_channel_downloads_name">Flow डाउनलोड</string>
+    <string name="notification_channel_downloads_name">GFlow डाउनलोड</string>
     <string name="notification_download_paused">रोका गया - %1$s</string>
     <string name="notification_download_paused_hint">फिर से शुरू करने के लिए टैप करें</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3535,10 +3535,10 @@
     </plurals>
     <string name="notification_update_available">अपडेट उपलब्ध: %1$s</string>
     <string name="notification_tap_to_update">नवीनतम संस्करण में अपडेट करने के लिए टैप करें।</string>
-    <string name="update_downloading_notification">Flow %1$s डाउनलोड हो रहा है</string>
-    <string name="update_ready_notification">Flow %1$s तैयार है</string>
+    <string name="update_downloading_notification">GFlow %1$s डाउनलोड हो रहा है</string>
+    <string name="update_ready_notification">GFlow %1$s तैयार है</string>
     <string name="update_ready_notification_text">सत्यापित. इंस्टॉल करने के लिए टैप करें।</string>
-    <string name="update_title">Flow %1$s यहाँ है</string>
+    <string name="update_title">GFlow %1$s यहाँ है</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">अभी नहीं</string>
     <string name="update_skip_version">इस संस्करण को छोड़ दें</string>
@@ -3550,11 +3550,11 @@
     <string name="update_action_allow">इंस्टॉल की अनुमति दें</string>
     <string name="update_action_install">अद्यतन स्थापित करें</string>
     <string name="update_action_installing">स्थापित कर रहा है</string>
-    <string name="update_permission_notice">Flow को अपडेट इंस्टॉल करने की अनुमति दें। Android एक बार इसके लिए पूछता है।</string>
+    <string name="update_permission_notice">GFlow को अपडेट इंस्टॉल करने की अनुमति दें। Android एक बार इसके लिए पूछता है।</string>
     <string name="update_failed_network">डाउनलोड रुक गया. अपना कनेक्शन जांचें और पुनः प्रयास करें।</string>
     <string name="update_failed_storage">अद्यतन के लिए पर्याप्त स्थान नहीं है।</string>
     <string name="update_failed_checksum">फ़ाइल रिलीज़ से मेल नहीं खाती, इसलिए इसे हटा दिया गया। पुनः प्रयास करें।</string>
-    <string name="update_failed_package">फ़ाइल Flow अद्यतन नहीं थी, इसलिए इसे हटा दिया गया था।</string>
+    <string name="update_failed_package">फ़ाइल GFlow अद्यतन नहीं थी, इसलिए इसे हटा दिया गया था।</string>
     <string name="update_failed_install">Android अद्यतन स्थापित नहीं कर सका। पुनः प्रयास करें।</string>
     <string name="notification_watch_later_reminder">बाद में अनुस्मारक देखें</string>
     <string name="notification_video_live">वीडियो लाइव है</string>
@@ -3629,7 +3629,7 @@
         <item quantity="other">%1$d फ़ाइलें छिपी हुई हैं</item>
     </plurals>
     <string name="local_manage">प्रबंधित करना</string>
-    <string name="local_partial_access_title">Flow केवल आपके द्वारा चुने गए वीडियो देख सकता है</string>
+    <string name="local_partial_access_title">GFlow केवल आपके द्वारा चुने गए वीडियो देख सकता है</string>
     <string name="local_partial_access_body">बाकी देखने के लिए सभी वीडियो तक पहुंच की अनुमति दें।</string>
     <string name="local_open_settings">खुली सेटिंग</string>
     <string name="local_permission_denied_body">उन्हें यहां देखने के लिए ऐप सेटिंग में वीडियो और संगीत तक पहुंच की अनुमति दें।</string>
@@ -3690,7 +3690,7 @@
     <string name="downloads_sort_largest">सबसे बड़ा</string>
     <string name="downloads_sort_title">शीर्षक</string>
     <string name="downloads_sort_channel">चैनल</string>
-    <string name="downloads_storage_used">%1$s Flow में</string>
+    <string name="downloads_storage_used">%1$s GFlow में</string>
     <string name="downloads_storage_free">%1$s निःशुल्क</string>
     <string name="downloads_storage_videos">वीडियो %1$s</string>
     <string name="downloads_storage_music">संगीत %1$s</string>
@@ -3743,9 +3743,9 @@
     <string name="download_failed_audio_length">ऑडियो सामग्री की लंबाई प्राप्त करने में विफल</string>
     <string name="download_workers_failed">एक या अधिक कर्मचारी विफल रहे</string>
     <string name="download_block_failed">ब्लॉक %1$s विफल: %2$s</string>
-    <string name="import_migrate_description">अपने सब्सक्रिप्शन और इतिहास को अन्य प्लेटफ़ॉर्म से Flow पर निर्बाध रूप से माइग्रेट करें।</string>
+    <string name="import_migrate_description">अपने सब्सक्रिप्शन और इतिहास को अन्य प्लेटफ़ॉर्म से GFlow पर निर्बाध रूप से माइग्रेट करें।</string>
     <string name="import_backup_restore">बैकअप और पुनर्स्थापना</string>
-    <string name="import_manage_backups">अपने Flow बैकअप प्रबंधित करें</string>
+    <string name="import_manage_backups">अपने GFlow बैकअप प्रबंधित करें</string>
     <string name="import_external_services">वाह्य सेवाएँ</string>
     <string name="import_other_youtube_clients">अन्य YouTube ग्राहकों से आयात करें</string>
     <string name="imported_successfully">%1$s सफलतापूर्वक आयात किया गया</string>
@@ -3825,7 +3825,7 @@
     <string name="settings_about_summary">संस्करण, लाइसेंस और लिंक</string>
     <string name="settings_theme_summary">पैलेट और प्रकाश या गहरा शैली</string>
     <string name="settings_font_title">फ़ॉन्ट</string>
-    <string name="settings_font_summary">Flow में प्रयुक्त टाइपफेस</string>
+    <string name="settings_font_summary">GFlow में प्रयुक्त टाइपफेस</string>
     <string name="settings_keywords_font">टाइपफेस, टेक्स्ट, अक्षर, टीटीएफ, ओटीएफ</string>
     <string name="font_system_default">प्रणालीगत चूक</string>
     <string name="font_condensed">संघनित</string>
@@ -3932,14 +3932,14 @@
     <string name="settings_section_watched">वीडियो देखे</string>
     <string name="settings_section_sharing">शेयरिंग</string>
     <string name="settings_section_links">लिंक</string>
-    <string name="content_settings_open_links_title">Flow में YouTube लिंक खोलें</string>
+    <string name="content_settings_open_links_title">GFlow में YouTube लिंक खोलें</string>
     <string name="content_settings_open_links_subtitle">चुनें कि कौन से लिंक यहां खुलते हैं</string>
     <string name="content_settings_open_links_all">प्रत्येक YouTube पते के लिए चालू</string>
     <string name="content_settings_open_links_some">%2$d पतों में से %1$d के लिए चालू</string>
     <string name="content_settings_open_links_off">बंद। लिंक दूसरे ऐप में खुलते हैं</string>
     <string name="content_settings_open_links_system_asks">Android पूछता है कि किस ऐप का उपयोग करना है</string>
     <string name="content_settings_shared_links_title">साझा किये गये लिंक</string>
-    <string name="content_settings_shared_links_subtitle">Flow पर साझा किया गया वीडियो क्या करता है?</string>
+    <string name="content_settings_shared_links_subtitle">GFlow पर साझा किया गया वीडियो क्या करता है?</string>
     <string name="content_settings_shared_links_dialog_body">अन्य ऐप्स में आपके द्वारा टैप किए गए लिंक हमेशा चलते रहते हैं।</string>
     <string name="content_settings_shared_links_play">तुरंत खेलें</string>
     <string name="content_settings_shared_links_ask_while_playing">जब कुछ चल रहा हो तब पूछें</string>
@@ -3962,7 +3962,7 @@
     <string name="settings_backup_tab_auto">स्वचालित</string>
     <string name="settings_backup_full">पूर्ण बैकअप</string>
     <string name="settings_backup_individual">व्यक्तिगत निर्यात</string>
-    <string name="settings_backup_restore_flow">Flow से पुनर्स्थापित करें</string>
+    <string name="settings_backup_restore_flow">GFlow से पुनर्स्थापित करें</string>
     <string name="settings_backup_source_youtube">YouTube और Google टेकआउट</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -3984,7 +3984,7 @@
     <string name="settings_storage_access_summary">स्थानीय मीडिया को अन्य ऐप्स द्वारा सहेजी गई फ़ाइलों को सूचीबद्ध करने की सुविधा भी देता है</string>
     <string name="settings_storage_usage">%1$s %2$s से मुक्त</string>
     <string name="settings_location_default">गलती करना</string>
-    <string name="settings_music_folder_label">संगीत / Flow</string>
+    <string name="settings_music_folder_label">संगीत / GFlow</string>
     <string name="settings_keywords_downloads">ऑफ़लाइन, फ़ोल्डर, स्टोरेज, एसडी कार्ड सहेजें</string>
     <string name="settings_section_notification_types">मुझे इसके बारे में सूचित करें</string>
     <string name="settings_keywords_notifications">अलर्ट, पुश, नए अपलोड, पृष्ठभूमि जांच, शॉर्ट्स</string>
@@ -4024,7 +4024,7 @@
     <string name="settings_changelog_all_releases">GitHub पर सभी रिलीज़</string>
     <string name="settings_changelog_expand">परिवर्तन दिखाएँ</string>
     <string name="settings_changelog_collapse">परिवर्तन छिपाएँ</string>
-    <string name="settings_creator_role">Flow के निर्माता और डेवलपर</string>
+    <string name="settings_creator_role">GFlow के निर्माता और डेवलपर</string>
     <string name="device_info_section_device">उपकरण</string>
     <string name="device_info_section_system">प्रणाली</string>
     <string name="device_info_section_display">प्रदर्शन</string>
@@ -4075,7 +4075,7 @@
     <string name="settings_custom_theme_start_from">से शुरु करें</string>
     <string name="settings_custom_theme_count">%2$d थीम में से %1$d</string>
     <string name="settings_custom_theme_empty">अभी तक कोई कस्टम थीम नहीं है</string>
-    <string name="settings_custom_theme_empty_body">किसी भी पैलेट से प्रारंभ करें, या Flow डेस्कटॉप में बने किसी पैलेट को आयात करें।</string>
+    <string name="settings_custom_theme_empty_body">किसी भी पैलेट से प्रारंभ करें, या GFlow डेस्कटॉप में बने किसी पैलेट को आयात करें।</string>
     <string name="settings_custom_theme_import_failed">उस फ़ाइल में कोई मान्य थीम नहीं है</string>
     <string name="settings_custom_theme_limit">आप %1$d तक थीम रख सकते हैं</string>
     <string name="settings_custom_theme_exported">थीम निर्यात की गई</string>
@@ -4107,9 +4107,9 @@
     <string name="settings_custom_theme_in_use">उपयोग में</string>
     <string name="settings_custom_theme_export_failed">थीम सहेजा नहीं जा सका</string>
     <string name="taste_title">आपका स्वाद</string>
-    <string name="taste_summary">Flow आपको कैसे देखता है, और आपके फ़ीड को क्या आकार देता है</string>
+    <string name="taste_summary">GFlow आपको कैसे देखता है, और आपके फ़ीड को क्या आकार देता है</string>
     <string name="taste_keywords">व्यक्तित्व, प्रोफ़ाइल, एल्गोरिथम, सिफ़ारिशें, रुचियाँ, मस्तिष्क, इंजन, नियंत्रण केंद्र</string>
-    <string name="taste_card_hint">देखें कि Flow आपको कैसे देखता है</string>
+    <string name="taste_card_hint">देखें कि GFlow आपको कैसे देखता है</string>
     <string name="taste_card_loading">आपकी प्रोफ़ाइल पढ़ रहा हूँ</string>
     <string name="taste_shape_header">स्वाद का आकार</string>
     <string name="taste_shape_description">दिन के इस समय आप जो देखते हैं उसके विरुद्ध आपकी प्रोफ़ाइल</string>
@@ -4153,16 +4153,16 @@
     <string name="taste_export_music">संगीत प्रोफ़ाइल निर्यात करें</string>
     <string name="taste_import_music">संगीत प्रोफ़ाइल आयात करें</string>
     <string name="taste_reset_music">संगीत प्रोफ़ाइल रीसेट करें</string>
-    <string name="taste_reset_video_body">Flow भूल जाता है कि उसने आपके वीडियो और खोजों से क्या सीखा। इतिहास, पसंद, प्लेलिस्ट और छुपे हुए आइटम बने रहते हैं और होम अभी भी उनका उपयोग करता है।</string>
+    <string name="taste_reset_video_body">GFlow भूल जाता है कि उसने आपके वीडियो और खोजों से क्या सीखा। इतिहास, पसंद, प्लेलिस्ट और छुपे हुए आइटम बने रहते हैं और होम अभी भी उनका उपयोग करता है।</string>
     <string name="taste_reset_music_title">संगीत प्रोफ़ाइल रीसेट करें?</string>
-    <string name="taste_reset_music_body">यह स्पष्ट करता है कि Flow ने आपके संगीत से क्या सीखा और शून्य से फिर से शुरू होता है। आपका पुनर्कथन रहता है।</string>
+    <string name="taste_reset_music_body">यह स्पष्ट करता है कि GFlow ने आपके संगीत से क्या सीखा और शून्य से फिर से शुरू होता है। आपका पुनर्कथन रहता है।</string>
     <string name="taste_trait_now">अब %1$s</string>
     <string name="taste_reset_done">प्रोफ़ाइल रीसेट</string>
     <string name="diagnostics_engine_header">इंजन विवरण</string>
     <string name="diagnostics_engine_queries_none">अभी तक कोई नहीं</string>
     <string name="taste_starter_searches">स्टार्टर खोजता है</string>
-    <string name="taste_starter_searches_detail">%1$s. इसका उपयोग तब तक किया जाता है जब तक Flow यह नहीं सीख लेता कि आप क्या देख रहे हैं।</string>
-    <string name="recap_title">Flow पुनर्कथन</string>
+    <string name="taste_starter_searches_detail">%1$s. इसका उपयोग तब तक किया जाता है जब तक GFlow यह नहीं सीख लेता कि आप क्या देख रहे हैं।</string>
+    <string name="recap_title">GFlow पुनर्कथन</string>
     <string name="recap_summary">आपने महीने दर महीने क्या देखा और सुना</string>
     <string name="recap_keywords">संपूर्ण, आँकड़े, आँकड़े, पुनर्कथन, समीक्षा का वर्ष, देखने का समय, सुनने का समय, सर्वाधिक देखे गए, शीर्ष कलाकार</string>
     <string name="recap_period_month">महीना</string>
@@ -4171,7 +4171,7 @@
     <string name="recap_source_all">सब कुछ</string>
     <string name="recap_source_video">वीडियो</string>
     <string name="recap_source_music">संगीत</string>
-    <string name="recap_total_time">Flow में समय</string>
+    <string name="recap_total_time">GFlow में समय</string>
     <string name="recap_delta_up">%1$s पहले के समय से अधिक</string>
     <string name="recap_delta_down">%1$s पहले से कम समय</string>
     <string name="recap_delta_same">लगभग पहले के समय जैसा ही</string>
@@ -4249,7 +4249,7 @@
         <item quantity="other">%d वीडियो</item>
     </plurals>
     <string name="recap_empty_title">आपका पुनर्कथन अब शुरू होता है</string>
-    <string name="recap_empty_body">Flow इन आँकड़ों को केवल इस डिवाइस पर रखता है। कुछ देर तक देखें और सुनें और वे भर जाते हैं।</string>
+    <string name="recap_empty_body">GFlow इन आँकड़ों को केवल इस डिवाइस पर रखता है। कुछ देर तक देखें और सुनें और वे भर जाते हैं।</string>
     <string name="recap_period_empty">इस अवधि के लिए कुछ भी दर्ज नहीं किया गया</string>
     <string name="recap_insights_title">क्या खास था</string>
     <string name="recap_insight_night_owl">उल्लू</string>
@@ -4271,7 +4271,7 @@
     <string name="recap_ready_body">देखें कि आपने क्या देखा और सुना, और यदि आपको पसंद हो तो इसे साझा करें</string>
     <string name="recap_ready_open">खुला</string>
     <string name="recap_ready_dismiss">अभी नहीं</string>
-    <string name="recap_story_intro">Flow में आपका %1$s</string>
+    <string name="recap_story_intro">GFlow में आपका %1$s</string>
     <plurals name="recap_story_intro_body">
         <item quantity="one">%d दिन में फैला</item>
         <item quantity="other">%d दिनों में फैला</item>
@@ -4294,12 +4294,12 @@
     <string name="recap_story_summary">आपका %1$s, एक कार्ड में</string>
     <string name="recap_story_share">शेयर करना</string>
     <string name="recap_story_share_title">अपना पुनर्कथन साझा करें</string>
-    <string name="recap_story_share_text">मेरा %1$s Flow में: %2$s</string>
+    <string name="recap_story_share_text">मेरा %1$s GFlow में: %2$s</string>
     <string name="recap_story_close">बंद करना</string>
     <string name="recap_story_next">अगला</string>
     <string name="recap_story_previous">पहले का</string>
     <string name="recap_story_page">%2$d में से पेज %1$d</string>
-    <string name="recap_story_made_with">Flow के साथ बनाया गया</string>
+    <string name="recap_story_made_with">GFlow के साथ बनाया गया</string>
     <string name="recap_story_pause">विराम</string>
     <string name="recap_story_play">खेल</string>
     <string name="recap_summary_top_channel">शीर्ष चैनल</string>
@@ -4313,8 +4313,8 @@
     <string name="playlist_exported">प्लेलिस्ट सहेजी गई</string>
     <string name="playlist_export_failed">प्लेलिस्ट सहेजा नहीं जा सका</string>
     <string name="playlist_share_failed">प्लेलिस्ट साझा नहीं किया जा सका</string>
-    <string name="playlist_import_not_a_playlist">यह फ़ाइल Flow प्लेलिस्ट नहीं है</string>
-    <string name="playlist_import_too_new">इस प्लेलिस्ट को Flow के नए संस्करण की आवश्यकता है</string>
+    <string name="playlist_import_not_a_playlist">यह फ़ाइल GFlow प्लेलिस्ट नहीं है</string>
+    <string name="playlist_import_too_new">इस प्लेलिस्ट को GFlow के नए संस्करण की आवश्यकता है</string>
     <string name="playlist_import_empty">इस प्लेलिस्ट में आयात करने के लिए कोई वीडियो नहीं है</string>
     <string name="playlist_import_unreadable">इस फ़ाइल को पढ़ा नहीं जा सका</string>
     <plurals name="playlist_imported">
@@ -4517,7 +4517,7 @@
     <string name="scrobbling_import">अपने शीर्ष कलाकारों को आयात करें</string>
     <string name="scrobbling_import_summary">आपके सबसे ज्यादा खेले जाने वाले कलाकारों को आपके पसंदीदा में जोड़ता है</string>
     <string name="scrobbling_import_offer_title">%1$s के साथ अपने संगीत को आकार दें?</string>
-    <string name="scrobbling_import_offer_body">Flow आपके पसंदीदा कलाकारों में पिछले वर्ष के 20 सबसे अधिक खेले जाने वाले कलाकारों को जोड़ता है। आप बाद में उनमें से किसी को भी हटा सकते हैं।</string>
+    <string name="scrobbling_import_offer_body">GFlow आपके पसंदीदा कलाकारों में पिछले वर्ष के 20 सबसे अधिक खेले जाने वाले कलाकारों को जोड़ता है। आप बाद में उनमें से किसी को भी हटा सकते हैं।</string>
     <string name="scrobbling_import_action">आयात</string>
     <string name="scrobbling_import_later">अभी नहीं</string>
     <plurals name="scrobbling_import_done">

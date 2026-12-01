@@ -24,8 +24,10 @@ internal object YouTubeAccountIndex {
 
     val signIn = entry("sign_in", R.string.youtube_account_sign_in, R.string.youtube_account_sign_in_summary)
     val personalize = entry("personalize", R.string.youtube_account_personalize, R.string.youtube_account_personalize_summary)
+    val syncSubscriptions =
+        entry("sync_subscriptions", R.string.youtube_account_sync_subscriptions, R.string.youtube_account_sync_subscriptions_summary)
     val refresh = entry("refresh", R.string.youtube_account_refresh)
     val signOut = entry("sign_out", R.string.youtube_account_sign_out)
 
-    val all = listOf(signIn, personalize, refresh, signOut)
+    val all = listOf(signIn, personalize, syncSubscriptions, refresh, signOut)
 }

@@ -91,6 +91,12 @@ class YouTubeAccountStore
             _account.value = null
         }
 
+        fun subscriptionsSyncedAt(): Long = prefs.getLong(KEY_SUBS_SYNCED_AT, 0L)
+
+        fun markSubscriptionsSynced(at: Long) {
+            prefs.edit().putLong(KEY_SUBS_SYNCED_AT, at).apply()
+        }
+
         private fun key(): SecretKey {
             val keyStore = KeyStore.getInstance(ANDROID_KEYSTORE).apply { load(null) }
             (keyStore.getEntry(KEY_ALIAS, null) as? KeyStore.SecretKeyEntry)?.let { return it.secretKey }
@@ -137,5 +143,6 @@ class YouTubeAccountStore
             const val KEY_HANDLE = "handle"
             const val KEY_THUMBNAIL = "thumbnail"
             const val KEY_PERSONALIZE = "personalize"
+            const val KEY_SUBS_SYNCED_AT = "subscriptions_synced_at"
         }
     }

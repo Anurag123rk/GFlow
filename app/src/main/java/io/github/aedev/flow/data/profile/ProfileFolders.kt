@@ -44,7 +44,7 @@ internal class ProfileFolders(
 
     companion object {
         /** SharedPreferences files named per profile through [ProfileFiles.sharedPreferencesName]. */
-        val PER_PROFILE_PREFS = listOf("youtube_identity", "music_home_cache_prefs")
+        val PER_PROFILE_PREFS = listOf("youtube_identity", "youtube_account", "music_home_cache_prefs")
 
         fun of(context: Context): ProfileFolders =
             context.applicationContext.let { ProfileFolders(it.filesDir, it.noBackupFilesDir, it.dataDir) }

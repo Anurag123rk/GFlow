@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
+import io.github.aedev.flow.data.account.YouTubeAccountSync
 import io.github.aedev.flow.data.engagement.FeedInvalidationBus
 import io.github.aedev.flow.data.feed.FeedPrefetchQueue
 import io.github.aedev.flow.data.local.HomeFeedCacheRepository
@@ -62,6 +63,7 @@ class HomeViewModel
         private val snapshotRecorder: HomeSnapshotRecorder,
         private val neighbourChannels: NeighbourChannelsRepository,
         private val memoryGauges: MemoryGauges,
+        private val accountSync: YouTubeAccountSync,
         deviceTier: DeviceTier,
         savedStateHandle: SavedStateHandle,
         @ApplicationContext private val appContext: Context,
@@ -141,6 +143,7 @@ class HomeViewModel
                 wave2 = wave2Discovery,
                 lateMerges = lateMerges,
                 firstRound = firstRound,
+                accountSync = accountSync,
                 onRefreshFailed = { refreshFailureEvents.trySend(Unit) },
             )
 

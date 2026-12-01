@@ -458,6 +458,40 @@ class InnerTube {
         )
     }
 
+    /**
+     * A signed-in www.youtube.com browse page such as the account's home (FEwhat_to_watch) or its
+     * subscribed channels (FEchannels). Always sends the session, whatever [useLoginForWeb] says.
+     */
+    suspend fun accountBrowse(
+        client: YouTubeClient,
+        browseId: String?,
+        continuation: String? = null,
+    ) = withRetry {
+        httpClient.post("https://www.youtube.com/youtubei/v1/browse") {
+            headers {
+                append("X-Goog-Api-Format-Version", "1")
+                append("X-YouTube-Client-Name", client.clientId)
+                append("X-YouTube-Client-Version", client.clientVersion)
+                append("X-Origin", YouTubeClient.ORIGIN_YOUTUBE)
+                append("Referer", YouTubeClient.REFERER_YOUTUBE)
+                visitorData?.let { append("X-Goog-Visitor-Id", it) }
+                appendLogin(YouTubeClient.ORIGIN_YOUTUBE)
+            }
+            contentType(ContentType.Application.Json)
+            userAgent(client.userAgent)
+            parameter("prettyPrint", false)
+            setBody(
+                BrowseBody(
+                    // The cookie picks the identity; onBehalfOfUser is a YouTube Music field the main site rejects.
+                    context = client.toContext(locale, visitorData, null),
+                    browseId = if (continuation == null) browseId else null,
+                    params = null,
+                    continuation = continuation,
+                ),
+            )
+        }
+    }
+
     suspend fun postCommentsBrowse(
         client: YouTubeClient,
         postId: String? = null,

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Flow</string>
+    <string name="app_name">GFlow</string>
     <string name="subscriptions_search_placeholder">Tìm kênh đã đăng ký…</string>
     <string name="subscriptions_sort_label">Sắp xếp kênh</string>
     <string name="subscriptions_sort_default">Mặc định</string>
@@ -150,9 +150,9 @@
     <string name="tab_videos">Video</string>
     <string name="tab_music">Nhạc</string>
     <string name="empty_offline_title">%1$s ngoại tuyến</string>
-    <string name="channel_error_log_clip_label">Nhật ký lỗi kênh Flow</string>
+    <string name="channel_error_log_clip_label">Nhật ký lỗi kênh GFlow</string>
     <string name="channel_and_more_template">%1$s và %2$d khác</string>
-    <string name="local_media_permission_body">Cho phép Flow truy cập media để tìm và phát video, nhạc trên thiết bị.</string>
+    <string name="local_media_permission_body">Cho phép GFlow truy cập media để tìm và phát video, nhạc trên thiết bị.</string>
     <string name="playlist_filter_owned">Của bạn</string>
     <string name="playlist_creation_menu_open">Tạo danh sách phát</string>
     <string name="playlist_creation_menu_close">Đóng menu tạo danh sách phát</string>
@@ -243,7 +243,7 @@
     <string name="new_update_available">Đã có bản cập nhật mới</string>
     <string name="update_available_template">%1$s hiện đã có</string>
     <string name="release_notes">GHI CHÚ PHÁT HÀNH</string>
-    <string name="update_flow">Cập nhật Flow</string>
+    <string name="update_flow">Cập nhật GFlow</string>
     <string name="maybe_later">Để sau</string>
     <string name="nav_home">Trang chủ</string>
     <string name="nav_shorts">Shorts</string>
@@ -289,7 +289,7 @@
     <string name="artist">Nghệ sĩ</string>
     <string name="playlist">Danh sách phát</string>
     <string name="playlist_visibility_metadata">%1$s • %2$s</string>
-    <string name="app_name_uppercase">FLOW</string>
+    <string name="app_name_uppercase">GFLOW</string>
     <string name="notification_badge_9_plus">9+</string>
     <string name="personalized_feed">Bảng tin cá nhân hóa</string>
     <string name="import_newpipe_backup">Nhập sao lưu NewPipe</string>
@@ -382,14 +382,14 @@
     <string name="peace_and_quiet">Yên tĩnh</string>
     <string name="notifications_empty_body">Bạn đã xem hết rồi! Cập nhật mới từ các kênh đã đăng ký sẽ xuất hiện tại đây.</string>
     <string name="settings_title">Cài đặt</string>
-    <string name="settings_flow_engine_header">Flow Engine</string>
+    <string name="settings_flow_engine_header">GFlow Engine</string>
     <string name="settings_active_learning">HỌC CHỦ ĐỘNG</string>
-    <string name="settings_reset_brain_title">Đặt lại tính cách Flow?</string>
-    <string name="settings_reset_brain_body">Thao tác này xóa hồ sơ Flow Brain của bạn.\n\n• Các chủ đề đã học sẽ bị quên.\n• Các đặc điểm tính cách được đặt lại.\n• Gợi ý trở về mặc định.\n\nKhông thể hoàn tác.</string>
+    <string name="settings_reset_brain_title">Đặt lại tính cách GFlow?</string>
+    <string name="settings_reset_brain_body">Thao tác này xóa hồ sơ GFlow Brain của bạn.\n\n• Các chủ đề đã học sẽ bị quên.\n• Các đặc điểm tính cách được đặt lại.\n• Gợi ý trở về mặc định.\n\nKhông thể hoàn tác.</string>
     <string name="settings_reset_everything">Đặt lại mọi thứ</string>
     <string name="settings_analyzing_interactions">Đang phân tích tương tác…</string>
     <string name="settings_view_analytics">Xem phân tích</string>
-    <string name="deep_flow_mode_title">Chế độ Deep Flow</string>
+    <string name="deep_flow_mode_title">Chế độ Deep GFlow</string>
     <string name="deep_flow_mode_subtitle">Tạm dừng học hỏi khi bạn duyệt nội dung</string>
     <string name="deep_flow_learning_paused">TẠM DỪNG HỌC HỎI</string>
     <string name="deep_flow_expires_in">Hết hạn sau %s</string>
@@ -399,10 +399,10 @@
     <string name="deep_flow_save_history_subtitle">Lưu lịch sử xem mà không dạy gợi ý</string>
     <string name="deep_flow_dialog_title">Thời gian tạm dừng</string>
     <string name="deep_flow_dialog_body">Tạm dừng học trong bao lâu?</string>
-    <string name="deep_flow_enabled_message">Đã bật Deep Flow</string>
-    <string name="deep_flow_disabled_message">Đã tắt Deep Flow</string>
-    <string name="deep_flow_expired_message">Đã hết thời gian Deep Flow</string>
-    <string name="deep_flow_active_until_disabled">Deep Flow vẫn bật cho đến khi bạn tắt</string>
+    <string name="deep_flow_enabled_message">Đã bật Deep GFlow</string>
+    <string name="deep_flow_disabled_message">Đã tắt Deep GFlow</string>
+    <string name="deep_flow_expired_message">Đã hết thời gian Deep GFlow</string>
+    <string name="deep_flow_active_until_disabled">Deep GFlow vẫn bật cho đến khi bạn tắt</string>
     <string name="deep_flow_duration_never">Không bao giờ</string>
     <string name="deep_flow_duration_1h">1 giờ</string>
     <string name="deep_flow_duration_2h">2 giờ</string>
@@ -417,7 +417,7 @@
     <string name="settings_header_about">Giới thiệu</string>
     <string name="settings_header_notifications">Thông báo</string>
     <string name="settings_item_notifications">Tùy chọn thông báo</string>
-    <string name="settings_item_notifications_subtitle">Chọn loại thông báo Flow gửi</string>
+    <string name="settings_item_notifications_subtitle">Chọn loại thông báo GFlow gửi</string>
     <string name="notif_settings_title">Tùy chọn thông báo</string>
     <string name="notif_type_new_videos">Video mới</string>
     <string name="notif_type_new_videos_subtitle">Thông báo khi kênh đã đăng ký có video mới</string>
@@ -426,19 +426,19 @@
     <string name="notif_type_reminders">Nhắc nhở thời gian sử dụng</string>
     <string name="notif_type_reminders_subtitle">Nhắc giờ ngủ và nghỉ giải lao từ Quản lý thời gian</string>
     <string name="notif_type_updates">Cập nhật ứng dụng</string>
-    <string name="notif_type_updates_subtitle">Nhận thông báo khi có bản mới của Flow</string>
+    <string name="notif_type_updates_subtitle">Nhận thông báo khi có bản mới của GFlow</string>
     <string name="notif_type_general">Thông báo chung</string>
     <string name="notif_type_general_subtitle">Các cảnh báo và thông báo khác của ứng dụng</string>
     <string name="notif_system_settings">Cài đặt thông báo hệ thống</string>
     <string name="notif_system_settings_subtitle">Mở cài đặt Android để quản lý quyền từng kênh</string>
     <string name="notif_check_interval_section_header">Lịch kiểm tra bảng tin</string>
     <string name="notif_master_toggle">Bật thông báo</string>
-    <string name="notif_master_toggle_subtitle">Cho phép Flow kiểm tra video mới trong nền</string>
+    <string name="notif_master_toggle_subtitle">Cho phép GFlow kiểm tra video mới trong nền</string>
     <string name="notif_check_interval">Khoảng kiểm tra video mới</string>
     <string name="notif_check_interval_subtitle_template">Kiểm tra mỗi %s</string>
     <string name="notif_check_interval_disabled">Kiểm tra thông báo trong nền đã tắt</string>
     <string name="notif_check_interval_dialog_title">Khoảng kiểm tra</string>
-    <string name="notif_check_interval_dialog_body">Flow kiểm tra video mới từ kênh đã đăng ký với tần suất nào.</string>
+    <string name="notif_check_interval_dialog_body">GFlow kiểm tra video mới từ kênh đã đăng ký với tần suất nào.</string>
     <string name="notif_interval_15m">15 phút</string>
     <string name="notif_interval_30m">30 phút</string>
     <string name="notif_interval_1h">1 giờ</string>
@@ -475,17 +475,17 @@
     <string name="settings_item_export_data_subtitle">Sao lưu dữ liệu</string>
     <string name="settings_item_import_data">Nhập dữ liệu</string>
     <string name="settings_item_import_data_subtitle">Phục hồi từ bản sao lưu hoặc nhập từ ứng dụng khác</string>
-    <string name="settings_item_about_flow">Giới thiệu Flow</string>
+    <string name="settings_item_about_flow">Giới thiệu GFlow</string>
     <string name="settings_item_about_flow_subtitle">Phiên bản, giấy phép, người đóng góp</string>
     <string name="settings_item_support">Hỗ trợ &amp; Quyên góp</string>
-    <string name="settings_item_support_subtitle">Giúp phát triển Flow</string>
+    <string name="settings_item_support_subtitle">Giúp phát triển GFlow</string>
     <string name="settings_region_dialog_title">Chọn khu vực</string>
     <string name="settings_language_dialog_title">Chọn ngôn ngữ ứng dụng</string>
     <string name="settings_language_system_default">Mặc định hệ thống</string>
     <string name="settings_export_success">Xuất dữ liệu thành công</string>
     <string name="settings_export_failed">Xuất không thành công: %1$s</string>
     <string name="appearance_title">Giao diện</string>
-    <string name="appearance_subtitle">Cá nhân hóa trải nghiệm Flow</string>
+    <string name="appearance_subtitle">Cá nhân hóa trải nghiệm GFlow</string>
     <string name="appearance_current_theme">CHỦ ĐỀ HIỆN TẠI</string>
     <string name="appearance_category_all">Tất cả</string>
     <string name="appearance_category_light">Sáng</string>
@@ -552,11 +552,11 @@
     <string name="appearance_system_light_theme">Chủ đề sáng</string>
     <string name="appearance_system_dark_theme">Chủ đề tối</string>
     <string name="app_icon_picker_subtitle">Chọn kiểu biểu tượng khởi chạy. Thay đổi có hiệu lực ngay và màn hình chính sẽ tải lại trong giây lát.</string>
-    <string name="app_icon_picker_warning">Việc đổi biểu tượng có thể tạm thời gỡ Flow khỏi màn hình chính. Nếu cần, hãy thêm lại từ ngăn kéo ứng dụng.</string>
+    <string name="app_icon_picker_warning">Việc đổi biểu tượng có thể tạm thời gỡ GFlow khỏi màn hình chính. Nếu cần, hãy thêm lại từ ngăn kéo ứng dụng.</string>
     <string name="app_icon_apply_toast">Đã cập nhật biểu tượng – màn hình chính sẽ tải lại</string>
-    <string name="icon_name_flow_red">Flow Đỏ</string>
-    <string name="icon_name_flow_light">Flow Sáng</string>
-    <string name="icon_name_flow_play">Flow Phát</string>
+    <string name="icon_name_flow_red">GFlow Đỏ</string>
+    <string name="icon_name_flow_light">GFlow Sáng</string>
+    <string name="icon_name_flow_play">GFlow Phát</string>
     <string name="icon_name_amoled">AMOLED Tối</string>
     <string name="icon_name_monochrome">Đơn sắc</string>
     <string name="player_appearance_title">Giao diện trình phát</string>
@@ -646,8 +646,8 @@
     <string name="theme_desc_sky_blue">Bảng màu sáng, thoáng đãng với sắc xanh da trời.</string>
     <string name="theme_name_cream_paper">Giấy kem</string>
     <string name="theme_desc_cream_paper">Tông giấy ấm áp cho những buổi đọc ban ngày ấm cúng.</string>
-    <string name="theme_name_classic_dark">Mặc định của Flow</string>
-    <string name="theme_desc_classic_dark">Bảng màu gốc của Flow với điểm nhấn đỏ YouTube.</string>
+    <string name="theme_name_classic_dark">Mặc định của GFlow</string>
+    <string name="theme_desc_classic_dark">Bảng màu gốc của GFlow với điểm nhấn đỏ YouTube.</string>
     <string name="theme_name_true_black">Đen tuyệt đối</string>
     <string name="theme_desc_true_black">OLED thuần</string>
     <string name="theme_name_monochrome">Đơn sắc</string>
@@ -733,7 +733,7 @@
     <string name="content_settings_video_card_mark_watched_title">Nút đánh dấu đã xem trên thẻ video</string>
     <string name="content_settings_video_card_mark_watched_subtitle">Hiện nút mắt trên thẻ video để đánh dấu đã xem</string>
     <string name="content_settings_show_app_logo_title">Hiện biểu tượng logo ứng dụng</string>
-    <string name="content_settings_show_app_logo_subtitle">Hiện logo Flow trên thanh trên cùng của Trang chủ</string>
+    <string name="content_settings_show_app_logo_subtitle">Hiện logo GFlow trên thanh trên cùng của Trang chủ</string>
     <string name="content_settings_header_content_components">Thành phần nội dung</string>
     <string name="content_settings_restored_music_mini_player_title">Hiện trình phát nhạc thu nhỏ đã khôi phục</string>
     <string name="content_settings_restored_music_mini_player_subtitle">Hiện phiên nhạc cuối cùng sau khi được khôi phục</string>
@@ -775,7 +775,7 @@
     <string name="content_settings_subs_show_live_title">Video trực tiếp trong kênh đăng ký</string>
     <string name="content_settings_subs_show_live_subtitle">Hiện video trực tiếp và các buổi phát gần đây trong bảng tin</string>
     <string name="content_settings_nav_order_title">Thứ tự tab và mặc định</string>
-    <string name="content_settings_nav_order_subtitle">Kéo để sắp xếp. Chọn tab Flow mở khi khởi động.</string>
+    <string name="content_settings_nav_order_subtitle">Kéo để sắp xếp. Chọn tab GFlow mở khi khởi động.</string>
     <string name="settings_subs_shorts_shelf_title">Kệ Shorts trong đăng ký</string>
     <string name="settings_subs_shorts_shelf_subtitle">Hiện kệ Shorts trong bảng tin đăng ký.</string>
     <string name="settings_home_shorts_shelf_title">Kệ Shorts trên trang chủ</string>
@@ -918,7 +918,7 @@
     <string name="player_settings_audio_original_desc">Dùng luồng âm thanh gốc của video</string>
     <string name="player_settings_video_codec">Codec video mặc định</string>
     <string name="player_settings_video_codec_dialog_title">Codec video mặc định</string>
-    <string name="player_settings_video_codec_dialog_body">Codec Flow chọn trước. Bạn vẫn có thể chọn bất kỳ codec nào từ menu chất lượng. H.264 phát mượt nhất trên hầu hết thiết bị. AV1 và VP9 dùng ít dữ liệu hơn nhưng cần nhiều năng lượng xử lý hơn.</string>
+    <string name="player_settings_video_codec_dialog_body">Codec GFlow chọn trước. Bạn vẫn có thể chọn bất kỳ codec nào từ menu chất lượng. H.264 phát mượt nhất trên hầu hết thiết bị. AV1 và VP9 dùng ít dữ liệu hơn nhưng cần nhiều năng lượng xử lý hơn.</string>
     <string name="player_settings_video_codec_auto_desc">Để ứng dụng chọn (ưu tiên H.264)</string>
     <string name="player_settings_header_gestures">Cử chỉ</string>
     <string name="player_settings_double_tap_seek">Thời lượng tua khi nhấn đúp</string>
@@ -1037,7 +1037,7 @@
     <string name="delete_selected">Xóa mục đã chọn</string>
     <string name="time_management_title">Quản lý thời gian</string>
     <string name="time_management_subtitle">Theo dõi và kiểm soát thời gian sử dụng</string>
-    <string name="stats_disclaimer">Dựa trên lịch sử xem trong Flow. Thời gian sử dụng thực tế có thể khác.</string>
+    <string name="stats_disclaimer">Dựa trên lịch sử xem trong GFlow. Thời gian sử dụng thực tế có thể khác.</string>
     <string name="tools_to_manage_time">Công cụ quản lý thời gian</string>
     <string name="remind_bedtime">Nhắc tôi khi đến giờ đi ngủ</string>
     <string name="start_time">Giờ bắt đầu</string>
@@ -1100,12 +1100,12 @@
     <string name="period_six_months">6 tháng</string>
     <string name="period_one_year">1 năm</string>
     <string name="import_data_title">Nhập dữ liệu</string>
-    <string name="import_flow_backup_success">Đã nhập sao lưu Flow</string>
-    <string name="import_flow_backup_failed_template">Không thể nhập bản sao lưu Flow: %1$s</string>
+    <string name="import_flow_backup_success">Đã nhập sao lưu GFlow</string>
+    <string name="import_flow_backup_failed_template">Không thể nhập bản sao lưu GFlow: %1$s</string>
     <string name="import_newpipe_failed_template">Không thể nhập bản sao lưu NewPipe: %1$s</string>
     <string name="import_youtube_failed_template">Không thể nhập bản sao lưu YouTube: %1$s</string>
-    <string name="import_flow_backup_item_title">Nhập sao lưu Flow</string>
-    <string name="import_flow_backup_desc">Khôi phục lịch sử, cài đặt và kênh đã đăng ký từ tệp sao lưu Flow.</string>
+    <string name="import_flow_backup_item_title">Nhập sao lưu GFlow</string>
+    <string name="import_flow_backup_desc">Khôi phục lịch sử, cài đặt và kênh đã đăng ký từ tệp sao lưu GFlow.</string>
     <string name="import_from_newpipe">Nhập từ NewPipe</string>
     <string name="import_from_newpipe_desc">Nhập kênh đã đăng ký từ tệp xuất NewPipe (JSON).</string>
     <string name="import_from_libretube">Nhập từ LibreTube</string>
@@ -1175,10 +1175,10 @@
     <string name="location_dialog_subtitle">Chọn nơi lưu tệp tải xuống trên thiết bị.</string>
     <string name="location_preset_header">Vị trí đặt sẵn</string>
     <string name="location_custom_header">Vị trí tùy chỉnh</string>
-    <string name="location_downloads_label">Downloads / Flow</string>
-    <string name="location_movies_label">Movies / Flow</string>
+    <string name="location_downloads_label">Downloads / GFlow</string>
+    <string name="location_movies_label">Movies / GFlow</string>
     <string name="location_internal_app_label">Bộ nhớ ứng dụng</string>
-    <string name="location_internal_app_desc">Riêng tư với Flow. Sẽ bị xóa nếu bạn gỡ cài đặt.</string>
+    <string name="location_internal_app_desc">Riêng tư với GFlow. Sẽ bị xóa nếu bạn gỡ cài đặt.</string>
     <string name="location_custom_saf_label">Duyệt…</string>
     <string name="location_custom_saf_desc">Chọn bất kỳ thư mục nào bằng trình chọn hệ thống</string>
     <string name="location_custom_manual_label">Nhập đường dẫn thủ công</string>
@@ -1190,14 +1190,14 @@
     <string name="location_badge_active">Đang dùng</string>
     <string name="select_threads_count_desc">Chọn số luồng (1-8):</string>
     <string name="support_donations_title">Hỗ trợ &amp; Quyên góp</string>
-    <string name="support_flow_dev_title">Hỗ trợ phát triển Flow</string>
-    <string name="support_flow_dev_desc">Nếu Flow hữu ích với bạn, bạn có thể ủng hộ trên Open Collective, Patreon hoặc bằng tiền mã hóa bên dưới. Cảm ơn bạn!</string>
-    <string name="support_flow_patreon">Hỗ trợ Flow trên Patreon</string>
+    <string name="support_flow_dev_title">Hỗ trợ phát triển GFlow</string>
+    <string name="support_flow_dev_desc">Nếu GFlow hữu ích với bạn, bạn có thể ủng hộ trên Open Collective, Patreon hoặc bằng tiền mã hóa bên dưới. Cảm ơn bạn!</string>
+    <string name="support_flow_patreon">Hỗ trợ GFlow trên Patreon</string>
     <string name="thank_you_support_message">Cảm ơn bạn đã ủng hộ! ❤️</string>
     <string name="address_copied_toast">Đã sao chép địa chỉ</string>
     <string name="donation_address_clip_label">Địa chỉ quyên góp</string>
-    <string name="donation_prompt_title">Bạn thích Flow?</string>
-    <string name="donation_prompt_message">Flow miễn phí, mã nguồn mở và không quảng cáo. Nếu Flow xứng đáng có một chỗ trên điện thoại của bạn, một chút hỗ trợ sẽ giúp dự án tiếp tục.</string>
+    <string name="donation_prompt_title">Bạn thích GFlow?</string>
+    <string name="donation_prompt_message">GFlow miễn phí, mã nguồn mở và không quảng cáo. Nếu GFlow xứng đáng có một chỗ trên điện thoại của bạn, một chút hỗ trợ sẽ giúp dự án tiếp tục.</string>
     <string name="donation_prompt_methods">Open Collective · Patreon · Bitcoin · Ethereum · Solana · USDT · Monero</string>
     <string name="donation_prompt_support">Hỗ trợ phát triển</string>
     <string name="donation_prompt_later">Để sau</string>
@@ -1214,7 +1214,7 @@
     <string name="about_license">Giấy phép</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Nhật ký thay đổi</string>
-    <string name="whats_new_in_flow">Có gì mới trong Flow</string>
+    <string name="whats_new_in_flow">Có gì mới trong GFlow</string>
     <string name="about_device_info">Thông tin thiết bị</string>
     <string name="gnu_license_full_title">Giấy phép Công cộng GNU</string>
     <string name="loading_ellipsis">Đang tải…</string>
@@ -1264,7 +1264,7 @@
     <string name="playlist_sort_date_published_oldest">Ngày đăng (cũ nhất)</string>
     <string name="remove_selected_playlist_text">Chúng sẽ bị gỡ khỏi danh sách phát này.</string>
     <string name="remove_selected_watch_later_text">Chúng sẽ bị gỡ khỏi Xem sau.</string>
-    <string name="welcome_to_flow">Chào mừng đến Flow</string>
+    <string name="welcome_to_flow">Chào mừng đến GFlow</string>
     <string name="onboarding_subtitle">Cho chúng tôi biết bạn quan tâm đến điều gì</string>
     <string name="onboarding_instructions">Chọn ít nhất 3 chủ đề để cá nhân hóa trải nghiệm</string>
     <string name="onboarding_interests_title">Bạn thích gì?</string>
@@ -1301,7 +1301,7 @@
     <string name="category_creative">Sáng tạo</string>
     <string name="category_science_nature">Khoa học &amp; Tự nhiên</string>
     <string name="category_news_current_events">Tin tức &amp; Sự kiện</string>
-    <string name="flow_control_center">Trung tâm điều khiển Flow</string>
+    <string name="flow_control_center">Trung tâm điều khiển GFlow</string>
     <string name="action_refresh">Làm mới</string>
     <string name="loading_neural_matrix">Đang tải Neural Matrix…</string>
     <string name="neural_interest_map_subtitle">Bản đồ sở thích thần kinh của bạn</string>
@@ -1316,7 +1316,7 @@
     <string name="persona_initiate_title">Người mới</string>
     <string name="persona_initiate_description">Mới bắt đầu. Hồ sơ của bạn vẫn đang hình thành.</string>
     <string name="persona_audiophile_title">Người yêu nhạc</string>
-    <string name="persona_audiophile_description">Bạn dùng Flow chủ yếu để nghe nhạc. Cảm xúc là tất cả.</string>
+    <string name="persona_audiophile_description">Bạn dùng GFlow chủ yếu để nghe nhạc. Cảm xúc là tất cả.</string>
     <string name="persona_livewire_title">Người thích trực tiếp</string>
     <string name="persona_livewire_description">Bạn thích năng lượng sống động của phát trực tiếp và công chiếu.</string>
     <string name="persona_night_owl_title">Cú đêm</string>
@@ -1345,7 +1345,7 @@
     <string name="stats_topics">Chủ đề</string>
     <string name="empty_bubble_cloud_message">Xem vài video để làm phong phú tinh vân sở thích của bạn!</string>
     <string name="export_profile_data">Xuất dữ liệu hồ sơ</string>
-    <string name="flow_neural_profile_export_subject">Xuất hồ sơ thần kinh Flow</string>
+    <string name="flow_neural_profile_export_subject">Xuất hồ sơ thần kinh GFlow</string>
     <string name="screen_title_music_library">Thư viện nhạc</string>
     <string name="header_your_collection">Bộ sưu tập của bạn</string>
     <string name="subtitle_liked_music">Bài hát đã thích</string>
@@ -1556,22 +1556,22 @@
     <string name="check_for_updates">Kiểm tra cập nhật</string>
     <string name="check_for_updates_subtitle">Chạm để kiểm tra bản mới</string>
     <string name="checking_for_updates">Đang kiểm tra cập nhật…</string>
-    <string name="flow_is_up_to_date">Flow đã là bản mới nhất!</string>
+    <string name="flow_is_up_to_date">GFlow đã là bản mới nhất!</string>
     <string name="update_check_failed">Không thể kiểm tra cập nhật. Hãy kiểm tra kết nối mạng.</string>
-    <string name="export_engine_data">Xuất hồ sơ Flow Engine</string>
+    <string name="export_engine_data">Xuất hồ sơ GFlow Engine</string>
     <string name="export_engine_data_subtitle">Sao lưu dữ liệu học hỏi và tính cách AI của bạn</string>
-    <string name="export_engine_success">Đã xuất hồ sơ Flow Engine</string>
-    <string name="export_engine_failed">Xuất hồ sơ Flow Engine không thành công</string>
-    <string name="import_engine_data">Nhập dữ liệu Flow Engine</string>
+    <string name="export_engine_success">Đã xuất hồ sơ GFlow Engine</string>
+    <string name="export_engine_failed">Xuất hồ sơ GFlow Engine không thành công</string>
+    <string name="import_engine_data">Nhập dữ liệu GFlow Engine</string>
     <string name="import_engine_data_desc">Khôi phục hồ sơ tính cách AI từ tệp sao lưu</string>
-    <string name="import_engine_success">Đã khôi phục hồ sơ Flow Engine</string>
-    <string name="import_engine_failed">Khôi phục hồ sơ Flow Engine không thành công</string>
+    <string name="import_engine_success">Đã khôi phục hồ sơ GFlow Engine</string>
+    <string name="import_engine_failed">Khôi phục hồ sơ GFlow Engine không thành công</string>
     <string name="master_backup_title">Sao lưu tổng</string>
     <string name="master_backup_subtitle">Dữ liệu ứng dụng, công cụ video và công cụ nhạc trong một tệp</string>
     <string name="master_backup_export_success">Đã lưu bản sao lưu tổng</string>
     <string name="master_backup_export_failed">Xuất bản sao lưu tổng không thành công</string>
     <string name="import_master_backup_title">Nhập bản sao lưu tổng</string>
-    <string name="import_master_backup_desc">Khôi phục cả dữ liệu ứng dụng và hồ sơ Flow Engine từ một tệp sao lưu tổng</string>
+    <string name="import_master_backup_desc">Khôi phục cả dữ liệu ứng dụng và hồ sơ GFlow Engine từ một tệp sao lưu tổng</string>
     <string name="import_master_backup_success">Đã khôi phục bản sao lưu tổng</string>
     <string name="import_master_backup_failed">Nhập bản sao lưu tổng không thành công</string>
     <string name="sync_devices_title">Đồng bộ thiết bị</string>
@@ -1632,7 +1632,7 @@
     <string name="sync_error_peer_also_receive">Thiết bị kia cũng đang ở chế độ Nhận. Hãy đặt nó ở chế độ Gửi, rồi quét lại.</string>
     <string name="sync_error_qr_expired">Mã này đã hết hạn. Yêu cầu thiết bị kia tạo mã mới. Nếu mã liên tục hết hạn ngay, hãy kiểm tra ngày giờ trên cả hai thiết bị.</string>
     <string name="sync_error_qr_wrong_version">Phiên bản ứng dụng trên thiết bị kia không tương thích.</string>
-    <string name="sync_error_qr_not_flow">Đó có vẻ không phải dữ liệu kết nối Flow hợp lệ.</string>
+    <string name="sync_error_qr_not_flow">Đó có vẻ không phải dữ liệu kết nối GFlow hợp lệ.</string>
     <string name="sync_error_qr_bad_address">Dữ liệu kết nối thiếu địa chỉ mạng hợp lệ.</string>
     <string name="auto_backup_title">Sao lưu tự động</string>
     <string name="auto_backup_subtitle">Lên lịch sao lưu tự động vào thư mục</string>
@@ -1684,7 +1684,7 @@
     <string name="error_not_available">Video không khả dụng</string>
     <string name="error_not_available_hint">Video có thể đã bị xóa, chuyển riêng tư hoặc bị YouTube gỡ.</string>
     <string name="error_not_supported">Loại nội dung không được hỗ trợ</string>
-    <string name="error_not_supported_hint">Định dạng hoặc loại nội dung này không thể phát trong Flow.</string>
+    <string name="error_not_supported_hint">Định dạng hoặc loại nội dung này không thể phát trong GFlow.</string>
     <string name="error_no_internet">Không có kết nối internet</string>
     <string name="error_no_internet_hint">Kiểm tra Wi-Fi hoặc dữ liệu di động và thử lại.</string>
     <string name="error_timeout">Hết thời gian chờ</string>
@@ -1702,7 +1702,7 @@
     <string name="error_playback_failed">Phát lại thất bại</string>
     <string name="error_playback_failed_hint">Đã xảy ra lỗi trình phát không mong đợi. Vui lòng thử lại.</string>
     <string name="error_extraction_failed">Không thể phân tích dữ liệu video</string>
-    <string name="error_extraction_failed_hint">YouTube có thể đã thay đổi định dạng. Flow sẽ cập nhật — vui lòng thử lại sau.</string>
+    <string name="error_extraction_failed_hint">YouTube có thể đã thay đổi định dạng. GFlow sẽ cập nhật — vui lòng thử lại sau.</string>
     <string name="error_generic">Không tải được video</string>
     <string name="error_generic_hint">Lỗi không xác định. Vui lòng thử lại.</string>
     <string name="music_playback_warning_forbidden">Truy cập luồng nhạc bị từ chối. YouTube có thể hạn chế IP này; thử tải lại hoặc chuyển mạng/VPN.</string>
@@ -1873,7 +1873,7 @@
     <string name="shorts_playback_speed">Tốc độ phát</string>
     <string name="speed_normal">Bình thường</string>
     <string name="export_watch_history_title">Lịch sử xem</string>
-    <string name="export_watch_history_desc">Xuất dưới dạng JSON lịch sử YouTube (có thể nhập vào LibreTube và Flow)</string>
+    <string name="export_watch_history_desc">Xuất dưới dạng JSON lịch sử YouTube (có thể nhập vào LibreTube và GFlow)</string>
     <string name="history_export_failed">Không thể xuất lịch sử xem</string>
     <string name="history_delete_shorts">Xóa Shorts khỏi lịch sử</string>
     <string name="history_delete_shorts_title">Xóa Shorts?</string>
@@ -1886,7 +1886,7 @@
     <string name="no_match_found">Không tìm thấy kết quả phù hợp</string>
     <string name="recognition_error">Nhận diện thất bại</string>
     <string name="try_again">Thử lại</string>
-    <string name="search_in_flow">Tìm trong Flow</string>
+    <string name="search_in_flow">Tìm trong GFlow</string>
     <string name="recognition_search_history">Tìm bài hát đã nhận diện</string>
     <string name="recognition_history_empty">Bài hát được nhận diện sẽ xuất hiện tại đây</string>
     <string name="recognition_clear_history">Xóa lịch sử?</string>
@@ -1916,15 +1916,15 @@
     <string name="discord_presence_account">Tài khoản Discord</string>
     <string name="discord_presence_privacy_section">Quyền riêng tư và rủi ro tài khoản</string>
     <string name="discord_presence_privacy_title">Quyền riêng tư</string>
-    <string name="discord_presence_privacy_body">Khi bật, Flow chia sẻ tiêu đề, người sáng tạo, ảnh bìa và tiến trình phát của nội dung bạn xem. Tắt theo mặc định. Token Discord của bạn được mã hóa và không bao giờ được ghi nhật ký.</string>
+    <string name="discord_presence_privacy_body">Khi bật, GFlow chia sẻ tiêu đề, người sáng tạo, ảnh bìa và tiến trình phát của nội dung bạn xem. Tắt theo mặc định. Token Discord của bạn được mã hóa và không bao giờ được ghi nhật ký.</string>
     <string name="discord_presence_gateway_warning">Thao tác này đăng nhập bằng token Discord của bạn thay vì đăng nhập chính thức. Điều này vi phạm Điều khoản Dịch vụ của Discord và có thể khiến tài khoản bị hạn chế hoặc cấm.</string>
     <string name="discord_presence_risk_dialog_title">Chấp nhận rủi ro tài khoản Discord?</string>
-    <string name="discord_presence_risk_dialog_body">Kết nối sẽ cấp token Discord của bạn cho Flow. Token được mã hóa trên thiết bị này và chỉ gửi đến Discord. Phương thức này vi phạm Điều khoản Dịch vụ của Discord, nên tài khoản của bạn có thể bị hạn chế hoặc cấm.</string>
+    <string name="discord_presence_risk_dialog_body">Kết nối sẽ cấp token Discord của bạn cho GFlow. Token được mã hóa trên thiết bị này và chỉ gửi đến Discord. Phương thức này vi phạm Điều khoản Dịch vụ của Discord, nên tài khoản của bạn có thể bị hạn chế hoặc cấm.</string>
     <string name="discord_presence_risk_accept">Tôi hiểu, kết nối</string>
     <string name="discord_error_not_initialized">Discord Rich Presence chưa được khởi tạo.</string>
     <string name="discord_error_enable_before_connect">Bật Discord Rich Presence trước khi kết nối tài khoản.</string>
     <string name="discord_error_unavailable">Discord Rich Presence không khả dụng trong bản dựng này.</string>
-    <string name="discord_error_open_flow">Mở Flow trước khi kết nối Discord.</string>
+    <string name="discord_error_open_flow">Mở GFlow trước khi kết nối Discord.</string>
     <string name="discord_error_connection_in_progress">Đang có một kết nối Discord khác.</string>
     <string name="discord_error_login_timeout">Đăng nhập Discord hết thời gian.</string>
     <string name="discord_error_login_cancelled">Kết nối Discord đã bị hủy.</string>
@@ -1938,7 +1938,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Heartbeat Gateway không được xác nhận.</string>
     <string name="discord_error_heartbeat_failed">Heartbeat Gateway thất bại.</string>
     <string name="discord_account_fallback">Người dùng Discord</string>
-    <string name="discord_presence_playing_fallback">Đang phát trong Flow</string>
+    <string name="discord_presence_playing_fallback">Đang phát trong GFlow</string>
     <string name="discord_presence_by_creator">của %1$s</string>
     <string name="settings_item_interface_mode">Chế độ giao diện</string>
     <string name="settings_item_interface_mode_subtitle">Chọn bố cục tự động, di động hoặc TV</string>
@@ -1999,11 +1999,11 @@
     <string name="tv_music_no_lyrics">Không tìm thấy lời</string>
     <string name="tv_music_radio">Radio</string>
     <string name="tv_settings_appearance">Giao diện</string>
-    <string name="tv_settings_flow_engine">Động cơ Flow</string>
+    <string name="tv_settings_flow_engine">Động cơ GFlow</string>
     <string name="tv_settings_sync">Đồng bộ thiết bị</string>
     <string name="tv_sync_qr_session_active">Mã này hoạt động khi màn hình này đang mở.</string>
     <string name="tv_remote_guide_title">Hướng dẫn điều khiển từ xa và bàn phím</string>
-    <string name="tv_remote_guide_subtitle">Tham khảo nhanh để điều hướng Flow từ ghế sofa</string>
+    <string name="tv_remote_guide_subtitle">Tham khảo nhanh để điều hướng GFlow từ ghế sofa</string>
     <string name="tv_remote_guide_back">Quay lại cài đặt</string>
     <string name="tv_guide_navigation_title">Điều hướng</string>
     <string name="tv_guide_search_title">Tìm kiếm &amp; duyệt</string>
@@ -2048,9 +2048,9 @@
     <string name="tv_theme_variant_amoled">AMOLED</string>
     <string name="tv_about_version">Phiên bản %1$s</string>
     <string name="widget_now_playing_label">Đang phát</string>
-    <string name="widget_now_playing_description">Điều khiển nhạc đang phát trong Flow</string>
+    <string name="widget_now_playing_description">Điều khiển nhạc đang phát trong GFlow</string>
     <string name="widget_quick_actions_label">Hành động nhanh</string>
-    <string name="widget_quick_actions_description">Tìm kiếm Flow và truy cập tải xuống, lịch sử, nhận diện</string>
+    <string name="widget_quick_actions_description">Tìm kiếm GFlow và truy cập tải xuống, lịch sử, nhận diện</string>
     <string name="widget_recognize_label">Nhận diện nhạc</string>
     <string name="widget_recognize_description">Nhận diện bài hát xung quanh bằng một chạm</string>
     <string name="widget_turntable_label">Đĩa than</string>
@@ -2083,7 +2083,7 @@
     <string name="ui_navigate">Điều hướng</string>
     <string name="ui_options">Tùy chọn</string>
     <string name="ui_selected">Đã chọn</string>
-    <string name="ui_flow_logo">Logo Flow</string>
+    <string name="ui_flow_logo">Logo GFlow</string>
     <string name="ui_list_view">Xem dạng danh sách</string>
     <string name="ui_grid_view">Xem dạng lưới</string>
     <string name="ui_back">Quay lại</string>
@@ -2106,7 +2106,7 @@
     <string name="ui_no_crash_logs">Không có nhật ký sự cố</string>
     <string name="ui_copy_log">Sao chép nhật ký</string>
     <string name="ui_clear_and_continue">Xóa &amp; Tiếp tục</string>
-    <string name="ui_crashed_last_session">Flow đã gặp sự cố ở phiên trước</string>
+    <string name="ui_crashed_last_session">GFlow đã gặp sự cố ở phiên trước</string>
     <string name="ui_copy_log_description">Sao chép nhật ký dưới đây và dán vào issue GitHub để được sửa.</string>
     <string name="ui_search_settings">Tìm trong cài đặt…</string>
     <string name="ui_custom_interest_title">Thêm sở thích tùy chỉnh</string>
@@ -2114,7 +2114,7 @@
     <string name="ui_custom_interest_hint">Sở thích tùy chỉnh (ví dụ: Jazz, Vật lý thiên văn)</string>
     <string name="ui_add_interest">Thêm sở thích</string>
     <string name="ui_version">Phiên bản %1$s</string>
-    <string name="update_download_prompt">Đã có phiên bản mới của Flow (%1$s). Tải APK mới nhất?</string>
+    <string name="update_download_prompt">Đã có phiên bản mới của GFlow (%1$s). Tải APK mới nhất?</string>
     <string name="ui_instrumental">K H Ô N G L Ờ I</string>
     <string name="ui_playlist_empty">Danh sách phát trống</string>
     <string name="ui_playlist_saved_to_library">Đã lưu danh sách phát vào thư viện</string>
@@ -2221,9 +2221,9 @@
     <string name="download_failed_audio_length">Không lấy được độ dài nội dung âm thanh</string>
     <string name="download_workers_failed">Một hoặc nhiều tác vụ thất bại</string>
     <string name="download_block_failed">Block %1$s thất bại: %2$s</string>
-    <string name="import_migrate_description">Di chuyển đăng ký và lịch sử từ nền tảng khác đến Flow liền mạch.</string>
+    <string name="import_migrate_description">Di chuyển đăng ký và lịch sử từ nền tảng khác đến GFlow liền mạch.</string>
     <string name="import_backup_restore">Sao lưu &amp; Phục hồi</string>
-    <string name="import_manage_backups">Quản lý bản sao lưu Flow</string>
+    <string name="import_manage_backups">Quản lý bản sao lưu GFlow</string>
     <string name="import_external_services">Dịch vụ bên ngoài</string>
     <string name="import_other_youtube_clients">Nhập từ ứng dụng YouTube khác</string>
     <string name="imported_successfully">%1$s đã nhập thành công</string>
@@ -2247,7 +2247,7 @@
     <string name="reorder_queue_item">Sắp xếp lại mục hàng chờ</string>
     <string name="topic_score_prefix">Điểm số</string>
     <string name="notif_background_restricted_title">Kiểm tra nền bị hạn chế</string>
-    <string name="notif_background_restricted_subtitle">Android chặn kiểm tra khi Flow đang đóng. Nhấn để cho phép hoạt động nền.</string>
+    <string name="notif_background_restricted_subtitle">Android chặn kiểm tra khi GFlow đang đóng. Nhấn để cho phép hoạt động nền.</string>
     <plurals name="subscriptions_failed_channels_title">
         <item quantity="other">Không thể tải %d kênh</item>
     </plurals>
@@ -2275,7 +2275,7 @@
     <string name="player_appearance_seek_gesture_subtitle">Vuốt ngang trên video để tua</string>
     <string name="player_settings_subtitle_language">Ngôn ngữ phụ đề ưu tiên</string>
     <string name="player_settings_subtitle_language_dialog_title">Ngôn ngữ phụ đề</string>
-    <string name="player_settings_subtitle_language_dialog_body">Phụ đề sẽ mở bằng ngôn ngữ này khi có sẵn. Nếu không, Flow sẽ dịch một bản phụ đề hiện có.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Phụ đề sẽ mở bằng ngôn ngữ này khi có sẵn. Nếu không, GFlow sẽ dịch một bản phụ đề hiện có.</string>
     <string name="player_settings_subtitle_language_none">Không ưu tiên</string>
     <string name="player_settings_subtitle_language_none_desc">Dùng bản phụ đề đầu tiên mà video cung cấp</string>
     <string name="player_settings_auto_enable_subtitles">Tự động bật phụ đề</string>
@@ -2316,7 +2316,7 @@
     <string name="sync_collection_likes_body">Video và nhạc đã thích và không thích.</string>
     <string name="sync_collection_subscriptions_body">Các kênh bạn theo dõi.</string>
     <string name="sync_collection_settings_body">Tùy chọn phát, giao diện và tải xuống.</string>
-    <string name="sync_collection_recommendation_profile_body">Những gì Flow đã tìm hiểu về nội dung bạn xem.</string>
+    <string name="sync_collection_recommendation_profile_body">Những gì GFlow đã tìm hiểu về nội dung bạn xem.</string>
     <string name="sync_waiting_for_peer">Đang chờ thiết bị còn lại kết nối…</string>
     <string name="sync_cancel_session">Ngắt đồng bộ</string>
     <string name="sync_expires_label">Mã hết hạn</string>
@@ -2398,8 +2398,8 @@
     <string name="audio_bitrate_kbps_template">%1$d kbps</string>
     <string name="explicit_badge">E</string>
     <string name="check_out_short_template">Xem Short này: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Flow không thể mở loại liên kết này</string>
-    <string name="music_service_disabled">Không thể phát nhạc. Dịch vụ nhạc của Flow đã bị tắt trên thiết bị này.</string>
+    <string name="link_not_supported">GFlow không thể mở loại liên kết này</string>
+    <string name="music_service_disabled">Không thể phát nhạc. Dịch vụ nhạc của GFlow đã bị tắt trên thiết bị này.</string>
     <string name="quick_action_watched">Đã xem</string>
     <string name="quick_action_go_to">Đi tới</string>
     <string name="quick_action_artists">Nghệ sĩ</string>
@@ -2462,7 +2462,7 @@
     <string name="player_time_separator">/</string>
     <string name="you">Bạn</string>
     <string name="downloads_recover_title">Tìm nội dung tải xuống từ lần cài đặt trước</string>
-    <string name="downloads_recover_body">Flow lưu nội dung tải xuống trong Download/Flow và Music/Flow. Để liệt kê các tệp do lần cài đặt trước đã lưu ở đó, hãy cho phép truy cập video và âm thanh.</string>
+    <string name="downloads_recover_body">GFlow lưu nội dung tải xuống trong Download/Flow và Music/Flow. Để liệt kê các tệp do lần cài đặt trước đã lưu ở đó, hãy cho phép truy cập video và âm thanh.</string>
     <string name="downloads_recover_allow">Cho phép truy cập</string>
     <string name="downloads_recover_dismiss">Để sau</string>
     <plurals name="downloads_recovered_count">
@@ -2584,12 +2584,12 @@
         <item quantity="other">Thao tác này xóa %d thông báo. Không thể hoàn tác.</item>
     </plurals>
     <string name="notifications_clear_confirm">Xóa tất cả</string>
-    <string name="deep_flow_scrobble_title">Ghi nhận lượt nghe trong Deep Flow</string>
-    <string name="taste_learning_paused">Deep Flow đang bật, đã tạm dừng học hỏi</string>
+    <string name="deep_flow_scrobble_title">Ghi nhận lượt nghe trong Deep GFlow</string>
+    <string name="taste_learning_paused">Deep GFlow đang bật, đã tạm dừng học hỏi</string>
     <string name="deep_flow_scrobble_subtitle">Tiếp tục gửi lượt nghe đến Last.fm, Libre.fm và ListenBrainz</string>
     <string name="deep_flow_on_search_title">Hiện trên tìm kiếm</string>
-    <string name="deep_flow_on_search_subtitle">Công tắc Deep Flow phía trên tìm kiếm gần đây</string>
-    <string name="deep_flow_long_press_hint">Nhấn giữ logo hoặc tên Flow trên Trang chủ để bật/tắt Deep Flow</string>
+    <string name="deep_flow_on_search_subtitle">Công tắc Deep GFlow phía trên tìm kiếm gần đây</string>
+    <string name="deep_flow_long_press_hint">Nhấn giữ logo hoặc tên GFlow trên Trang chủ để bật/tắt Deep GFlow</string>
     <plurals name="deep_flow_duration_hours">
         <item quantity="other">%1$d giờ</item>
     </plurals>
@@ -2691,7 +2691,7 @@
     <string name="content_settings_home_subscriptions_subtitle">Trộn video từ các kênh bạn theo dõi vào Trang chủ</string>
     <string name="settings_section_watch_history">Lịch sử xem</string>
     <string name="pause_watch_history_title">Tạm dừng lịch sử xem</string>
-    <string name="pause_watch_history_subtitle">Ngừng lưu nội dung bạn xem. Deep Flow cũng tạm dừng học hỏi</string>
+    <string name="pause_watch_history_subtitle">Ngừng lưu nội dung bạn xem. Deep GFlow cũng tạm dừng học hỏi</string>
     <string name="content_settings_channel_shorts_tab_title">Tab Shorts trên kênh</string>
     <string name="content_settings_channel_shorts_tab_subtitle">Giữ tab Shorts của kênh khi Shorts bị ẩn</string>
     <string name="content_settings_hide_watched_shorts_title">Ẩn Shorts đã xem</string>
@@ -2722,8 +2722,8 @@
     <string name="proxy_settings_vpn_paused">Proxy đã tạm dừng</string>
     <string name="proxy_settings_vpn_paused_subtitle">VPN đang bật nên lưu lượng kết nối trực tiếp.</string>
     <string name="pip_listen_in_background">Nghe trong nền</string>
-    <string name="player_settings_keep_playing_after_swipe">Tiếp tục phát sau khi đóng Flow</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">Tiếp tục phát khi bạn vuốt Flow khỏi danh sách ứng dụng gần đây</string>
+    <string name="player_settings_keep_playing_after_swipe">Tiếp tục phát sau khi đóng GFlow</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">Tiếp tục phát khi bạn vuốt GFlow khỏi danh sách ứng dụng gần đây</string>
     <plurals name="player_settings_shorts_playback_mode_auto_interval_summary">
         <item quantity="other">Tự động cuộn mỗi %1$d giây</item>
     </plurals>
@@ -2791,7 +2791,7 @@
     <string name="cache_videos_size_title">Dung lượng bộ nhớ đệm video</string>
     <string name="cache_songs_size_title">Dung lượng bộ nhớ đệm bài hát</string>
     <string name="cache_artwork_size_title">Dung lượng bộ nhớ đệm ảnh bìa</string>
-    <string name="cache_size_applies_on_restart">Áp dụng vào lần khởi động tiếp theo của Flow.</string>
+    <string name="cache_size_applies_on_restart">Áp dụng vào lần khởi động tiếp theo của GFlow.</string>
     <string name="shorts_linked_video">Video liên quan</string>
     <plurals name="topics_count_template">
         <item quantity="other">%1$d chủ đề</item>
@@ -2876,7 +2876,7 @@
     <plurals name="threads_count_label">
         <item quantity="other">%1$d luồng</item>
     </plurals>
-    <string name="support_flow_open_collective">Hỗ trợ Flow trên Open Collective</string>
+    <string name="support_flow_open_collective">Hỗ trợ GFlow trên Open Collective</string>
     <string name="about_notices">Thông báo mã nguồn mở</string>
     <string name="about_notices_summary">Danh sách từ và mã từ các dự án khác</string>
     <string name="playlist_downloading_template">Đang tải xuống: %1$s</string>
@@ -2902,7 +2902,7 @@
     <string name="onboarding_step_interests">Sở thích</string>
     <string name="onboarding_step_channels">Kênh</string>
     <string name="onboarding_step_import">Nhập</string>
-    <string name="onboarding_import_source_flow">Bản sao lưu Flow</string>
+    <string name="onboarding_import_source_flow">Bản sao lưu GFlow</string>
     <string name="onboarding_import_source_youtube">YouTube</string>
     <string name="onboarding_import_footnote">Mọi mục ở đây đều không bắt buộc. Cài đặt cũng có các tùy chọn nhập tương tự.</string>
     <string name="onboarding_import_done">Đã nhập</string>
@@ -2919,7 +2919,7 @@
     <plurals name="onboarding_pick_more">
         <item quantity="other">Chọn thêm %d</item>
     </plurals>
-    <string name="onboarding_welcome_title">Biến Flow thành của bạn</string>
+    <string name="onboarding_welcome_title">Biến GFlow thành của bạn</string>
     <string name="onboarding_welcome_subtitle">Video và nhạc xoay quanh điều bạn yêu thích. Thiết lập chỉ mất một phút.</string>
     <string name="onboarding_alerts_title">Không bỏ lỡ video mới</string>
     <string name="onboarding_alerts_subtitle">Nhận thông báo khi kênh của bạn đăng nội dung mới.</string>
@@ -2992,7 +2992,7 @@
     <string name="settings_resume_from_headphones_title">Tiếp tục từ tai nghe</string>
     <string name="settings_resume_from_headphones_summary">Nút Phát trên tai nghe sẽ phát lại các bài hát gần nhất</string>
     <string name="playback_background_restricted_title">Hoạt động nền bị hạn chế</string>
-    <string name="playback_background_restricted_subtitle">Điện thoại có thể dừng Flow khi bạn vuốt ứng dụng đi. Nhấn để cho phép.</string>
+    <string name="playback_background_restricted_subtitle">Điện thoại có thể dừng GFlow khi bạn vuốt ứng dụng đi. Nhấn để cho phép.</string>
     <string name="settings_music_side_swipes_title">Vuốt đổi tốc độ và âm lượng</string>
     <string name="settings_music_side_swipes_summary">Vuốt bên trái để đổi tốc độ, bên phải để đổi âm lượng</string>
     <string name="music_watch_video_desc">Mở video nhạc trong trình phát video</string>
@@ -3118,7 +3118,7 @@
     <string name="eq_bass_boost">Tăng bass</string>
     <string name="eq_edit">Sửa bộ cân bằng</string>
     <string name="eq_system">Bộ cân bằng hệ thống</string>
-    <string name="eq_system_desc">Cộng vào bộ cân bằng của Flow</string>
+    <string name="eq_system_desc">Cộng vào bộ cân bằng của GFlow</string>
     <string name="eq_graph_description">Đường cong đáp ứng, %1$d dải tần. Kéo một điểm để thay đổi.</string>
     <string name="eq_graph_hint">Chạm vào đường cong để thêm dải tần</string>
     <string name="eq_name">Tên</string>
@@ -3168,7 +3168,7 @@
     <string name="download_size_estimate">~%1$s</string>
     <string name="download_ask_every_time_title">Hỏi mỗi lần</string>
     <string name="download_ask_every_time_summary">Khi tắt, mục Tải xuống sẽ dùng chất lượng tải xuống của bạn</string>
-    <string name="share_download_with_flow">Tải xuống bằng Flow</string>
+    <string name="share_download_with_flow">Tải xuống bằng GFlow</string>
     <string name="share_download_not_a_video">Chỉ có thể tải video từ liên kết được chia sẻ</string>
     <string name="downloads_storage_card_title">Tóm tắt dung lượng</string>
     <string name="downloads_storage_card_summary">Hiện dung lượng đã dùng và còn trống ở đầu mục Tải xuống</string>
@@ -3212,7 +3212,7 @@
     <string name="subtitle_timing_step_template">%1$s giây</string>
     <string name="download_subtitle_file">Tệp phụ đề</string>
     <string name="download_subtitle_file_subtitle">Lưu phụ đề theo ngôn ngữ phụ đề của bạn cạnh video được tải xuống mà không qua menu</string>
-    <string name="subtitle_add_file_failed">Flow không thể đọc tệp đó dưới dạng phụ đề</string>
+    <string name="subtitle_add_file_failed">GFlow không thể đọc tệp đó dưới dạng phụ đề</string>
     <string name="subtitle_fullscreen_position_template">Vị trí ở chế độ toàn màn hình: %1$d</string>
     <string name="subtitle_fullscreen_landscape">Ngang</string>
     <string name="subtitle_fullscreen_vertical">Dọc</string>
@@ -3258,16 +3258,16 @@
     <string name="linked_consent_ask">Hỏi mỗi lần</string>
     <string name="linked_consent_allowed">Được phép</string>
     <string name="linked_consent_declined">Không được phép</string>
-    <string name="linked_intro">Giữ thiết bị này đồng bộ với các thiết bị khác qua máy chủ đồng bộ Flow của riêng bạn, thư mục WebDAV hoặc mạng Wi-Fi. Mọi dữ liệu đều được mã hóa trên thiết bị của bạn; không máy chủ nào đọc được.</string>
+    <string name="linked_intro">Giữ thiết bị này đồng bộ với các thiết bị khác qua máy chủ đồng bộ GFlow của riêng bạn, thư mục WebDAV hoặc mạng Wi-Fi. Mọi dữ liệu đều được mã hóa trên thiết bị của bạn; không máy chủ nào đọc được.</string>
     <string name="linked_create_title">Tạo nhóm</string>
-    <string name="linked_create_body">Bắt đầu liên kết trên máy chủ đồng bộ Flow, trong thư mục WebDAV hoặc trên mạng này</string>
+    <string name="linked_create_body">Bắt đầu liên kết trên máy chủ đồng bộ GFlow, trong thư mục WebDAV hoặc trên mạng này</string>
     <string name="linked_where_title">Các thiết bị của bạn nên đồng bộ ở đâu?</string>
     <string name="linked_restore_where_title">Nhóm ở đâu?</string>
-    <string name="linked_where_server">Máy chủ đồng bộ Flow</string>
+    <string name="linked_where_server">Máy chủ đồng bộ GFlow</string>
     <string name="linked_where_server_body">Máy chủ của riêng bạn: cập nhật trực tiếp và đồng bộ nhanh nhất. Cần địa chỉ và mã quản trị của máy chủ</string>
     <string name="linked_where_webdav">Thư mục WebDAV</string>
     <string name="linked_where_webdav_body">Nextcloud hoặc máy chủ WebDAV khác. Cần địa chỉ thư mục, tên người dùng và mật khẩu</string>
-    <string name="linked_webdav_body">Dùng một thư mục trống chỉ dành cho Flow. Thông tin đăng nhập chỉ được lưu trong kho bảo mật của thiết bị này và được chuyển cho các thiết bị bạn liên kết.</string>
+    <string name="linked_webdav_body">Dùng một thư mục trống chỉ dành cho GFlow. Thông tin đăng nhập chỉ được lưu trong kho bảo mật của thiết bị này và được chuyển cho các thiết bị bạn liên kết.</string>
     <string name="linked_webdav_url">Địa chỉ thư mục</string>
     <string name="linked_webdav_url_hint">https://cloud.example.org/remote.php/dav/files/you/flow-sync/</string>
     <string name="linked_webdav_user">Tên người dùng</string>
@@ -3402,7 +3402,7 @@
     <string name="linked_profile_add_body">Hồ sơ mới trên thiết bị này sẽ đồng bộ với hồ sơ đó.</string>
     <string name="linked_profile_add">Thêm</string>
     <string name="linked_profile_limit">Thiết bị này đã có %1$d hồ sơ.</string>
-    <string name="linked_profile_switch_body">Chỉ hồ sơ đang dùng mới có thể bắt đầu đồng bộ, nên Flow sẽ khởi động lại trong hồ sơ đó trước. Sau đó bật đồng bộ tại đó.</string>
+    <string name="linked_profile_switch_body">Chỉ hồ sơ đang dùng mới có thể bắt đầu đồng bộ, nên GFlow sẽ khởi động lại trong hồ sơ đó trước. Sau đó bật đồng bộ tại đó.</string>
     <string name="linked_profile_switch">Chuyển để đồng bộ</string>
     <string name="sync_default_only_title">Chuyển sang %1$s để đồng bộ</string>
     <string name="sync_collection_music_profile">Hồ sơ gu âm nhạc</string>
@@ -3414,10 +3414,10 @@
     <string name="sync_copy_connection_data">Sao chép dữ liệu kết nối</string>
     <string name="sync_connect">Kết nối</string>
     <string name="sync_verification_after_connect">Sau khi kết nối, hãy kiểm tra cả hai thiết bị hiển thị cùng một mã.</string>
-    <string name="sync_error_qr_not_local">Mã này trỏ ra ngoài mạng cục bộ của bạn nên Flow sẽ không kết nối. Chỉ dùng mã do thiết bị của chính bạn hiển thị.</string>
+    <string name="sync_error_qr_not_local">Mã này trỏ ra ngoài mạng cục bộ của bạn nên GFlow sẽ không kết nối. Chỉ dùng mã do thiết bị của chính bạn hiển thị.</string>
     <string name="sync_error_no_peer">Không có thiết bị nào kết nối trước khi mã hết hạn. Kiểm tra cả hai thiết bị cùng Wi-Fi rồi thử lại.</string>
     <string name="sync_error_unreachable">Không thể kết nối đến thiết bị kia. Kiểm tra cả hai thiết bị cùng Wi-Fi và VPN hoặc tường lửa không chặn kết nối.</string>
-    <string name="sync_error_timeout">Thiết bị kia ngừng phản hồi. Giữ Flow mở trên cả hai thiết bị rồi thử lại.</string>
+    <string name="sync_error_timeout">Thiết bị kia ngừng phản hồi. Giữ GFlow mở trên cả hai thiết bị rồi thử lại.</string>
     <string name="sync_error_peer_closed">Thiết bị kia đã đóng kết nối. Kiểm tra thông báo trên đó rồi thử lại.</string>
     <string name="sync_error_corrupted">Dữ liệu bị hỏng trong quá trình truyền. Hãy thử lại.</string>
     <string name="sync_error_apply_failed">Dữ liệu đã đến nhưng không thể lưu. Không có gì trên thiết bị này bị thay đổi.</string>
@@ -3425,13 +3425,13 @@
     <string name="sync_error_code_not_confirmed">Mã xác minh chưa được xác nhận nên không có gì được truyền.</string>
     <string name="sync_error_code_rejected">Thiết bị kia không xác nhận mã xác minh nên không có gì được truyền.</string>
     <string name="sync_error_declined">Việc hợp nhất đã bị từ chối. Không có gì được truyền.</string>
-    <string name="sync_error_protocol">Hai thiết bị không thể thống nhất các bước đồng bộ. Cập nhật Flow trên cả hai thiết bị rồi thử lại.</string>
+    <string name="sync_error_protocol">Hai thiết bị không thể thống nhất các bước đồng bộ. Cập nhật GFlow trên cả hai thiết bị rồi thử lại.</string>
     <string name="sync_error_peer">Thiết bị kia báo lỗi: %1$s</string>
     <string name="sync_step_title_manual">Nhập dữ liệu kết nối</string>
     <plurals name="sync_selected_count">
         <item quantity="other">Đã chọn %1$d trên %2$d</item>
     </plurals>
-    <string name="sync_collection_music_profile_body">Những gì Flow đã tìm hiểu về nội dung bạn nghe.</string>
+    <string name="sync_collection_music_profile_body">Những gì GFlow đã tìm hiểu về nội dung bạn nghe.</string>
     <plurals name="export_newpipe_subs_skipped">
         <item quantity="other">Đã xuất, nhưng bỏ sót %1$d kênh không có ID kênh</item>
     </plurals>
@@ -3456,10 +3456,10 @@
     <string name="player_settings_overlay_sponsorblock_subtitle">Hiển thị khi SponsorBlock bật và video có phân đoạn</string>
     <string name="player_settings_overlay_next_prev">Nút trước và tiếp theo</string>
     <string name="player_settings_overlay_next_prev_subtitle">Hiển thị nút video trước và tiếp theo trên lớp phủ trình phát</string>
-    <string name="diagnostics_report_subject">Báo cáo chẩn đoán Flow</string>
+    <string name="diagnostics_report_subject">Báo cáo chẩn đoán GFlow</string>
     <string name="diagnostics_reset_session">Đặt lại phiên YouTube</string>
     <string name="diagnostics_reset_session_confirm_title">Đặt lại phiên YouTube?</string>
-    <string name="diagnostics_reset_session_confirm_body">Flow sẽ tạo một danh tính phát mới. Hãy thử nếu video dừng sau một phút hoặc không phát được.\n\nViệc phát có thể chưa ổn định trong một hai phút. Dữ liệu đã lưu của bạn không bị ảnh hưởng.</string>
+    <string name="diagnostics_reset_session_confirm_body">GFlow sẽ tạo một danh tính phát mới. Hãy thử nếu video dừng sau một phút hoặc không phát được.\n\nViệc phát có thể chưa ổn định trong một hai phút. Dữ liệu đã lưu của bạn không bị ảnh hưởng.</string>
     <string name="diagnostics_reset_session_done">Đã đặt lại phiên YouTube. Mở lại video để thử lại.</string>
     <string name="diagnostics_profiles_section">Hồ sơ (gỡ lỗi)</string>
     <string name="diagnostics_profiles_footer">Chỉ bản gỡ lỗi. Chuyển hồ sơ sẽ khởi động lại ứng dụng.</string>
@@ -3526,7 +3526,7 @@
     <string name="profiles_copy_subscriptions">Kênh đã đăng ký</string>
     <string name="profiles_copy_subscriptions_summary">Kênh và nhóm kênh</string>
     <string name="profiles_copy_recommendations">Gợi ý</string>
-    <string name="profiles_copy_recommendations_summary">Những gì Flow đã tìm hiểu về sở thích của bạn</string>
+    <string name="profiles_copy_recommendations_summary">Những gì GFlow đã tìm hiểu về sở thích của bạn</string>
     <string name="profiles_create_and_switch">Tạo và chuyển</string>
     <string name="profiles_create">Tạo hồ sơ</string>
     <string name="profiles_save">Lưu</string>
@@ -3587,12 +3587,12 @@
     <string name="widget_week_title">7 ngày qua</string>
     <string name="widget_week_top_artist">Nghệ sĩ hàng đầu tháng này</string>
     <string name="settings_widgets_title">Tiện ích</string>
-    <string name="settings_widgets_summary">Đưa Flow lên màn hình chính</string>
+    <string name="settings_widgets_summary">Đưa GFlow lên màn hình chính</string>
     <string name="settings_widgets_add_header">Thêm vào màn hình chính</string>
     <string name="settings_widgets_footer">Chạm vào một tiện ích để đặt, hoặc nhấn giữ màn hình chính.</string>
     <string name="settings_widgets_unsupported">Trình khởi chạy của bạn không thể thêm tiện ích cho ứng dụng. Nhấn giữ màn hình chính để thêm.</string>
     <string name="settings_keywords_widgets">màn hình chính, trình khởi chạy, tiện ích, đang phát, đĩa than</string>
-    <string name="crash_title">Flow đã đóng đột ngột</string>
+    <string name="crash_title">GFlow đã đóng đột ngột</string>
     <string name="crash_subtitle">Báo cáo này được lưu trên thiết bị cho đến khi bạn chia sẻ.</string>
     <string name="crash_summary_error">Lỗi</string>
     <string name="crash_summary_message">Thông báo</string>
@@ -3626,7 +3626,7 @@
     <string name="playlist_move_to_videos">Chuyển sang Video</string>
     <string name="playlist_moved_to_music">Đã chuyển sang Âm nhạc</string>
     <string name="playlist_moved_to_videos">Đã chuyển sang Video</string>
-    <string name="notification_channel_downloads_name">Tải xuống Flow</string>
+    <string name="notification_channel_downloads_name">Tải xuống GFlow</string>
     <string name="notification_download_paused">Đã tạm dừng — %1$s</string>
     <string name="notification_download_paused_hint">chạm để tiếp tục</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -3639,10 +3639,10 @@
     <plurals name="notification_new_videos_from_subscriptions">
         <item quantity="other">%1$d video mới từ kênh đã đăng ký</item>
     </plurals>
-    <string name="update_downloading_notification">Đang tải Flow %1$s</string>
-    <string name="update_ready_notification">Flow %1$s đã sẵn sàng</string>
+    <string name="update_downloading_notification">Đang tải GFlow %1$s</string>
+    <string name="update_ready_notification">GFlow %1$s đã sẵn sàng</string>
     <string name="update_ready_notification_text">Đã xác minh. Chạm để cài đặt.</string>
-    <string name="update_title">Flow %1$s đã có</string>
+    <string name="update_title">GFlow %1$s đã có</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Để sau</string>
     <string name="update_skip_version">Bỏ qua phiên bản này</string>
@@ -3654,11 +3654,11 @@
     <string name="update_action_allow">Cho phép cài đặt</string>
     <string name="update_action_install">Cài đặt bản cập nhật</string>
     <string name="update_action_installing">Đang cài đặt</string>
-    <string name="update_permission_notice">Cho phép Flow cài đặt bản cập nhật. Android chỉ hỏi một lần.</string>
+    <string name="update_permission_notice">Cho phép GFlow cài đặt bản cập nhật. Android chỉ hỏi một lần.</string>
     <string name="update_failed_network">Quá trình tải đã dừng. Kiểm tra kết nối và thử lại.</string>
     <string name="update_failed_storage">Không đủ dung lượng cho bản cập nhật.</string>
     <string name="update_failed_checksum">Tệp không khớp với bản phát hành nên đã bị xóa. Hãy thử lại.</string>
-    <string name="update_failed_package">Tệp không phải bản cập nhật Flow nên đã bị xóa.</string>
+    <string name="update_failed_package">Tệp không phải bản cập nhật GFlow nên đã bị xóa.</string>
     <string name="update_failed_install">Android không thể cài đặt bản cập nhật. Hãy thử lại.</string>
     <string name="error_channel_link_not_found">Không tìm thấy kênh mà liên kết này trỏ đến</string>
     <string name="error_failed_to_load_artist">Không thể tải nghệ sĩ này</string>
@@ -3690,7 +3690,7 @@
         <item quantity="other">%1$d tệp bị ẩn</item>
     </plurals>
     <string name="local_manage">Quản lý</string>
-    <string name="local_partial_access_title">Flow chỉ thấy các video bạn đã chọn</string>
+    <string name="local_partial_access_title">GFlow chỉ thấy các video bạn đã chọn</string>
     <string name="local_partial_access_body">Cho phép truy cập tất cả video để xem phần còn lại.</string>
     <string name="local_open_settings">Mở cài đặt</string>
     <string name="local_permission_denied_body">Cho phép truy cập video và nhạc trong cài đặt ứng dụng để xem tại đây.</string>
@@ -3744,7 +3744,7 @@
     <string name="downloads_sort_largest">Lớn nhất</string>
     <string name="downloads_sort_title">Tiêu đề</string>
     <string name="downloads_sort_channel">Kênh</string>
-    <string name="downloads_storage_used">%1$s trong Flow</string>
+    <string name="downloads_storage_used">%1$s trong GFlow</string>
     <string name="downloads_storage_free">Trống %1$s</string>
     <string name="downloads_storage_videos">Video %1$s</string>
     <string name="downloads_storage_music">Nhạc %1$s</string>
@@ -3819,7 +3819,7 @@
     <string name="settings_about_summary">Phiên bản, giấy phép và liên kết</string>
     <string name="settings_theme_summary">Bảng màu và kiểu sáng hoặc tối</string>
     <string name="settings_font_title">Phông chữ</string>
-    <string name="settings_font_summary">Kiểu chữ dùng trong toàn bộ Flow</string>
+    <string name="settings_font_summary">Kiểu chữ dùng trong toàn bộ GFlow</string>
     <string name="settings_keywords_font">kiểu chữ, văn bản, chữ cái, ttf, otf</string>
     <string name="font_system_default">Mặc định hệ thống</string>
     <string name="font_condensed">Thu hẹp</string>
@@ -3926,14 +3926,14 @@
     <string name="settings_section_watched">Video đã xem</string>
     <string name="settings_section_sharing">Chia sẻ</string>
     <string name="settings_section_links">Liên kết</string>
-    <string name="content_settings_open_links_title">Mở liên kết YouTube trong Flow</string>
+    <string name="content_settings_open_links_title">Mở liên kết YouTube trong GFlow</string>
     <string name="content_settings_open_links_subtitle">Chọn liên kết nào mở tại đây</string>
     <string name="content_settings_open_links_all">Bật cho mọi địa chỉ YouTube</string>
     <string name="content_settings_open_links_some">Bật cho %1$d trên %2$d địa chỉ</string>
     <string name="content_settings_open_links_off">Tắt. Liên kết mở trong ứng dụng khác</string>
     <string name="content_settings_open_links_system_asks">Android hỏi ứng dụng muốn dùng</string>
     <string name="content_settings_shared_links_title">Liên kết được chia sẻ</string>
-    <string name="content_settings_shared_links_subtitle">Điều gì xảy ra khi video được chia sẻ đến Flow</string>
+    <string name="content_settings_shared_links_subtitle">Điều gì xảy ra khi video được chia sẻ đến GFlow</string>
     <string name="content_settings_shared_links_dialog_body">Liên kết bạn chạm trong ứng dụng khác luôn phát.</string>
     <string name="content_settings_shared_links_play">Phát ngay</string>
     <string name="content_settings_shared_links_ask_while_playing">Hỏi khi đang phát nội dung khác</string>
@@ -3956,7 +3956,7 @@
     <string name="settings_backup_tab_auto">Tự động</string>
     <string name="settings_backup_full">Sao lưu đầy đủ</string>
     <string name="settings_backup_individual">Xuất riêng từng mục</string>
-    <string name="settings_backup_restore_flow">Khôi phục từ Flow</string>
+    <string name="settings_backup_restore_flow">Khôi phục từ GFlow</string>
     <string name="settings_backup_source_youtube">YouTube và Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -3978,7 +3978,7 @@
     <string name="settings_storage_access_summary">Cũng cho phép Phương tiện cục bộ liệt kê tệp do ứng dụng khác lưu</string>
     <string name="settings_storage_usage">Trống %1$s trên %2$s</string>
     <string name="settings_location_default">Mặc định</string>
-    <string name="settings_music_folder_label">Nhạc / Flow</string>
+    <string name="settings_music_folder_label">Nhạc / GFlow</string>
     <string name="settings_keywords_downloads">lưu ngoại tuyến, thư mục, lưu trữ, thẻ sd</string>
     <string name="settings_section_notification_types">Thông báo cho tôi về</string>
     <string name="settings_keywords_notifications">cảnh báo, thông báo đẩy, video mới, kiểm tra nền, shorts</string>
@@ -4018,7 +4018,7 @@
     <string name="settings_changelog_all_releases">Tất cả bản phát hành trên GitHub</string>
     <string name="settings_changelog_expand">Hiện thay đổi</string>
     <string name="settings_changelog_collapse">Ẩn thay đổi</string>
-    <string name="settings_creator_role">Người tạo và phát triển Flow</string>
+    <string name="settings_creator_role">Người tạo và phát triển GFlow</string>
     <string name="device_info_section_device">Thiết bị</string>
     <string name="device_info_section_system">Hệ thống</string>
     <string name="device_info_section_display">Màn hình</string>
@@ -4069,7 +4069,7 @@
     <string name="settings_custom_theme_start_from">Bắt đầu từ</string>
     <string name="settings_custom_theme_count">%1$d trên %2$d giao diện</string>
     <string name="settings_custom_theme_empty">Chưa có giao diện tùy chỉnh</string>
-    <string name="settings_custom_theme_empty_body">Bắt đầu từ bất kỳ bảng màu nào, hoặc nhập giao diện được tạo trong Flow Desktop.</string>
+    <string name="settings_custom_theme_empty_body">Bắt đầu từ bất kỳ bảng màu nào, hoặc nhập giao diện được tạo trong GFlow Desktop.</string>
     <string name="settings_custom_theme_import_failed">Tệp đó không có giao diện hợp lệ</string>
     <string name="settings_custom_theme_limit">Bạn có thể lưu tối đa %1$d giao diện</string>
     <string name="settings_custom_theme_exported">Đã xuất giao diện</string>
@@ -4100,9 +4100,9 @@
     <string name="settings_custom_theme_in_use">Đang dùng</string>
     <string name="settings_custom_theme_export_failed">Không thể lưu giao diện</string>
     <string name="taste_title">Sở thích của bạn</string>
-    <string name="taste_summary">Flow nhìn bạn như thế nào và điều gì định hình bảng tin của bạn</string>
+    <string name="taste_summary">GFlow nhìn bạn như thế nào và điều gì định hình bảng tin của bạn</string>
     <string name="taste_keywords">chân dung, hồ sơ, thuật toán, gợi ý, sở thích, brain, engine, trung tâm điều khiển</string>
-    <string name="taste_card_hint">Xem Flow nhìn bạn như thế nào</string>
+    <string name="taste_card_hint">Xem GFlow nhìn bạn như thế nào</string>
     <string name="taste_card_loading">Đang đọc hồ sơ của bạn</string>
     <string name="taste_shape_header">Hình dạng sở thích</string>
     <string name="taste_shape_description">Hồ sơ của bạn so với nội dung bạn xem vào thời điểm này trong ngày</string>
@@ -4145,16 +4145,16 @@
     <string name="taste_export_music">Xuất hồ sơ nhạc</string>
     <string name="taste_import_music">Nhập hồ sơ nhạc</string>
     <string name="taste_reset_music">Đặt lại hồ sơ nhạc</string>
-    <string name="taste_reset_video_body">Flow quên những gì đã học từ video và tìm kiếm của bạn. Lịch sử, lượt thích, danh sách phát và mục bị ẩn vẫn được giữ, và Trang chủ vẫn dùng chúng.</string>
+    <string name="taste_reset_video_body">GFlow quên những gì đã học từ video và tìm kiếm của bạn. Lịch sử, lượt thích, danh sách phát và mục bị ẩn vẫn được giữ, và Trang chủ vẫn dùng chúng.</string>
     <string name="taste_reset_music_title">Đặt lại hồ sơ nhạc?</string>
-    <string name="taste_reset_music_body">Thao tác này xóa những gì Flow đã học từ nhạc của bạn và bắt đầu lại từ đầu. Bản tổng kết của bạn vẫn được giữ.</string>
+    <string name="taste_reset_music_body">Thao tác này xóa những gì GFlow đã học từ nhạc của bạn và bắt đầu lại từ đầu. Bản tổng kết của bạn vẫn được giữ.</string>
     <string name="taste_trait_now">Hiện tại %1$s</string>
     <string name="taste_reset_done">Đã đặt lại hồ sơ</string>
     <string name="diagnostics_engine_header">Chi tiết engine</string>
     <string name="diagnostics_engine_queries_none">Chưa có</string>
     <string name="taste_starter_searches">Tìm kiếm khởi đầu</string>
-    <string name="taste_starter_searches_detail">%1$s. Được dùng cho đến khi Flow học được nội dung bạn xem.</string>
-    <string name="recap_title">Tổng kết Flow</string>
+    <string name="taste_starter_searches_detail">%1$s. Được dùng cho đến khi GFlow học được nội dung bạn xem.</string>
+    <string name="recap_title">Tổng kết GFlow</string>
     <string name="recap_summary">Những gì bạn đã xem và nghe, theo từng tháng</string>
     <string name="recap_keywords">wrapped, số liệu, thống kê, tổng kết, năm trong review, thời gian xem, thời gian nghe, xem nhiều nhất, nghệ sĩ hàng đầu</string>
     <string name="recap_period_month">Tháng</string>
@@ -4163,7 +4163,7 @@
     <string name="recap_source_all">Mọi nội dung</string>
     <string name="recap_source_video">Video</string>
     <string name="recap_source_music">Nhạc</string>
-    <string name="recap_total_time">Thời gian trong Flow</string>
+    <string name="recap_total_time">Thời gian trong GFlow</string>
     <string name="recap_delta_up">Nhiều hơn %1$s so với trước</string>
     <string name="recap_delta_down">Ít hơn %1$s so với trước</string>
     <string name="recap_delta_same">Khoảng tương đương trước</string>
@@ -4234,7 +4234,7 @@
         <item quantity="other">%d video</item>
     </plurals>
     <string name="recap_empty_title">Bản tổng kết của bạn bắt đầu từ bây giờ</string>
-    <string name="recap_empty_body">Flow chỉ lưu các số liệu này trên thiết bị này. Hãy xem và nghe một lúc, chúng sẽ được điền vào.</string>
+    <string name="recap_empty_body">GFlow chỉ lưu các số liệu này trên thiết bị này. Hãy xem và nghe một lúc, chúng sẽ được điền vào.</string>
     <string name="recap_period_empty">Không có gì được ghi lại cho giai đoạn này</string>
     <string name="recap_insights_title">Điểm nổi bật</string>
     <string name="recap_insight_night_owl">Cú đêm</string>
@@ -4256,7 +4256,7 @@
     <string name="recap_ready_body">Xem những gì bạn đã xem và nghe, và chia sẻ nếu bạn muốn</string>
     <string name="recap_ready_open">Mở</string>
     <string name="recap_ready_dismiss">Để sau</string>
-    <string name="recap_story_intro">%1$s của bạn trong Flow</string>
+    <string name="recap_story_intro">%1$s của bạn trong GFlow</string>
     <plurals name="recap_story_intro_body">
         <item quantity="other">Trải dài trong %d ngày</item>
     </plurals>
@@ -4278,12 +4278,12 @@
     <string name="recap_story_summary">%1$s của bạn, trong một thẻ</string>
     <string name="recap_story_share">Chia sẻ</string>
     <string name="recap_story_share_title">Chia sẻ tổng kết của bạn</string>
-    <string name="recap_story_share_text">%1$s của tôi trong Flow: %2$s</string>
+    <string name="recap_story_share_text">%1$s của tôi trong GFlow: %2$s</string>
     <string name="recap_story_close">Đóng</string>
     <string name="recap_story_next">Tiếp</string>
     <string name="recap_story_previous">Trước</string>
     <string name="recap_story_page">Trang %1$d trên %2$d</string>
-    <string name="recap_story_made_with">Được tạo bằng Flow</string>
+    <string name="recap_story_made_with">Được tạo bằng GFlow</string>
     <string name="recap_story_pause">Tạm dừng</string>
     <string name="recap_story_play">Phát</string>
     <string name="recap_summary_top_channel">Kênh hàng đầu</string>
@@ -4297,8 +4297,8 @@
     <string name="playlist_exported">Đã lưu danh sách phát</string>
     <string name="playlist_export_failed">Không thể lưu danh sách phát</string>
     <string name="playlist_share_failed">Không thể chia sẻ danh sách phát</string>
-    <string name="playlist_import_not_a_playlist">Tệp này không phải danh sách phát Flow</string>
-    <string name="playlist_import_too_new">Danh sách phát này cần phiên bản Flow mới hơn</string>
+    <string name="playlist_import_not_a_playlist">Tệp này không phải danh sách phát GFlow</string>
+    <string name="playlist_import_too_new">Danh sách phát này cần phiên bản GFlow mới hơn</string>
     <string name="playlist_import_empty">Danh sách phát này không có video để nhập</string>
     <string name="playlist_import_unreadable">Không thể đọc tệp này</string>
     <plurals name="playlist_imported">
@@ -4491,7 +4491,7 @@
     <string name="scrobbling_import">Nhập nghệ sĩ hàng đầu của bạn</string>
     <string name="scrobbling_import_summary">Thêm những nghệ sĩ bạn nghe nhiều nhất vào mục yêu thích</string>
     <string name="scrobbling_import_offer_title">Định hình âm nhạc của bạn với %1$s?</string>
-    <string name="scrobbling_import_offer_body">Flow sẽ thêm 20 nghệ sĩ bạn nghe nhiều nhất trong năm qua vào nghệ sĩ yêu thích. Bạn có thể xóa bất kỳ nghệ sĩ nào sau này.</string>
+    <string name="scrobbling_import_offer_body">GFlow sẽ thêm 20 nghệ sĩ bạn nghe nhiều nhất trong năm qua vào nghệ sĩ yêu thích. Bạn có thể xóa bất kỳ nghệ sĩ nào sau này.</string>
     <string name="scrobbling_import_action">Nhập</string>
     <string name="scrobbling_import_later">Để sau</string>
     <plurals name="scrobbling_import_done">
@@ -4510,14 +4510,14 @@
     <string name="keyboard_shortcut_exit_fullscreen">Thoát toàn màn hình</string>
     <string name="keyboard_shortcut_faster">Nhanh hơn</string>
     <string name="keyboard_shortcut_slower">Chậm hơn</string>
-    <string name="linked_always_intro">Các thiết bị luôn đồng bộ qua máy chủ đồng bộ Flow của riêng bạn, thư mục WebDAV hoặc mạng Wi-Fi. Mọi dữ liệu đều mã hóa đầu cuối; không máy chủ nào đọc được.</string>
+    <string name="linked_always_intro">Các thiết bị luôn đồng bộ qua máy chủ đồng bộ GFlow của riêng bạn, thư mục WebDAV hoặc mạng Wi-Fi. Mọi dữ liệu đều mã hóa đầu cuối; không máy chủ nào đọc được.</string>
     <string name="sync_one_time_body">Sao chép thư viện, lịch sử, lượt thích và cài đặt sang thiết bị khác một lần qua Wi-Fi. Dữ liệu không rời khỏi mạng của bạn.</string>
     <string name="mini_player_action_open">Mở trình phát</string>
     <string name="mini_player_action_larger">Phóng to</string>
     <string name="mini_player_action_smaller">Thu nhỏ</string>
     <string name="mini_player_action_next_corner">Chuyển sang góc tiếp theo</string>
     <string name="mini_player_action_tuck">Ẩn sang mép màn hình</string>
-    <string name="newpipe_extractor_credit">Nơi Flow bắt đầu phát triển tính năng trích xuất dữ liệu YouTube</string>
+    <string name="newpipe_extractor_credit">Nơi GFlow bắt đầu phát triển tính năng trích xuất dữ liệu YouTube</string>
     <string name="player_zoomed_to_fill">Đã phóng to để lấp đầy màn hình</string>
     <string name="player_seek_release_to_cancel">Thả ra để hủy</string>
     <string name="error_members_only">Video chỉ dành cho hội viên</string>
