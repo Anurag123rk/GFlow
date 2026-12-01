@@ -21,7 +21,6 @@ internal object DestinationIndex {
             SettingsDestination.CHANNEL_AUTO_DOWNLOAD,
             SettingsDestination.NOTIFICATIONS,
             SettingsDestination.SECURITY,
-            SettingsDestination.YOUTUBE_ACCOUNT,
         )
 
     fun entry(destination: SettingsDestination): SettingEntry =

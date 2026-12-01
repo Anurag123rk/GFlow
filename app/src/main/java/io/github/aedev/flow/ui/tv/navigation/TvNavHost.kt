@@ -32,7 +32,7 @@ import io.github.aedev.flow.ui.screens.playlists.PlaylistsScreen
 import io.github.aedev.flow.ui.screens.search.SearchViewModel
 import io.github.aedev.flow.ui.screens.subscriptions.SubscriptionsViewModel
 import io.github.aedev.flow.ui.tv.components.TvScreenFrame
-import io.github.aedev.flow.ui.tv.screens.TvHomeScreen
+import io.github.aedev.flow.ui.tv.screens.TvBrowseHomeScreen
 import io.github.aedev.flow.ui.tv.screens.TvLibraryScreen
 import io.github.aedev.flow.ui.tv.screens.TvSearchScreen
 import io.github.aedev.flow.ui.tv.screens.TvSubscriptionsScreen
@@ -71,11 +71,9 @@ fun TvNavHost(
         modifier = modifier,
     ) {
         composable(FlowTab.Home.route) {
-            TvHomeScreen(
+            TvBrowseHomeScreen(
                 viewModel = homeViewModel,
                 onVideoClick = onPlayVideo,
-                onPlayPlaylist = { videos, title -> onPlayPlaylist(videos, 0, title, false, null) },
-                onOpenLibrary = { onSelectRoot(FlowTab.Library.route) },
                 modifier = Modifier.fillMaxSize(),
             )
         }

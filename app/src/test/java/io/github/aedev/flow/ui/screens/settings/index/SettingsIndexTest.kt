@@ -68,7 +68,6 @@ class SettingsIndexTest {
                 SettingsDestination.WIDGETS,
                 SettingsDestination.LOCAL_MEDIA,
                 SettingsDestination.NOTIFICATIONS,
-                SettingsDestination.YOUTUBE_ACCOUNT,
             )
         assertTrue(onTv.none { option -> option.destination.path.any { it in hidden } })
         assertTrue(onTv.any { DestinationIndex.destinationOf(it) == SettingsDestination.REMOTE_GUIDE })

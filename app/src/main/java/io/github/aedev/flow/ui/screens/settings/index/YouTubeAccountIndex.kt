@@ -1,7 +1,6 @@
 package io.github.aedev.flow.ui.screens.settings.index
 
 import io.github.aedev.flow.R
-import io.github.aedev.flow.ui.components.settings.SettingAvailability
 import io.github.aedev.flow.ui.components.settings.SettingEntry
 import io.github.aedev.flow.ui.components.settings.SettingsDestination
 
@@ -19,7 +18,6 @@ internal object YouTubeAccountIndex {
         keywords = R.string.youtube_account_keywords,
         section = R.string.youtube_account_title,
         destination = page,
-        availability = SettingAvailability.NotOnTv,
     )
 
     val signIn = entry("sign_in", R.string.youtube_account_sign_in, R.string.youtube_account_sign_in_summary)

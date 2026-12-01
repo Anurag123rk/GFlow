@@ -5414,6 +5414,12 @@
     <string name="youtube_account_sign_in_failed">Sign-in did not finish. Try again.</string>
     <string name="youtube_account_refresh_failed">Could not reach your account</string>
     <string name="youtube_account_close">Close sign-in</string>
+    <string name="tv_row_recommended">Recommended</string>
+    <string name="tv_row_continue_watching">Continue watching</string>
+    <string name="tv_row_subscriptions">From your subscriptions</string>
+    <string name="tv_home_empty">Nothing to show yet. Search for something you like, or sign in to your YouTube account in Settings.</string>
+    <string name="tv_views_count">%1$s views</string>
+    <string name="tv_live_badge">LIVE</string>
     <string name="youtube_account_sync_subscriptions">Sync subscriptions now</string>
     <string name="youtube_account_sync_subscriptions_summary">Add the channels you follow on YouTube. Runs on sign-in and once a day</string>
     <string name="youtube_account_syncing">Syncing…</string>
